@@ -26,7 +26,7 @@ Pick ingredients and get at least five things to make with nothing else but wate
 
 ## Favorites
 
-Tap the heart on any recipe or simple dish, then open Favorites in the top menu. Favorites are stored on the device, so they do not sync between phones or browsers.
+Tap the heart on any recipe or simple dish, then open Favorites in the top menu. On the Claude page they are saved to the signed-in person's private storage, so they follow that person between devices. Anywhere else, including Vercel, they are stored on the device.
 
 ## Hosting
 

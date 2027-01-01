@@ -76,7 +76,7 @@ footer{padding-block:38px;font-size:16px}footer p{max-width:80ch;margin:0 0 12px
 <div class="kwrap"><section><h2 class="cap" id="kt">What do you have?</h2><p class="soft">Tap everything you want to use. Salt, pepper and oil start switched on, so turn off any you don't have. Water is the only other thing used.</p><div id="foodlist"></div></section>
 <section id="made"><h2 class="cap" id="kcount" aria-live="polite"></h2><p class="soft" id="ksay"></p><div id="klist"></div><button class="plain" id="kmore">Show more</button></section></div>
 <button class="go" id="kjump"></button></dialog>
-<dialog id="fav" aria-labelledby="ft"><div class="acts"><button class="plain" id="fclose">Back to recipes</button></div><div class="fwrap"><h2 class="cap" id="ft">My favorites</h2><p class="soft" id="fempty">Nothing here yet. Tap the heart on any recipe or dish and it will show up here.</p><div id="flist"></div></div></dialog>
+<dialog id="fav" aria-labelledby="ft"><div class="acts"><button class="plain" id="fclose">Back to recipes</button></div><div class="fwrap"><h2 class="cap" id="ft">My favorites</h2><p class="soft" id="fempty">Nothing here yet. Tap the heart on any recipe or dish and it will show up here.</p><div id="flist"></div><p class="soft" id="fsay"></p></div></dialog>
 <dialog id="dlg" aria-labelledby="dt"><div class="acts"><button class="plain" id="close">Back to recipes</button><button class="plain" id="save"></button></div><div class="head"><img id="hero" alt="" width="720" height="900"><div><h2 id="dt"></h2><span id="dm"></span><div class="nums" id="dn"></div><p id="credit"></p></div></div><div id="body"></div></dialog>
 <script>{
 const R=/*RECIPES*/[];
@@ -95,18 +95,19 @@ const TIME={'':['Any time',()=>true],15:['15 min or less',upTo(15)],30:['30 min 
 const SORT={pop:['Popularity',r=>-r.rank,1,['Most popular first','Least popular first']],name:['Name',r=>r.title,0,['Z to A','A to Z']],protein:['Protein',r=>r.now.protein,1,HI],fiber:['Fiber',r=>r.now.fiber,1,HI],net:['Net carbs',r=>r.now.net,0,HI],fat:['Fat',r=>r.now.fat,0,HI],cal:['Calories',r=>r.now.cal,0,HI],time:['Time (not counting chilling)',mins,0,['Longest first','Quickest first']],level:['Level',r=>r.level,0,['Level 10 first','Level 1 first']]};
 const $=i=>document.getElementById(i);
 const photo=d=>String(d.photo).startsWith('r:')?R.find(r=>r.title===d.photo.slice(2))?.photo:Object.hasOwn(IP,d.photo)&&IP[d.photo];
-let S={needs:[],have:[],faves:[],dishes:[],avoid:[],picks:{},kit:['salt','pepper','oil'],sort:'pop',desc:1,chap:'',time:'',level:'',only:false,q:''},open=null,row=-1;
+const okDish=d=>!!d&&typeof d.title==='string'&&+d.minutes>0&&Array.isArray(d.steps)&&d.steps.every(x=>typeof x==='string')&&Array.isArray(d.items)&&d.items.every(i=>i&&typeof i.t==='string'&&FOODS.some(f=>f.id===i.id))&&!!photo(d);
+let S={needs:[],have:[],faves:[],dishes:[],pend:{},acct:'',avoid:[],picks:{},kit:['salt','pepper','oil'],sort:'pop',desc:1,chap:'',time:'',level:'',only:false,q:''},open=null,row=-1;
 try{const o=JSON.parse(localStorage.getItem('cookbook')||'{}');
  if(Array.isArray(o.needs))S.needs=o.needs.filter(n=>n in N);
  if(Array.isArray(o.have))S.have=o.have.filter(h=>typeof h==='string');
  if(Array.isArray(o.faves))S.faves=o.faves.filter(f=>R.some(r=>r.title===f));
- const txt=a=>Array.isArray(a)&&a.every(x=>typeof x==='string');
- if(Array.isArray(o.dishes))S.dishes=o.dishes.filter(d=>d&&typeof d.title==='string'&&+d.minutes>0&&txt(d.steps)&&Array.isArray(d.items)&&d.items.every(i=>i&&typeof i.t==='string'&&FOODS.some(f=>f.id===i.id))&&photo(d));
+ if(Array.isArray(o.dishes))S.dishes=o.dishes.filter(okDish);
+ if(o.pend&&typeof o.pend==='object')S.pend=o.pend;if(typeof o.acct==='string')S.acct=o.acct;
  if(Array.isArray(o.avoid))S.avoid=o.avoid.filter(a=>a in A);
  if(Array.isArray(o.kit))S.kit=o.kit.filter(k=>FOODS.some(f=>f.id===k));
  if(o.picks&&typeof o.picks==='object')S.picks=o.picks;
  if(Object.hasOwn(SORT,o.sort)){S.sort=o.sort;S.desc=o.desc?1:0}}catch{}
-const keep=()=>{try{const{needs,have,faves,dishes,avoid,picks,kit,sort,desc}=S;localStorage.setItem('cookbook',JSON.stringify({needs,have,faves,dishes,avoid,picks,kit,sort,desc}))}catch{}};
+const keep=()=>{try{const{needs,have,faves,dishes,pend,acct,avoid,picks,kit,sort,desc}=S;localStorage.setItem('cookbook',JSON.stringify({needs,have,faves,dishes,pend,acct,avoid,picks,kit,sort,desc}))}catch{}};
 const esc=t=>t.replace(/[&<>"']/g,c=>`&#${c.charCodeAt(0)};`);
 // Ingredient matching: compare singular whole words, one ingredient line at a time.
 const words=t=>(t.toLowerCase().match(/[a-zà-ÿ]+/g)||[]).map(w=>w.length<4||w.endsWith('ss')?w:w.replace(/ies$/,'y').replace(/oes$/,'o').replace(/s$/,''));
@@ -192,6 +193,41 @@ function recipe(){
 const DISH={};
 const heart=(k,dish)=>`<button type="button" class="heart" data-f="${esc(k)}"${dish?' data-dish="1"':''} aria-label="Favorite ${esc(k)}"></button>`;
 const marks=()=>{const n=S.faves.length+S.dishes.length;for(const b of document.querySelectorAll('.heart')){const on=b.dataset.dish?S.dishes.some(d=>d.title===b.dataset.f):S.faves.includes(b.dataset.f);b.setAttribute('aria-pressed',on);b.textContent=on?'♥':'♡'}$('favs').textContent='♥ Favorites'+(n?` (${n})`:'')};
+// Favorites live in the signed-in person's own private storage when the page has it, one entry each.
+// This device keeps a copy, plus any change that has not reached the profile yet (pend), so hearts work at once and offline.
+const favId=(k,dish)=>(dish?'dish-':'recipe-')+k.normalize('NFD').toLowerCase().replace(/[^a-z0-9]+/g,'-').slice(0,150);
+let store=null,busy=false;
+const favSay=m=>{$('fsay').textContent=m};
+const toggleFav=(k,dish)=>{let on;
+ if(dish){on=!S.dishes.some(d=>d.title===k);S.dishes=on?[...S.dishes,dish]:S.dishes.filter(d=>d.title!==k)}else{S.faves=flip(S.faves,k);on=S.faves.includes(k)}
+ S.pend[favId(k,dish)]=on;keep();push()};
+const favBody=id=>{const r=S.faves.find(k=>favId(k)===id),d=S.dishes.find(d=>favId(d.title,1)===id);
+ return d?{at:Date.now(),title:d.title,dish:{title:d.title,photo:d.photo,minutes:d.minutes,items:d.items.map(i=>({id:i.id,t:i.t})),steps:[...d.steps]}}:r?{at:Date.now(),title:r}:null};
+const push=async()=>{
+ if(!store||busy)return;busy=true;
+ try{for(let id;(id=Object.keys(S.pend)[0]);){const on=S.pend[id],body=on&&favBody(id);
+  if(body)await store.doc(id).set(body);else await store.doc(id).delete();
+  if(S.pend[id]===on){delete S.pend[id];keep()}}
+  favSay('Saved to your Claude profile. Sign in to Claude on any device to see them here.')}
+ catch(e){favSay(e&&e.code==='quota_exceeded'?'Your profile is full, so new favorites are only on this device. Remove a few to make room.':'Your latest changes are only on this device. They will be added to your profile when it can be reached.')}
+ busy=false};
+const pull=snap=>{
+ if(snap.metadata.fromCache)return;
+ const docs=snap.docs.map(d=>({id:d.id,...d.data()})).filter(d=>S.pend[d.id]!==false).sort((a,b)=>a.at-b.at),has=new Set(docs.map(d=>d.id));
+ S.faves=[...new Set([...docs.filter(d=>!d.dish&&R.some(r=>r.title===d.title)).map(d=>d.title),...S.faves.filter(k=>!has.has(favId(k))&&S.pend[favId(k)])])];
+ S.dishes=[...docs.filter(d=>okDish(d.dish)).map(d=>d.dish),...S.dishes.filter(d=>!has.has(favId(d.title,1))&&S.pend[favId(d.title,1)])];
+ keep();if(S.only||open)draw();else marks()};
+const connect=async()=>{
+ const device=()=>favSay('Saved on this device only.');device();
+ if(!window.claude?.use)return;
+ try{const[db,user]=await Promise.all([claude.use('db'),claude.use('user')]),id=db&&user&&await user.id();if(!id)return;
+  // First visit with a profile: bring this device's favorites along. A different person's are left out.
+  if(!S.acct)S.pend=Object.fromEntries([...S.faves.map(k=>[favId(k),true]),...S.dishes.map(d=>[favId(d.title,1),true])]);
+  else if(S.acct!==id){S.faves=[];S.dishes=[];S.pend={}}
+  S.acct=id;keep();marks();
+  store=db.collection('data/users/'+id);
+  store.onSnapshot(pull,()=>{store=null;device()});
+  push();addEventListener('online',push);setInterval(()=>{if(Object.keys(S.pend).length)push()},60000)}catch{device()}};
 const flip=(a,k)=>a.includes(k)?a.filter(x=>x!==k):[...a,k];
 $('needs').onclick=e=>{const b=e.target.closest('button');if(!b)return;const t=flip(S.needs,b.dataset.k);S.needs=Object.keys(N).filter(n=>t.includes(n));keep();draw()};
 $('allergy').onclick=e=>{const b=e.target.closest('button');if(!b)return;S.avoid=flip(S.avoid,b.dataset.k);keep();draw()};
@@ -238,7 +274,7 @@ $('kclear').onclick=()=>{S.kit=['salt','pepper','oil'];shown=8;keep();kitDraw()}
 $('kclose').onclick=()=>$('kit').close();
 $('kjump').onclick=()=>$('made').scrollIntoView({behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'});
 if('IntersectionObserver'in window)new IntersectionObserver(e=>$('kjump').classList.toggle('gone',e[0].isIntersecting),{root:$('kit'),rootMargin:'0px 0px -80px'}).observe($('made'));
-$('save').onclick=()=>{S.faves=flip(S.faves,open.title);keep();draw()};
+$('save').onclick=()=>{toggleFav(open.title);draw()};
 let favs=[];
 const favDraw=()=>{$('flist').innerHTML=favs.map(f=>typeof f==='string'?bookCard(R.find(r=>r.title===f)):dishCard(f)).join('');$('fempty').hidden=!!favs.length;$('flist').hidden=!favs.length;marks()};
 // Cards stay put while this is open, so a heart tapped by mistake can be tapped again.
@@ -246,13 +282,13 @@ $('favs').onclick=()=>{favs=[...S.faves,...S.dishes].reverse();favDraw();$('fav'
 $('fclose').onclick=()=>$('fav').close();
 $('flist').onclick=openCard;
 document.addEventListener('click',e=>{const b=e.target.closest?.('.heart');if(!b)return;const k=b.dataset.f;
- if(b.dataset.dish){S.dishes=S.dishes.some(d=>d.title===k)?S.dishes.filter(d=>d.title!==k):[...S.dishes,DISH[k]]}else S.faves=flip(S.faves,k);
- keep();if(S.only)draw();else marks()});
+ toggleFav(k,b.dataset.dish&&DISH[k]);if(S.only)draw();else marks()});
 $('close').onclick=()=>$('dlg').close();
 $('dlg').onclose=()=>{open=null};
 $('dlg').onclick=e=>{if(e.target===$('dlg'))$('dlg').close()};
 draw();
 $('credits').innerHTML=[...R,...Object.values(IP).map(p=>({title:p.original,photo:p}))].map(r=>`<li>${esc(r.title)}: <a href="${esc(r.photo.source)}" target="_blank" rel="noopener">${esc(r.photo.by)}</a></li>`).join('');
+connect();
 // App install and automatic updates. Only on the hosted site, not inside another page.
 if(self===top&&location.protocol.startsWith('http')&&isSecureContext&&'serviceWorker'in navigator){
  navigator.serviceWorker.register('sw.js').catch(()=>{});
