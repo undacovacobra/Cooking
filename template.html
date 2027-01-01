@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Breakfast & brunch cookbook</title>
+<meta name="claude:search" content="An interactive breakfast and brunch cookbook. Pick one or more needs (low carb, cheap, high protein, meal prep, high fiber) and enter ingredients on hand to use up, and it lists the recipes that fit, with full ingredients, steps and nutrition estimates. Search and save favorites. Egg-yolk yellow page with an illustrated plate that fills as needs are picked; a recipe finder or recipe filter.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Chango&family=Figtree:wght@400;600;700&display=swap">
+<style>
+:root{color-scheme:light dark;--yolk:light-dark(#ffc629,#3a2a05);--bg:light-dark(#fff,#17130c);--ink:light-dark(#2a1c0b,#fff3d6);--soft:light-dark(#6b5a42,#c9b892);--line:light-dark(#e9dfcc,#40351f);--red:light-dark(#c9281c,#ff8271);--on:light-dark(#fff,#2a0b07)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Figtree,system-ui,sans-serif;overflow-x:clip}
+button,input{font:inherit;color:inherit}button{cursor:pointer}
+:focus-visible{outline:3px solid var(--red);outline-offset:3px}
+header,main,footer{padding:28px max(5vw,16px,calc((100vw - 1240px)/2))}
+header{background:var(--yolk);display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:32px;align-items:center}
+h1,h2{font-family:Chango,"Arial Black",sans-serif;font-weight:400;line-height:1.08;margin:0;text-wrap:balance}
+h1{font-size:clamp(32px,4.6vw,52px)}header p{max-width:46ch;margin:14px 0 18px}
+#needs{display:flex;flex-wrap:wrap;gap:10px}
+#needs button{min-height:48px;padding:8px 16px;border:2px solid var(--ink);border-radius:26px;background:transparent;font-weight:700}
+#needs small{font-size:14px;font-weight:400;margin-left:6px}
+#needs [aria-pressed=true]{background:var(--ink);color:var(--yolk)}
+form{margin-top:22px}form label{font-weight:700;display:block;margin-bottom:6px}form div{display:flex;gap:8px;max-width:460px}
+#have{flex:1;height:48px;border:2px solid var(--ink);border-radius:10px;padding:0 14px;background:var(--bg);font-size:16px}
+form .plain{border-color:var(--ink)}
+#chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}#chips button{min-height:44px;border:0;border-radius:10px;padding:0 14px;background:var(--red);color:var(--on);font-weight:600}
+.uses{color:var(--red);font-size:15px;font-weight:600}#note{margin:0 0 18px;max-width:70ch}
+#body li.hit{font-weight:700;color:var(--red)}
+#plate{width:100%;max-width:440px;justify-self:center;display:block}
+#plate g[data-n]{opacity:.16;transition:opacity .25s}#plate g.on{opacity:1}
+.bar{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin-bottom:20px}
+.bar h2{font-size:24px;flex:1 1 260px}
+#find{flex:1 1 200px;max-width:320px;height:46px;border:2px solid var(--line);border-radius:10px;padding:0 14px;background:var(--bg);font-size:16px}
+.plain{min-height:46px;padding:0 16px;border:2px solid var(--line);border-radius:10px;background:none;font-weight:600}
+.plain[aria-pressed=true]{background:var(--red);border-color:var(--red);color:var(--on)}
+#list{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,290px),1fr));gap:0 32px;list-style:none;margin:0;padding:0}
+#list button{width:100%;height:100%;text-align:left;background:none;border:0;border-top:2px solid var(--line);padding:18px 0 22px;display:flex;flex-direction:column;gap:8px}
+#list button:hover b{color:var(--red)}
+#list b{font-size:20px;line-height:1.2}.soft{color:var(--soft);font-size:14px}
+.nums{display:flex;gap:18px;margin-top:auto;padding-top:4px;font-size:14px}.nums span{display:block}.nums strong{display:block;font-size:22px;line-height:1.2}
+#none{padding:24px 0}
+dialog{width:min(720px,calc(100vw - 24px));max-height:calc(100dvh - 32px);overflow:auto;border:0;border-radius:16px;padding:0;background:var(--bg);color:var(--ink)}
+dialog::backdrop{background:#1a1005b0}
+.top{background:var(--yolk);padding:22px 24px}.top h2{font-size:clamp(25px,4vw,34px);margin:14px 0 8px}
+.top div{display:flex;gap:10px;justify-content:space-between}.top .plain{border-color:var(--ink)}.top .plain[aria-pressed=true]{border-color:var(--red)}
+.top .nums{justify-content:flex-start;gap:26px}
+#body{padding:10px 24px 28px}#body li{margin:7px 0}#body ul{list-style:none;padding:0}
+#body ul li{border-bottom:1px solid var(--line);padding-bottom:7px}#body ol{padding-left:24px}#body ol li{margin:12px 0}
+footer{color:var(--soft);font-size:14px;border-top:2px solid var(--line)}footer p{max-width:75ch;margin:0}
+@media(max-width:640px){header{grid-template-columns:minmax(0,1fr);gap:14px;padding-block:22px}#plate{max-width:250px;order:-1}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style></head><body>
+<header><div><h1>Breakfast & brunch cookbook</h1>
+<p>Pick everything you need from breakfast. You'll see only the recipes that do all of it.</p>
+<div id="needs" role="group" aria-label="Needs"></div>
+<form id="pantry"><label for="have">Use up what I have</label><div><input id="have" list="foods" autocomplete="off" placeholder="Spinach, eggs"><button class="plain">Add</button></div><datalist id="foods"></datalist><span id="chips"></span></form></div>
+<svg id="plate" viewBox="0 0 400 400" aria-hidden="true">
+<circle cx="206" cy="210" r="186" fill="#8a5a00" opacity=".28"/><circle cx="200" cy="200" r="186" fill="#fff"/><circle cx="200" cy="200" r="146" fill="#f3eee4"/><path d="M70 130A146 146 0 0 1 270 72" fill="none" stroke="#d9d0bf" stroke-width="4"/>
+<g data-n="cheap"><path d="M206 92q-6-38 34-36l58 12q36 10 22 42l-14 66q-4 16-20 12l-72-16q-16-4-12-20z" fill="#a85d1f"/><path d="M218 96q-4-28 24-26l52 11q24 8 15 30l-14 60q-2 8-10 6l-62-14q-9-2-7-11z" fill="#efb765"/><path d="M234 88l46 10M230 112l60 13M228 136l40 9" stroke="#d2923d" stroke-width="5" stroke-linecap="round"/></g>
+<g data-n="low"><path d="M84 190c-22-34 4-64 20-92 12-20 40-18 48 4 10 30 34 58 10 88-20 24-60 26-78 0z" fill="#35601f"/><path d="M94 184c-16-26 6-52 20-76 8-14 24-12 30 4 8 26 26 48 8 70-16 18-44 20-58 2z" fill="#d5e07f"/><circle cx="124" cy="163" r="21" fill="#7b431c"/><circle cx="117" cy="156" r="7" fill="#b06c38"/></g>
+<g data-n="protein"><path d="M126 246c-6-34 30-50 62-48 30-20 76-4 80 30 26 26 6 66-30 64-22 26-66 24-80 0-26 2-44-22-32-46z" fill="#d8cdb8" transform="translate(4 6)"/><path d="M126 246c-6-34 30-50 62-48 30-20 76-4 80 30 26 26 6 66-30 64-22 26-66 24-80 0-26 2-44-22-32-46z" fill="#fff"/><circle cx="202" cy="248" r="34" fill="#f59a0b"/><circle cx="199" cy="244" r="30" fill="#ffb81c"/><ellipse cx="188" cy="233" rx="10" ry="6" fill="#fff" opacity=".8" transform="rotate(-35 188 233)"/></g>
+<g data-n="fiber" id="berries"></g>
+<g data-n="prep"><path d="M282 212h54q8 8 8 18v62q0 14-14 14h-42q-14 0-14-14v-62q0-10 8-18z" fill="#b9dbe3"/><path d="M276 246q16-8 33 0t33 0v46q0 12-12 12h-42q-12 0-12-12z" fill="#f2dfb6"/><path d="M276 246q16-8 33 0t33 0v12q-16 8-33 0t-33 0z" fill="#4b4a9b"/><rect x="278" y="196" width="62" height="18" rx="5" fill="#c9281c"/><path d="M284 232v58" stroke="#fff" stroke-width="5" stroke-linecap="round" opacity=".7"/></g>
+</svg></header>
+<main><div class="bar"><h2 id="count" aria-live="polite"></h2><input id="find" type="search" placeholder="Search recipe or ingredient" aria-label="Search recipe or ingredient"><button class="plain" id="faves">Saved only</button><button class="plain" id="clear">Show all</button></div>
+<p id="note" hidden></p><ul id="list"></ul><p id="none" hidden></p></main>
+<footer><p>Low carb means 10 g net carbs or less per serving (total carbs minus fiber). High protein is 30 g or more, and high fiber is 8 g or more. Numbers are estimates from typical ingredient values, and the recipes are drafts that haven't been kitchen-tested. Don't rely on them for managing a medical condition.</p></footer>
+<dialog id="dlg" aria-labelledby="dt"><div class="top"><div><button class="plain" id="save"></button><button class="plain" id="close">Close</button></div><h2 id="dt"></h2><span id="dm"></span><div class="nums" id="dn"></div></div><div id="body"></div></dialog>
+<script>{
+const R=/*RECIPES*/[];
+const N={low:'Low carb',cheap:'Cheap',protein:'High protein',prep:'Meal prep',fiber:'High fiber'};
+const $=i=>document.getElementById(i);
+let S={needs:['low','fiber'],have:[],faves:[],only:false,q:''},open=null;
+try{const o=JSON.parse(localStorage.getItem('cookbook')||'{}');
+ if(Array.isArray(o.needs))S.needs=o.needs.filter(n=>n in N);
+ if(Array.isArray(o.have))S.have=o.have.filter(h=>typeof h==='string');
+ if(Array.isArray(o.faves))S.faves=o.faves}catch{}
+const keep=()=>{try{localStorage.setItem('cookbook',JSON.stringify({needs:S.needs,have:S.have,faves:S.faves}))}catch{}};
+const esc=t=>t.replace(/[&<>"']/g,c=>`&#${c.charCodeAt(0)};`);
+// Ingredient matching: compare singular whole words, one ingredient line at a time.
+const words=t=>(t.toLowerCase().match(/[a-zà-ÿ]+/g)||[]).map(w=>w.length<4||w.endsWith('ss')?w:w.replace(/ies$/,'y').replace(/oes$/,'o').replace(/s$/,''));
+const ALIAS={scallion:'green onion','spring onion':'green onion',garbanzo:'chickpea','garbanzo bean':'chickpea',oatmeal:'oat',flax:'flaxseed'};
+// A plain word should not match these different foods.
+const NOT={butter:['peanut butter'],milk:['almond milk'],potato:['sweet potato'],cream:['cream cheese'],almond:['almond milk','almond flour'],flour:['almond flour','flour tortilla'],pepper:['bell pepper','red pepper flake'],onion:['green onion'],garlic:['garlic powder'],chicken:['chicken sausage']};
+const lineHas=(line,food)=>{let q=words(food).join(' ');q=ALIAS[q]||q;if(!q)return false;let l=' '+words(line).join(' ')+' ';for(const x of NOT[q]||[])l=l.replaceAll(' '+x+' ',' ');return q.split(' ').every(w=>l.includes(' '+w+' '))};
+for(const r of R)r.lines=[...r.body.matchAll(/<ul>(.*?)<\/ul>/g)].flatMap(m=>[...m[1].matchAll(/<li>(.*?)<\/li>/g)].map(x=>x[1].replace(/<[^>]+>/g,'')));
+const used=r=>S.have.filter(h=>r.lines.some(l=>lineHas(l,h)));
+for(const r of R)r.text=(r.title+' '+r.body.replace(/<[^>]+>/g,' ')).toLowerCase();
+const match=needs=>R.filter(r=>needs.every(n=>r.tags.includes(n))&&(!S.only||S.faves.includes(r.title))&&S.q.toLowerCase().split(/\s+/).every(w=>r.text.includes(w)));
+const find=needs=>{const m=match(needs);if(!S.have.length)return{m,best:0};const best=Math.max(0,...m.map(r=>used(r).length));return{m:best?m.filter(r=>used(r).length===best):[],best}};
+const nums=r=>[['net','g net carbs'],['protein','g protein'],['fiber','g fiber']].map(([k,l])=>`<span><strong>${r[k]}</strong>${l}</span>`).join('');
+$('berries').innerHTML=[[128,300],[164,318],[146,338],[184,344]].map(([x,y])=>`<circle cx="${x}" cy="${y}" r="17" fill="#b3123f"/>`+[[-7,-6],[6,-8],[0,2],[-9,6],[9,5]].map(([a,b])=>`<circle cx="${x+a}" cy="${y+b}" r="6" fill="#e2335f"/>`).join('')).join('');
+$('foods').innerHTML=['Almond flour','Avocado','Bacon','Banana','Bell pepper','Black beans','Bread','Broccoli','Cabbage','Carrot','Cheddar','Chia seeds','Chicken breast','Chickpeas','Cottage cheese','Cream cheese','Eggs','Flaxseed','Greek yogurt','Ground turkey','Lentils','Milk','Mushrooms','Oats','Onion','Peanut butter','Pear','Potatoes','Raspberries','Salsa','Sausage','Smoked salmon','Spinach','Steak','Sweet potatoes','Tomatoes','Tortillas','Tuna','White beans'].map(f=>`<option value="${f}">`).join('');
+$('needs').innerHTML=Object.entries(N).map(([k,l])=>`<button id="n-${k}" data-k="${k}">${l}<small></small></button>`).join('');
+function draw(){
+ const {m,best}=find(S.needs);
+ for(const b of $('needs').children){const k=b.dataset.k,on=S.needs.includes(k);b.setAttribute('aria-pressed',on);
+  b.lastChild.textContent=on?'':find([...S.needs,k]).m.length}
+ document.querySelectorAll('#plate g[data-n]').forEach(g=>g.classList.toggle('on',!S.needs.length||S.needs.includes(g.dataset.n)));
+ const names=S.needs.map((n,i)=>i?N[n].toLowerCase():N[n]).join(' + ');
+ $('count').textContent=`${names?names+': ':''}${m.length} recipe${m.length===1?'':'s'}`;
+ $('chips').innerHTML=S.have.map((h,i)=>`<button type="button" data-i="${i}" aria-label="Remove ${esc(h)}">${esc(h)} ×</button>`).join('');
+ const gone=S.have.filter(h=>!R.some(r=>r.lines.some(l=>lineHas(l,h)))),n=S.have.length,say=[];
+ if(gone.length)say.push(`Nothing in the book uses ${gone.join(' or ')} yet.`);
+ if(n&&best&&best<n)say.push(`No recipe here uses ${n===2?'both':'all '+n}, so these use the most: ${best} of ${n}.`);
+ if(n&&!best&&gone.length<n){const k=S.needs.length?find([]).m.length:0;say.push(k?`No recipe with these needs uses what you have, but ${k} would if you turn the needs off.`:'No matching recipe uses what you have.')}
+ $('note').hidden=!say.length;$('note').textContent=say.join(' ');
+ $('faves').setAttribute('aria-pressed',S.only);
+ $('list').innerHTML=m.map(r=>`<li><button data-i="${R.indexOf(r)}"><b>${r.title}</b><span class="soft">${r.meta.join(', ')}${S.faves.includes(r.title)?', saved':''}</span><span class="soft">${r.tags.map(t=>N[t]).join(' · ')}</span>${n?`<span class="uses">Uses ${esc(used(r).join(', '))}</span>`:''}<span class="nums">${nums(r)}</span></button></li>`).join('');
+ $('none').hidden=!!m.length||!!say.length;
+ $('none').textContent=S.only&&!S.faves.length?'Nothing saved yet. Open a recipe and choose Save.':'No recipe matches all of that. Remove a need, change the search, or choose Show all.';
+}
+function saveLabel(){const on=S.faves.includes(open.title);$('save').textContent=on?'Saved':'Save';$('save').setAttribute('aria-pressed',on)}
+$('needs').onclick=e=>{const b=e.target.closest('button');if(!b)return;const k=b.dataset.k;S.needs=S.needs.includes(k)?S.needs.filter(n=>n!==k):Object.keys(N).filter(n=>n===k||S.needs.includes(n));keep();draw()};
+$('pantry').onsubmit=e=>{e.preventDefault();for(const f of $('have').value.split(/,|\band\b|&/i).map(t=>t.trim()).filter(t=>words(t).length))if(!S.have.some(h=>words(h).join()===words(f).join()))S.have.push(f.slice(0,40));$('have').value='';keep();draw()};
+$('chips').onclick=e=>{const b=e.target.closest('button');if(!b)return;S.have.splice(b.dataset.i,1);keep();draw();$('have').focus()};
+$('find').oninput=e=>{S.q=e.target.value.trim();draw()};
+$('faves').onclick=()=>{S.only=!S.only;draw()};
+$('clear').onclick=()=>{S.needs=[];S.have=[];S.only=false;S.q=$('find').value='';keep();draw()};
+$('list').onclick=e=>{const b=e.target.closest('button');if(!b)return;open=R[b.dataset.i];
+ $('dt').textContent=open.title;$('dm').textContent=open.meta.join(', ')+'. Chapter: '+open.chapter;$('dn').innerHTML=nums(open);$('body').innerHTML=open.body;document.querySelectorAll('#body ul li').forEach(l=>l.classList.toggle('hit',S.have.some(h=>lineHas(l.textContent,h))));saveLabel();$('dlg').showModal();$('dlg').scrollTop=0};
+$('save').onclick=()=>{S.faves=S.faves.includes(open.title)?S.faves.filter(t=>t!==open.title):[...S.faves,open.title];keep();saveLabel();draw()};
+$('close').onclick=()=>$('dlg').close();
+$('dlg').onclick=e=>{if(e.target===$('dlg'))$('dlg').close()};
+draw();
+}</script></body></html>

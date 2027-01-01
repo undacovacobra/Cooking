@@ -27,7 +27,9 @@ Fiber helps keep you full and supports digestion, and most people don't get enou
 
 ## Raspberry Chia Pudding
 
-**Serves 2 | 5 minutes, plus 4 hours chilling | About 16 g fiber**
+**Serves 2 | 5 minutes, plus 4 hours chilling**
+
+*Per serving: about 19 g net carbs, 13 g protein, 16 g fiber. Fits: High fiber.*
 
 - 1½ cups milk of your choice
 - 6 tbsp chia seeds
@@ -41,7 +43,9 @@ Fiber helps keep you full and supports digestion, and most people don't get enou
 
 ## White Bean and Avocado Toast
 
-**Serves 2 | 10 minutes | About 15 g fiber**
+**Serves 2 | 10 minutes**
+
+*Per serving: about 32 g net carbs, 15 g protein, 14 g fiber. Fits: High fiber.*
 
 - 1 can (15 oz) cannellini beans, drained and rinsed
 - 1 tbsp olive oil
@@ -57,7 +61,9 @@ Fiber helps keep you full and supports digestion, and most people don't get enou
 
 ## Chickpea Shakshuka
 
-**Serves 4 | 35 minutes | About 9 g fiber**
+**Serves 4 | 35 minutes**
+
+*Per serving: about 24 g net carbs, 18 g protein, 9 g fiber. Fits: Cheap, High fiber.*
 
 - 2 tbsp olive oil
 - 1 onion, diced
@@ -78,7 +84,9 @@ Fiber helps keep you full and supports digestion, and most people don't get enou
 
 ## Pear Bran Muffins
 
-**Makes 12 (6 servings) | 35 minutes | About 9 g fiber per 2 muffins**
+**Makes 12 (6 servings) | 35 minutes**
+
+*Per serving: about 39 g net carbs, 7 g protein, 9 g fiber. Fits: Meal prep, High fiber.*
 
 - 1½ cups wheat bran
 - 1 cup buttermilk
@@ -98,3 +106,6 @@ Fiber helps keep you full and supports digestion, and most people don't get enou
 3. Mix in the oil, egg, sugar and vanilla.
 4. Whisk the flour, baking soda, baking powder, salt and cinnamon. Fold into the wet mixture until just combined, then fold in the pear.
 5. Bake 15 to 18 minutes, until a toothpick comes out clean.
+
+**Store:** keep airtight at room temperature for 2 days, or freeze up to 3 months.
+**Reheat:** microwave 20 to 30 seconds, a little longer from frozen.

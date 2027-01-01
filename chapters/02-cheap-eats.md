@@ -23,6 +23,8 @@ Eggs, oats, potatoes, beans and bread can feed a table for very little. These re
 
 **Serves 2 | 10 minutes**
 
+*Per serving: about 38 g net carbs, 10 g protein, 6 g fiber. Fits: Cheap.*
+
 - 2 cups water or milk
 - 1 cup rolled oats
 - Pinch of salt
@@ -37,6 +39,8 @@ Eggs, oats, potatoes, beans and bread can feed a table for very little. These re
 ## Potato, Onion and Egg Skillet
 
 **Serves 4 | 35 minutes**
+
+*Per serving: about 30 g net carbs, 16 g protein, 4 g fiber. Fits: Cheap.*
 
 - 1½ lb potatoes, cut into ½-inch cubes
 - 3 tbsp oil
@@ -53,6 +57,8 @@ Eggs, oats, potatoes, beans and bread can feed a table for very little. These re
 
 **Serves 4 (8 tacos) | 15 minutes**
 
+*Per serving: about 29 g net carbs, 19 g protein, 8 g fiber. Fits: Cheap, High fiber.*
+
 - 1 can (15 oz) black beans, drained and rinsed
 - 1 tsp cumin
 - ¼ cup water
@@ -68,6 +74,8 @@ Eggs, oats, potatoes, beans and bread can feed a table for very little. These re
 ## Stale-Bread French Toast
 
 **Serves 4 | 20 minutes**
+
+*Per serving: about 34 g net carbs, 14 g protein, 2 g fiber. Fits: Cheap.*
 
 - 4 eggs
 - 1 cup milk

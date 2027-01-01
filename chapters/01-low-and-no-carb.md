@@ -2,7 +2,7 @@
 
 Breakfast is usually the most carb-heavy meal of the day: toast, cereal, pancakes, potatoes. This chapter builds the plate around eggs, meat, fish, cheese and vegetables instead.
 
-**Chapter rule:** 10 g total carbs or less per serving. Recipes at about 1 g are marked *No Carb*.
+**Chapter rule:** 10 g net carbs or less per serving. Net carbs are total carbs minus fiber. Recipes at about 1 g are marked *No Carb*.
 
 ## Recipes
 
@@ -15,7 +15,9 @@ Breakfast is usually the most carb-heavy meal of the day: toast, cereal, pancake
 
 ## Steak and Eggs with Herb Butter
 
-**Serves 2 | 20 minutes | About 1 g carbs**
+**Serves 2 | 20 minutes**
+
+*Per serving: about 1 g net carbs, 48 g protein, 0 g fiber. Fits: Low carb, High protein.*
 
 - 12 oz sirloin steak, about 1 inch thick
 - 2 tbsp butter, softened
@@ -32,7 +34,9 @@ Breakfast is usually the most carb-heavy meal of the day: toast, cereal, pancake
 
 ## Smoked Salmon Brunch Plate
 
-**Serves 2 | 15 minutes | About 9 g carbs**
+**Serves 2 | 15 minutes**
+
+*Per serving: about 6 g net carbs, 31 g protein, 3 g fiber. Fits: Low carb, High protein.*
 
 - 4 eggs
 - 6 oz smoked salmon
@@ -48,7 +52,9 @@ Breakfast is usually the most carb-heavy meal of the day: toast, cereal, pancake
 
 ## Cream Cheese Pancakes
 
-**Serves 2 | 15 minutes | About 7 g carbs**
+**Serves 2 | 15 minutes**
+
+*Per serving: about 5 g net carbs, 19 g protein, 2 g fiber. Fits: Low carb.*
 
 - 4 oz cream cheese, softened
 - 4 eggs
@@ -64,7 +70,9 @@ Breakfast is usually the most carb-heavy meal of the day: toast, cereal, pancake
 
 ## Mushroom, Spinach and Gruyère Frittata
 
-**Serves 4 | 30 minutes | About 4 g carbs**
+**Serves 4 | 30 minutes**
+
+*Per serving: about 3 g net carbs, 22 g protein, 1 g fiber. Fits: Low carb.*
 
 - 1 tbsp butter
 - 8 oz mushrooms, sliced

@@ -24,6 +24,8 @@ Cook once, and breakfast is handled for days. Everything here is made in a batch
 
 **Makes 12 (6 servings) | 35 minutes**
 
+*Per serving: about 3 g net carbs, 16 g protein, 1 g fiber. Fits: Low carb, Cheap, Meal prep.*
+
 - 10 eggs
 - ½ cup milk
 - ½ tsp salt, plus pepper
@@ -44,6 +46,8 @@ Cook once, and breakfast is handled for days. Everything here is made in a batch
 
 **Makes 8 | 45 minutes**
 
+*Per serving: about 39 g net carbs, 29 g protein, 5 g fiber. Fits: Cheap, Meal prep.*
+
 - 1 lb breakfast sausage
 - 10 eggs, beaten
 - 1 can (15 oz) black beans, drained and rinsed
@@ -62,6 +66,8 @@ Cook once, and breakfast is handled for days. Everything here is made in a batch
 ## Overnight Oats, Four Ways
 
 **Makes 4 jars | 10 minutes, plus overnight**
+
+*Per serving: about 42 g net carbs, 15 g protein, 9 g fiber. Fits: Cheap, Meal prep, High fiber.*
 
 Base, divided among 4 jars:
 
@@ -88,6 +94,8 @@ Pick a flavor for each jar:
 ## Sheet-Pan Sausage and Sweet Potato
 
 **Serves 4 | 40 minutes**
+
+*Per serving: about 37 g net carbs, 17 g protein, 7 g fiber. Fits: Meal prep.*
 
 - 1½ lb sweet potatoes, cut into ¾-inch cubes
 - 2 bell peppers, chopped
