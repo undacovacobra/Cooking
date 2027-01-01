@@ -2,88 +2,77 @@
 <html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Breakfast & brunch cookbook</title>
-<meta name="claude:search" content="An interactive breakfast and brunch cookbook. Pick needs such as low carb, high protein or high fiber, enter ingredients to use up, mark allergies, and it lists the recipes that fit. Sort by popularity, name, time, calories or any macro. Tap an ingredient to swap it and the nutrition updates. Egg-yolk yellow page with an illustrated plate that fills as needs are picked; a recipe finder and substitution guide.">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Chango&family=Figtree:wght@400;600;700&display=swap">
+<meta name="claude:search" content="An interactive breakfast and brunch cookbook with a photo for every recipe. Pick needs such as low carb, high protein or high fiber, enter ingredients to use up, mark allergies, and it lists the recipes that fit. Sort by popularity, name, time, calories or any macro. Tap an ingredient to swap it. Bright white food-blog look with large portrait photos and lemon yellow accents; a recipe finder and substitution guide.">
+<meta name="description" content="44 breakfast and brunch recipes you can filter, sort and adapt.">
+<meta name="theme-color" content="#ffffff">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/icon-192.png"><link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Jost:wght@400;500;600&family=Newsreader:opsz,wght@6..72,400;6..72,500&display=swap">
 <style>
-:root{color-scheme:light dark;--yolk:light-dark(#ffc629,#3a2a05);--bg:light-dark(#fff,#17130c);--ink:light-dark(#2a1c0b,#fff3d6);--soft:light-dark(#6b5a42,#c9b892);--line:light-dark(#e9dfcc,#40351f);--red:light-dark(#c9281c,#ff8271);--on:light-dark(#fff,#2a0b07)}
-:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
-*{box-sizing:border-box;min-width:0}
-body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Figtree,system-ui,sans-serif;overflow-x:clip}
-button,input{font:inherit;color:inherit}button{cursor:pointer}
-:focus-visible{outline:3px solid var(--red);outline-offset:3px}
-header,main,footer{padding:28px max(5vw,16px,calc((100vw - 1240px)/2))}
-header{background:var(--yolk);display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:32px;align-items:center}
-h1,h2{font-family:Chango,"Arial Black",sans-serif;font-weight:400;line-height:1.08;margin:0;text-wrap:balance}
-h1{font-size:clamp(32px,4.6vw,52px)}header p{max-width:46ch;margin:14px 0 18px}
-#needs{display:flex;flex-wrap:wrap;gap:10px}
-#needs button{min-height:48px;padding:8px 16px;border:2px solid var(--ink);border-radius:26px;background:transparent;font-weight:700}
-#needs small{font-size:14px;font-weight:400;margin-left:6px}
-#needs [aria-pressed=true]{background:var(--ink);color:var(--yolk)}
-form{margin-top:22px}form label{font-weight:700;display:block;margin-bottom:6px}form div{display:flex;gap:8px;max-width:460px}
-#have{flex:1;height:48px;border:2px solid var(--ink);border-radius:10px;padding:0 14px;background:var(--bg);font-size:16px}
-form .plain{border-color:var(--ink)}
-#chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}#chips button{min-height:44px;border:0;border-radius:10px;padding:0 14px;background:var(--red);color:var(--on);font-weight:600}
-#avoid{margin-top:14px;max-width:560px}#avoid summary{min-height:44px;display:flex;align-items:center;gap:8px;font-weight:700;cursor:pointer;list-style:none}#avoid summary::after{content:"+";font-size:22px}#avoid[open] summary::after{content:"–"}#avoid summary::-webkit-details-marker{display:none}
-#allergy{display:flex;flex-wrap:wrap;gap:8px}#avoid p{font-size:14px;margin:10px 0 0;max-width:60ch}#allergy .plain{border-color:var(--ink)}#allergy [aria-pressed=true]{border-color:var(--red)}
-.bar label{display:flex;align-items:center;gap:8px;font-size:14px;color:var(--soft)}.bar h2{flex-basis:100%}
-select{height:46px;font:600 16px Figtree,system-ui,sans-serif;color:var(--ink);background:var(--bg);border:2px solid var(--line);border-radius:10px;padding:0 10px;max-width:100%}
-.warn{color:var(--red);font-size:14px;font-weight:600}
-#body .ing{padding:0;border-bottom:1px solid var(--line)}#body .ing summary{min-height:46px;display:flex;align-items:center;justify-content:space-between;gap:14px;cursor:pointer;list-style:none;padding:8px 0}#body .ing summary::-webkit-details-marker{display:none}
-.ing summary em{font-style:normal;font-size:14px;font-weight:600;color:var(--red);flex:none}.ing summary small{display:block;font-size:14px;color:var(--soft);font-weight:400}.ing.hit summary>span{font-weight:700}
-.opts{display:grid;gap:8px;padding:4px 0 16px}.opts button{text-align:left;border:2px solid var(--line);border-radius:10px;background:none;padding:10px 14px}.opts button[aria-pressed=true]{border-color:var(--ink);background:var(--yolk)}.opts button:disabled{opacity:.6;cursor:not-allowed}.opts b,.opts span{display:block}.opts span{font-size:14px}
-.uses{color:var(--red);font-size:15px;font-weight:600}#note{margin:0 0 18px;max-width:70ch}
-#body li.hit{font-weight:700;color:var(--red)}
-#plate{width:100%;max-width:440px;justify-self:center;display:block}
-#plate g[data-n]{opacity:.16;transition:opacity .25s}#plate g.on{opacity:1}
-.bar{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin-bottom:20px}
-.bar h2{font-size:24px;flex:1 1 260px}
-#find{flex:1 1 200px;max-width:320px;height:46px;border:2px solid var(--line);border-radius:10px;padding:0 14px;background:var(--bg);font-size:16px}
-.plain{min-height:46px;padding:0 16px;border:2px solid var(--line);border-radius:10px;background:none;font-weight:600}
-.plain[aria-pressed=true]{background:var(--red);border-color:var(--red);color:var(--on)}
-#list{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,290px),1fr));gap:0 32px;list-style:none;margin:0;padding:0}
-#list button{width:100%;height:100%;text-align:left;background:none;border:0;border-top:2px solid var(--line);padding:18px 0 22px;display:flex;flex-direction:column;gap:8px}
-#list button:hover b{color:var(--red)}
-#list b{font-size:20px;line-height:1.2}.soft{color:var(--soft);font-size:14px}
-.nums{display:flex;flex-wrap:wrap;gap:4px 16px;margin-top:auto;padding-top:4px;font-size:14px}.nums span{display:block}.nums strong{display:block;font-size:20px;line-height:1.2}
-#none{padding:24px 0}
-dialog{width:min(720px,calc(100vw - 24px));max-height:calc(100dvh - 32px);overflow:auto;border:0;border-radius:16px;padding:0;background:var(--bg);color:var(--ink)}
-dialog::backdrop{background:#1a1005b0}
-.top{background:var(--yolk);padding:22px 24px}.top h2{font-size:clamp(25px,4vw,34px);margin:14px 0 8px}
-.top div{display:flex;gap:10px;justify-content:space-between}.top .plain{border-color:var(--ink)}.top .plain[aria-pressed=true]{border-color:var(--red)}
-.top .nums{justify-content:flex-start;gap:26px}
-#body{padding:10px 24px 28px}#body li{margin:7px 0}#body ul{list-style:none;padding:0}
-#body ul li{border-bottom:1px solid var(--line);padding-bottom:7px}#body ol{padding-left:24px}#body ol li{margin:12px 0}
-footer{color:var(--soft);font-size:14px;border-top:2px solid var(--line)}footer p{max-width:75ch;margin:0}
-@media(max-width:640px){header{grid-template-columns:minmax(0,1fr);gap:14px;padding-block:22px}#plate{max-width:250px;order:-1}}
-@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+:root{--ink:#2b2a27;--soft:#6a675f;--line:#e6e3da;--lemon:#ffe066;--pale:#fff9dd;--red:#a8321d}
+*{box-sizing:border-box;min-width:0}html{background:#fff}[hidden]{display:none!important}
+body{margin:0;color-scheme:light;background:#fff;color:var(--ink);font:400 17px/1.6 Jost,"Century Gothic",system-ui,sans-serif;overflow-x:clip}
+button,input,select{font:inherit;color:inherit}button{cursor:pointer}img{display:block;width:100%;height:auto;object-fit:cover}
+:focus-visible{outline:3px solid #b98900;outline-offset:3px}a{color:inherit}
+h1,h2,h3,#list b,#lead b{font-family:Newsreader,Georgia,serif;font-weight:400;line-height:1.15;margin:0;text-wrap:balance}
+header,main,footer{padding-inline:max(5vw,16px,calc((100vw - 1240px)/2))}
+.top{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:8px 24px;padding-block:18px;border-bottom:1px solid var(--line)}
+.top h1{font-size:clamp(25px,3vw,34px);display:flex;align-items:center;gap:10px}.top svg{width:34px;flex:none}
+nav{display:flex;flex-wrap:wrap;gap:4px 22px;align-items:center}nav a,nav button{min-height:44px;display:inline-flex;align-items:center;text-decoration:none;background:none;border:0;padding:0;font-weight:500}nav a:hover,nav button:hover{text-decoration:underline;text-decoration-color:var(--lemon);text-decoration-thickness:4px;text-underline-offset:5px}
+#install{background:var(--lemon);padding:0 18px;border-radius:24px}#how{background:var(--pale);padding:12px 18px;margin:14px 0 0}
+#lead{display:grid;grid-template-columns:1.55fr 1fr 1fr;gap:18px;padding-block:22px 10px;align-items:start}
+#lead button,#list button{background:none;border:0;padding:0;text-align:left;display:block;width:100%}
+#lead img{height:clamp(300px,42vw,540px)}#lead b{display:block;font-size:clamp(19px,2vw,26px);padding-top:12px}#lead button:hover b,#list button:hover b{text-decoration:underline;text-decoration-color:var(--lemon);text-decoration-thickness:4px;text-underline-offset:5px}
+main{padding-block:26px 60px}main>h2{text-align:center;font-size:clamp(28px,3.4vw,40px)}main>h2+p{text-align:center;margin:8px auto 24px;color:var(--soft)}
+#needs{display:flex;justify-content:center;flex-wrap:wrap;gap:20px 34px}
+#needs button{width:132px;background:none;border:0;padding:0;text-align:center}#needs img{width:124px;height:124px;border-radius:50%;margin:0 auto 10px;border:4px solid #fff;box-shadow:0 0 0 2px transparent}
+#needs b{display:block;font-weight:500;line-height:1.3}#needs small{font-size:14px;color:var(--soft)}#needs button:hover img{box-shadow:0 0 0 2px var(--line)}#needs [aria-pressed=true] img{box-shadow:0 0 0 5px var(--lemon)}#needs [aria-pressed=true] b{text-decoration:underline;text-decoration-color:var(--lemon);text-decoration-thickness:4px;text-underline-offset:4px}
+.tools{background:var(--pale);margin:34px 0 30px;padding:24px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:20px 40px;align-items:start}
+form label{font-weight:500;display:block;margin-bottom:8px}form div{display:flex;gap:8px}
+input,select{height:46px;border:1px solid #b9b4a5;border-radius:4px;background:#fff;padding:0 12px;font-size:16px;max-width:100%}#have{flex:1}
+.plain{min-height:46px;padding:0 18px;border:1px solid #b9b4a5;border-radius:4px;background:#fff;font-weight:500}.plain[aria-pressed=true]{background:var(--ink);border-color:var(--ink);color:#fff}form .plain{background:var(--lemon);border-color:var(--lemon)}
+#chips{display:flex;flex-wrap:wrap;gap:8px}#chips:not(:empty){margin-top:10px}#chips button{min-height:44px;border:0;border-radius:22px;padding:0 16px;background:var(--lemon);font-weight:500}
+#asum{font-weight:500;cursor:pointer;min-height:34px}#allergy{display:flex;flex-wrap:wrap;gap:8px;margin-top:4px}#avoid p{font-size:14px;color:var(--soft);margin:10px 0 0}
+.bar{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin-bottom:26px}.bar h2{font-size:28px;flex:1 0 100%}.bar label{display:flex;align-items:center;gap:8px;color:var(--soft);font-size:15px}.bar select{color:var(--ink)}#find{flex:1 1 220px}
+#list{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:34px 22px;align-items:start;list-style:none;margin:0;padding:0}
+#list img{aspect-ratio:4/5;margin-bottom:12px;background:var(--line)}#list b{display:block;font-size:21px;margin-bottom:4px}#list span{display:block;font-size:14px;line-height:1.45;color:var(--soft)}
+#list .uses,#list .warn,.warn{color:var(--red)!important;font-weight:500}#note,#none{font-size:18px}
+dialog{width:min(1060px,100vw);max-width:none;height:100dvh;max-height:none;overflow:auto;border:0;padding:0;margin:0 auto;background:#fff;color:var(--ink)}dialog::backdrop{background:#2b2a27b3}
+.acts{position:sticky;top:0;z-index:1;background:#fff;display:flex;justify-content:space-between;padding:12px 24px;border-bottom:1px solid var(--line)}
+.head{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:36px;padding:28px 24px;align-items:center}.head img{aspect-ratio:4/5;max-height:560px}.head h2{font-size:clamp(32px,4.4vw,50px);margin-bottom:14px}#credit{font-size:13px;color:var(--soft);margin:22px 0 0}
+.nums{display:flex;flex-wrap:wrap;gap:10px 24px;margin-top:20px;padding-top:18px;border-top:1px solid var(--line);font-size:14px;color:var(--soft)}.nums strong{display:block;font:400 30px/1.1 Newsreader,Georgia,serif;color:var(--ink)}
+#body{padding:0 24px 50px}.cols{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:28px;align-items:start}.cols section:first-child{background:var(--pale);padding:22px}.cols section:last-child{padding:22px 0}#body h3{font-size:28px}.soft{color:var(--soft);font-size:15px;margin:6px 0 12px}
+#body ol{list-style:none;counter-reset:s;padding:0;margin:0}#body ol li{counter-increment:s;padding:0 0 18px 48px;position:relative}#body ol li::before{content:counter(s);position:absolute;left:0;top:0;width:32px;height:32px;border-radius:50%;background:var(--lemon);display:grid;place-items:center;font-weight:500}
+.ing{border-bottom:1px solid #e9dfae}.ing summary{min-height:46px;display:flex;align-items:center;justify-content:space-between;gap:14px;cursor:pointer;list-style:none;padding:8px 0}.ing summary::-webkit-details-marker{display:none}.ing em{font-style:normal;font-size:14px;text-decoration:underline;text-underline-offset:3px;flex:none}.ing small{display:block;font-size:14px;color:var(--soft)}.ing.hit summary>span{font-weight:600}
+.opts{display:grid;gap:8px;padding:4px 0 16px}.opts button{text-align:left;border:1px solid #cfc79f;border-radius:4px;background:#fff;padding:10px 14px}.opts button[aria-pressed=true]{background:var(--lemon);border-color:var(--ink)}.opts button:disabled{opacity:.6;cursor:not-allowed}.opts b{font-weight:600;display:block}.opts span{display:block;font-size:14px}
+footer{background:var(--pale);padding-block:34px;font-size:15px}footer p{max-width:80ch;margin:0 0 12px}footer summary{cursor:pointer;font-weight:500;min-height:40px}#credits{columns:3 240px;padding:0;list-style:none}
+@media(max-width:900px){#needs{gap:20px 14px}#needs button{width:112px}#needs img{width:104px;height:104px}#list{grid-template-columns:repeat(3,minmax(0,1fr))}.tools{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:620px){body{font-size:16px}#list{grid-template-columns:repeat(2,minmax(0,1fr));gap:26px 14px}#list b{font-size:18px}#lead{grid-template-columns:1fr 1fr;gap:12px}#lead button:first-child{grid-column:1/-1}#lead img{height:46vw}#lead button:first-child img{height:88vw}#needs{flex-wrap:nowrap;justify-content:flex-start;overflow-x:auto;gap:12px;padding:8px}#needs button{flex:0 0 96px}#needs img{width:88px;height:88px}#needs b{font-size:15px}.tools{margin-inline:-16px;padding:20px 16px}.head,.cols{grid-template-columns:minmax(0,1fr);gap:20px}.head{padding:0 0 20px}.head img{max-height:440px}.head>div,#body{padding-inline:16px}.cols section:first-child{margin-inline:-16px;padding:20px 16px}.acts{padding:10px 16px}.bar label{flex:1 1 150px}.bar select{flex:1}}
+@media(prefers-reduced-motion:no-preference){#list img,#lead img{transition:opacity .2s}#list button:hover img,#lead button:hover img{opacity:.9}}
 </style></head><body>
-<header><div><h1>Breakfast & brunch cookbook</h1>
-<p>Pick everything you need from breakfast. You'll see only the recipes that do all of it.</p>
+<header><div class="top"><h1><svg viewBox="0 0 40 40" aria-hidden="true"><path d="M7 21C4 11 13 8 19 6c7-3 15 3 14 11 4 7-1 15-9 15-7 5-17-1-17-11z" fill="#fff" stroke="#2b2a27" stroke-width="1.6"/><circle cx="20" cy="20" r="7.5" fill="#ffd23f"/></svg>Breakfast & brunch</h1>
+<nav><a href="#recipes">Recipes</a><a href="#pantry">Use up what I have</a><a href="#avoid">Allergies</a><button id="install" hidden>Get the app</button></nav></div>
+<p id="how" hidden>On iPhone or iPad, open this page in Safari, tap Share, then Add to Home Screen. On a computer or Android, open the browser menu and choose Install app.</p>
+<div id="lead"></div></header>
+<main id="recipes"><h2>What do you need from breakfast?</h2><p>Pick one or more. You'll see only the recipes that do all of it.</p>
 <div id="needs" role="group" aria-label="Needs"></div>
-<form id="pantry"><label for="have">Use up what I have</label><div><input id="have" list="foods" autocomplete="off" placeholder="Spinach, eggs"><button class="plain">Add</button></div><datalist id="foods"></datalist><span id="chips"></span></form>
-<details id="avoid"><summary id="asum">Allergies</summary><div id="allergy" role="group" aria-label="Allergies to avoid"></div><p>Recipes switch to a safe swap for anything you mark. Always read the package label too: brands and factories differ.</p></details></div>
-<svg id="plate" viewBox="0 0 400 400" aria-hidden="true">
-<circle cx="206" cy="210" r="186" fill="#8a5a00" opacity=".28"/><circle cx="200" cy="200" r="186" fill="#fff"/><circle cx="200" cy="200" r="146" fill="#f3eee4"/><path d="M70 130A146 146 0 0 1 270 72" fill="none" stroke="#d9d0bf" stroke-width="4"/>
-<g data-n="cheap"><path d="M206 92q-6-38 34-36l58 12q36 10 22 42l-14 66q-4 16-20 12l-72-16q-16-4-12-20z" fill="#a85d1f"/><path d="M218 96q-4-28 24-26l52 11q24 8 15 30l-14 60q-2 8-10 6l-62-14q-9-2-7-11z" fill="#efb765"/><path d="M234 88l46 10M230 112l60 13M228 136l40 9" stroke="#d2923d" stroke-width="5" stroke-linecap="round"/></g>
-<g data-n="low"><path d="M84 190c-22-34 4-64 20-92 12-20 40-18 48 4 10 30 34 58 10 88-20 24-60 26-78 0z" fill="#35601f"/><path d="M94 184c-16-26 6-52 20-76 8-14 24-12 30 4 8 26 26 48 8 70-16 18-44 20-58 2z" fill="#d5e07f"/><circle cx="124" cy="163" r="21" fill="#7b431c"/><circle cx="117" cy="156" r="7" fill="#b06c38"/></g>
-<g data-n="protein"><path d="M126 246c-6-34 30-50 62-48 30-20 76-4 80 30 26 26 6 66-30 64-22 26-66 24-80 0-26 2-44-22-32-46z" fill="#d8cdb8" transform="translate(4 6)"/><path d="M126 246c-6-34 30-50 62-48 30-20 76-4 80 30 26 26 6 66-30 64-22 26-66 24-80 0-26 2-44-22-32-46z" fill="#fff"/><circle cx="202" cy="248" r="34" fill="#f59a0b"/><circle cx="199" cy="244" r="30" fill="#ffb81c"/><ellipse cx="188" cy="233" rx="10" ry="6" fill="#fff" opacity=".8" transform="rotate(-35 188 233)"/></g>
-<g data-n="fiber" id="berries"></g>
-<g data-n="prep"><path d="M282 212h54q8 8 8 18v62q0 14-14 14h-42q-14 0-14-14v-62q0-10 8-18z" fill="#b9dbe3"/><path d="M276 246q16-8 33 0t33 0v46q0 12-12 12h-42q-12 0-12-12z" fill="#f2dfb6"/><path d="M276 246q16-8 33 0t33 0v12q-16 8-33 0t-33 0z" fill="#4b4a9b"/><rect x="278" y="196" width="62" height="18" rx="5" fill="#c9281c"/><path d="M284 232v58" stroke="#fff" stroke-width="5" stroke-linecap="round" opacity=".7"/></g>
-</svg></header>
-<main><div class="bar"><h2 id="count" aria-live="polite"></h2><input id="find" type="search" placeholder="Search recipe or ingredient" aria-label="Search recipe or ingredient"><label>Sort by <select id="sort"></select></label><button class="plain" id="dir"></button><label>Section <select id="chap"></select></label><button class="plain" id="faves">Saved only</button><button class="plain" id="clear">Show all</button></div>
+<div class="tools"><form id="pantry"><label for="have">Use up what I have</label><div><input id="have" list="foods" autocomplete="off" placeholder="Spinach, eggs"><button class="plain">Add</button></div><datalist id="foods"></datalist><span id="chips"></span></form>
+<details id="avoid" open><summary id="asum">Allergies</summary><div id="allergy" role="group" aria-label="Allergies to avoid"></div><p>Recipes switch to a safe swap for anything you mark. Always read the package label too: brands and factories differ.</p></details></div>
+<div class="bar"><h2 id="count" aria-live="polite"></h2><input id="find" type="search" placeholder="Search recipe or ingredient" aria-label="Search recipe or ingredient"><label>Sort by <select id="sort"></select></label><button class="plain" id="dir"></button><label>Section <select id="chap"></select></label><button class="plain" id="faves">Saved only</button><button class="plain" id="clear">Show all</button></div>
 <p id="note" hidden></p><ul id="list"></ul><p id="none" hidden></p></main>
-<footer><p>Low carb means 10 g net carbs or less per serving (total carbs minus fiber). High protein is 30 g or more, and high fiber is 8 g or more. Numbers are estimates from typical ingredient values, and the recipes are drafts that haven't been kitchen-tested. Popularity is our own ranking, based on national food polls and which dishes recur on reader-favorite lists. Each swap updates the nutrition estimate. The First Watch section is original recipes inspired by the restaurant, with no affiliation or endorsement. Don't rely on them for managing a medical condition.</p></footer>
-<dialog id="dlg" aria-labelledby="dt"><div class="top"><div><button class="plain" id="save"></button><button class="plain" id="close">Close</button></div><h2 id="dt"></h2><span id="dm"></span><div class="nums" id="dn"></div></div><div id="body"></div></dialog>
+<footer><p>Low carb means 10 g net carbs or less per serving (total carbs minus fiber). High protein is 30 g or more, and high fiber is 8 g or more. Numbers are estimates from typical ingredient values, and the recipes are drafts that haven't been kitchen-tested. Popularity is our own ranking, based on national food polls and which dishes recur on reader-favorite lists. Each swap updates the nutrition estimate. The First Watch section is original recipes inspired by the restaurant, with no affiliation or endorsement. Don't rely on them for managing a medical condition.</p><details><summary>Photo credits</summary><p>Photos show similar dishes, not these exact recipes. All are licensed <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a> and were cropped and brightened.</p><ul id="credits"></ul></details></footer>
+<dialog id="dlg" aria-labelledby="dt"><div class="acts"><button class="plain" id="close">Back to recipes</button><button class="plain" id="save"></button></div><div class="head"><img id="hero" alt="" width="720" height="900"><div><h2 id="dt"></h2><span id="dm"></span><div class="nums" id="dn"></div><p id="credit"></p></div></div><div id="body"></div></dialog>
 <script>{
 const R=/*RECIPES*/[];
 const A=/*ALLERGENS*/{};
+const VERSION='/*VERSION*/';
 const N={low:'Low carb',cheap:'Cheap',protein:'High protein',prep:'Meal prep',fiber:'High fiber'};
 // key: [label, value, highest first by default, button text for descending and ascending]
 const HI=['Highest first','Lowest first'];
 const mins=r=>{const m=r.meta[1].split(', plus')[0];return 60*(m.match(/(\d+) hour/)?.[1]||0)+ +(m.match(/(\d+) minute/)?.[1]||0)};
 const SORT={pop:['Popularity',r=>-r.rank,1,['Most popular first','Least popular first']],name:['Name',r=>r.title,0,['Z to A','A to Z']],protein:['Protein',r=>r.now.protein,1,HI],fiber:['Fiber',r=>r.now.fiber,1,HI],net:['Net carbs',r=>r.now.net,0,HI],fat:['Fat',r=>r.now.fat,0,HI],cal:['Calories',r=>r.now.cal,0,HI],time:['Time (not counting chilling)',mins,0,['Longest first','Quickest first']]};
 const $=i=>document.getElementById(i);
-let S={needs:['low','fiber'],have:[],faves:[],avoid:[],picks:{},sort:'pop',desc:1,chap:'',only:false,q:''},open=null,row=-1;
+let S={needs:[],have:[],faves:[],avoid:[],picks:{},sort:'pop',desc:1,chap:'',only:false,q:''},open=null,row=-1;
 try{const o=JSON.parse(localStorage.getItem('cookbook')||'{}');
  if(Array.isArray(o.needs))S.needs=o.needs.filter(n=>n in N);
  if(Array.isArray(o.have))S.have=o.have.filter(h=>typeof h==='string');
@@ -121,10 +110,13 @@ const match=needs=>R.filter(r=>needs.every(n=>r.fits.includes(n))&&!r.cur.some(c
 const find=needs=>{const m=match(needs);if(!S.have.length)return{m,best:0};const best=Math.max(0,...m.map(r=>used(r).length));return{m:best?m.filter(r=>used(r).length===best):[],best}};
 const order=m=>{const f=SORT[S.sort][1],k=S.desc?-1:1;return m.sort((a,b)=>{const x=f(a),y=f(b);return k*(typeof x==='string'?x.localeCompare(y):x-y)||a.rank-b.rank})};
 const nums=r=>[['cal','calories'],['protein','g protein'],['net','g net carbs'],['fiber','g fiber'],['fat','g fat']].map(([k,l])=>`<span><strong>${k==='cal'?Math.round(r.now[k]/10)*10:Math.round(r.now[k])}</strong>${l}</span>`).join('');
+const stat=r=>{const g=(k,l)=>`${Math.round(r.now[k])} g ${l}`,c=`${Math.round(r.now.cal/10)*10} calories`,x={net:g('net','net carbs'),fiber:g('fiber','fiber'),fat:g('fat','fat')}[S.sort];return [c,g('protein','protein'),x].filter(Boolean).join(' · ')};
 const list=a=>a.map(k=>A[k].toLowerCase()).join(', ');
-$('berries').innerHTML=[[128,300],[164,318],[146,338],[184,344]].map(([x,y])=>`<circle cx="${x}" cy="${y}" r="17" fill="#b3123f"/>`+[[-7,-6],[6,-8],[0,2],[-9,6],[9,5]].map(([a,b])=>`<circle cx="${x+a}" cy="${y+b}" r="6" fill="#e2335f"/>`).join('')).join('');
 $('foods').innerHTML=['Almond flour','Avocado','Bacon','Banana','Bell pepper','Black beans','Bread','Broccoli','Cabbage','Carrot','Cheddar','Chia seeds','Chicken breast','Chickpeas','Cottage cheese','Cream cheese','Eggs','Flaxseed','Greek yogurt','Ground turkey','Lentils','Milk','Mushrooms','Oats','Onion','Peanut butter','Pear','Potatoes','Raspberries','Salsa','Sausage','Smoked salmon','Spinach','Steak','Sweet potatoes','Tomatoes','Tortillas','Tuna','White beans'].map(f=>`<option value="${f}">`).join('');
-$('needs').innerHTML=Object.entries(N).map(([k,l])=>`<button id="n-${k}" data-k="${k}">${l}<small></small></button>`).join('');
+const PIC={low:'Denver Omelet',cheap:'Black Bean Breakfast Tacos',protein:'Steak and Eggs with Herb Butter',prep:'Overnight Oats, Four Ways',fiber:'Chia Superfood Bowl'};
+const pic=t=>'photos/'+R.find(r=>r.title===t).photo.file;
+$('needs').innerHTML=Object.entries(N).map(([k,l])=>`<button id="n-${k}" data-k="${k}"><img src="${pic(PIC[k])}" alt="" width="720" height="900"><b>${l}</b><small></small></button>`).join('');
+$('lead').innerHTML=['Fluffy Buttermilk Pancakes','Eggs Benedict with Blender Hollandaise','Chickpea Shakshuka'].map(t=>`<button data-i="${R.findIndex(r=>r.title===t)}"><img src="${pic(t)}" alt="" width="720" height="900"><b>${t}</b></button>`).join('');
 $('allergy').innerHTML=Object.entries(A).map(([k,l])=>`<button type="button" class="plain" id="a-${k}" data-k="${k}">${l}</button>`).join('');
 $('sort').innerHTML=Object.entries(SORT).map(([k,v])=>`<option value="${k}">${v[0]}</option>`).join('');
 $('chap').innerHTML='<option value="">Whole book</option>'+[...new Set(R.map(r=>r.chapter))].map(c=>`<option>${esc(c)}</option>`).join('');
@@ -132,13 +124,12 @@ function draw(){
  R.forEach(settle);
  const {m,best}=find(S.needs);order(m);
  for(const b of $('needs').children){const k=b.dataset.k,on=S.needs.includes(k);b.setAttribute('aria-pressed',on);
-  b.lastChild.textContent=on?'':find([...S.needs,k]).m.length}
+  const c=on?m.length:find([...S.needs,k]).m.length;b.lastChild.textContent=`${c} recipe${c===1?'':'s'}`}
  for(const b of $('allergy').children)b.setAttribute('aria-pressed',S.avoid.includes(b.dataset.k));
  $('asum').textContent=S.avoid.length?'Avoiding: '+list(S.avoid):'Allergies';
  $('sort').value=S.sort;$('chap').value=S.chap;$('dir').textContent=SORT[S.sort][3][S.desc?0:1];
- document.querySelectorAll('#plate g[data-n]').forEach(g=>g.classList.toggle('on',!S.needs.length||S.needs.includes(g.dataset.n)));
  const names=S.needs.map((n,i)=>i?N[n].toLowerCase():N[n]).join(' + ');
- $('count').textContent=`${names?names+': ':''}${m.length} recipe${m.length===1?'':'s'}`;
+ $('count').textContent=`${names?names+': ':S.chap?S.chap+': ':''}${m.length} recipe${m.length===1?'':'s'}`;
  $('chips').innerHTML=S.have.map((h,i)=>`<button type="button" data-i="${i}" aria-label="Remove ${esc(h)}">${esc(h)} ×</button>`).join('');
  const gone=S.have.filter(h=>!R.some(r=>r.lines.some(l=>lineHas(l,h)))),n=S.have.length,say=[];
  if(gone.length)say.push(`Nothing in the book uses ${gone.join(' or ')} yet.`);
@@ -147,7 +138,7 @@ function draw(){
  $('note').hidden=!say.length;$('note').textContent=say.join(' ');
  $('faves').setAttribute('aria-pressed',S.only);
  $('list').innerHTML=m.map(r=>{const k=r.cur.filter(c=>c.s).length,c=[...new Set(r.cur.flatMap(c=>c.check))];
-  return `<li><button data-i="${R.indexOf(r)}"><b>${esc(r.title)}</b><span class="soft">${esc(r.meta.join(', '))}${S.faves.includes(r.title)?', saved':''}</span><span class="soft">${r.fits.length?r.fits.map(t=>N[t]).join(' · '):esc(r.chapter)}</span>${n?`<span class="uses">Uses ${esc(used(r).join(', '))}</span>`:''}${k?`<span class="soft">${k} ingredient${k>1?'s':''} swapped</span>`:''}${c.length?`<span class="warn">Check labels for ${list(c)}</span>`:''}<span class="nums">${nums(r)}</span></button></li>`}).join('');
+  return `<li><button data-i="${R.indexOf(r)}"><img src="photos/${esc(r.photo.file)}" alt="" loading="lazy" width="720" height="900"><b>${esc(r.title)}</b><span>${esc(r.meta[1].split(', plus')[0])}${S.faves.includes(r.title)?' · Saved':''}</span><span>${stat(r)}</span>${n?`<span class="uses">Uses ${esc(used(r).join(', '))}</span>`:''}${k?`<span>${k} ingredient${k>1?'s':''} swapped</span>`:''}${c.length?`<span class="warn">Check labels for ${list(c)}</span>`:''}</button></li>`}).join('');
  $('none').hidden=!!m.length||!!say.length;
  $('none').textContent=S.only&&!S.faves.length?'Nothing saved yet. Open a recipe and choose Save.':'No recipe matches all of that. Remove a need, change the search, or choose Show all.';
  if(open)recipe();
@@ -161,7 +152,11 @@ function recipe(){
  const r=open,on=S.faves.includes(r.title);
  $('dt').textContent=r.title;$('dm').textContent=r.meta.join(', ')+'. Section: '+r.chapter;$('dn').innerHTML=nums(r);
  $('save').textContent=on?'Saved':'Save';$('save').setAttribute('aria-pressed',on);
- $('body').innerHTML=`<p class="soft">Tap any ingredient to see what you can use instead.${r.cur.some(c=>c.s)?' The steps below describe the original, so follow the note under each swap.':''}${Object.keys(S.picks[r.title]||{}).length?' <button class="plain" id="undo">Undo my swaps</button>':''}</p>`+r.parts.map(p=>typeof p==='string'?p:Array.from({length:p[1]-p[0]},(_,k)=>item(p[0]+k)).join('')).join('');
+ $('hero').src='photos/'+r.photo.file;$('hero').alt='A dish similar to '+r.title;
+ $('credit').innerHTML=`Photo of a similar dish: <a href="${esc(r.photo.source)}" target="_blank" rel="noopener">${esc(r.photo.by)}</a>, <a href="${esc(r.photo.license)}" target="_blank" rel="noopener">CC BY 2.0</a>, cropped and brightened.`;
+ const cut=r.parts.findIndex(p=>typeof p==='string'&&p.startsWith('<ol>')),show=a=>a.map(p=>typeof p==='string'?p:Array.from({length:p[1]-p[0]},(_,k)=>item(p[0]+k)).join('')).join('');
+ const lead=r.parts.slice(0,cut),note=typeof lead[0]==='string'&&lead[0].startsWith('<p><i>')?lead.shift():'';
+ $('body').innerHTML=`${note}<div class="cols"><section><h3>Ingredients</h3><p class="soft">Tap any ingredient to see what you can use instead.${Object.keys(S.picks[r.title]||{}).length?' <button class="plain" id="undo">Undo my swaps</button>':''}</p>${show(lead)}</section><section><h3>Instructions</h3>${r.cur.some(c=>c.s)?'<p class="soft">These steps describe the original, so follow the note under each swap.</p>':''}${show(r.parts.slice(cut))}</section></div>`;
 }
 const flip=(a,k)=>a.includes(k)?a.filter(x=>x!==k):[...a,k];
 $('needs').onclick=e=>{const b=e.target.closest('button');if(!b)return;const t=flip(S.needs,b.dataset.k);S.needs=Object.keys(N).filter(n=>t.includes(n));keep();draw()};
@@ -175,7 +170,7 @@ $('find').oninput=e=>{S.q=e.target.value.trim();draw()};
 $('faves').onclick=()=>{S.only=!S.only;draw()};
 // Allergies stay on: clearing them by accident would be unsafe.
 $('clear').onclick=()=>{S.needs=[];S.have=[];S.only=false;S.chap='';S.q=$('find').value='';keep();draw()};
-$('list').onclick=e=>{const b=e.target.closest('button');if(!b)return;open=R[b.dataset.i];row=-1;recipe();$('dlg').showModal();$('dlg').scrollTop=0};
+$('lead').onclick=$('list').onclick=e=>{const b=e.target.closest('button');if(!b)return;open=R[b.dataset.i];row=-1;recipe();$('dlg').showModal();$('dlg').scrollTop=0};
 $('body').onclick=e=>{
  if(e.target.id==='undo'){delete S.picks[open.title];row=-1;keep();draw();return}
  const b=e.target.closest('.opts button');if(!b)return;
@@ -187,4 +182,16 @@ $('close').onclick=()=>$('dlg').close();
 $('dlg').onclose=()=>{open=null};
 $('dlg').onclick=e=>{if(e.target===$('dlg'))$('dlg').close()};
 draw();
+$('credits').innerHTML=R.map(r=>`<li>${esc(r.title)}: <a href="${esc(r.photo.source)}" target="_blank" rel="noopener">${esc(r.photo.by)}</a></li>`).join('');
+// App install and automatic updates. Only on the hosted site, not inside another page.
+if(self===top&&location.protocol.startsWith('http')&&isSecureContext&&'serviceWorker'in navigator){
+ navigator.serviceWorker.register('sw.js').catch(()=>{});
+ const installed=matchMedia('(display-mode: standalone)').matches||navigator.standalone,box=$('install');let ask=null;
+ if(!installed){box.hidden=false;addEventListener('beforeinstallprompt',e=>{e.preventDefault();ask=e})}
+ box.onclick=async()=>{if(ask){ask.prompt();const c=await ask.userChoice;ask=null;if(c.outcome==='accepted')box.hidden=true}else{$('how').hidden=!$('how').hidden}};
+ addEventListener('appinstalled',()=>{box.hidden=true;$('how').hidden=true});
+ // When the app comes back into view, load the newest version unless a recipe is open or something is being typed.
+ const fresh=async()=>{try{const v=await(await fetch('version.json',{cache:'no-store'})).json();if(v.version!==VERSION&&!open&&!$('have').value&&!S.q)location.reload()}catch{}};
+ addEventListener('visibilitychange',()=>{if(!document.hidden)fresh()});$('dlg').addEventListener('close',fresh);setInterval(fresh,15*60*1000);
+}
 }</script></body></html>

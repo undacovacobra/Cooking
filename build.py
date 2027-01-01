@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
-"""Calculate nutrition, tag recipes, and build index.html from the chapter files."""
-import glob, html, itertools, json, re
+"""Calculate nutrition, tag recipes, and build public/index.html from the chapter files."""
+import glob, hashlib, html, itertools, json, re
 from pathlib import Path
 
 ROOT = Path(__file__).parent
@@ -285,6 +285,10 @@ def total(g):
     return sum(g) if isinstance(g, list) else g
 
 
+PHOTOS = json.loads((ROOT / "photos.json").read_text())
+for p in PHOTOS.values():
+    assert (ROOT / "public/photos" / p["file"]).exists(), p["file"]
+
 recipes = []
 for path in sorted(glob.glob(str(ROOT / "chapters/*.md"))):
     source = Path(path).read_text()
@@ -310,7 +314,7 @@ for path in sorted(glob.glob(str(ROOT / "chapters/*.md"))):
                  + (f"Fits: {', '.join(NEEDS[t] for t in tags)}." if tags else "")).rstrip() + "*"
         sections[i] = f"{title}\n\n**{meta}**\n\n{line}\n\n{details.rstrip()}\n\n"
         recipes.append(dict(title=title, chapter=chapter, meta=meta.split(" | "), all_tags=tags, tags=[t for t in tags if t in extra.split()],
-                            nutrition=[round(x, 2) for x in (net, protein, fiber, fat)], rank=POPULARITY.index(title), items=items, parts=parts))
+                            nutrition=[round(x, 2) for x in (net, protein, fiber, fat)], rank=POPULARITY.index(title), photo=PHOTOS[title], items=items, parts=parts))
     Path(path).write_text((head + sep + "## ".join(sections)).rstrip() + "\n")
 
 assert len(set(POPULARITY)) == len(recipes)
@@ -328,6 +332,12 @@ for r in recipes:
     del r["all_tags"]
 print(sum(len(r["items"]) for r in recipes), "ingredient lines,", sum(len(b["swaps"]) for b in SWAPS), "swaps")
 data = json.dumps(recipes, ensure_ascii=False).replace("<", "\\u003c")
-(ROOT / "index.html").write_text((ROOT / "template.html").read_text().replace("/*RECIPES*/[]", data)
-                                .replace("/*ALLERGENS*/{}", json.dumps(ALLERGENS)))
+page = (ROOT / "template.html").read_text().replace("/*RECIPES*/[]", data).replace("/*ALLERGENS*/{}", json.dumps(ALLERGENS))
+# The version changes whenever the page or a photo does. Installed apps compare it to know when to refresh.
+digest = hashlib.sha256(page.encode())
+for p in sorted((ROOT / "public/photos").glob("*.jpg")):
+    digest.update(p.read_bytes())
+version = digest.hexdigest()[:12]
+(ROOT / "public/index.html").write_text(page.replace("/*VERSION*/", version))
+(ROOT / "public/version.json").write_text(json.dumps({"version": version}) + "\n")
 print(len(recipes), "recipes")

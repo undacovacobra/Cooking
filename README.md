@@ -15,10 +15,18 @@
 
 ## Interactive version
 
-Open `index.html` in a browser. Pick one or more needs and it shows only the recipes that meet all of them.
+The website and installable app live in `public/`. Pick one or more needs and it shows only the recipes that meet all of them.
 Add ingredients you have on hand to find recipes that use them up. If none uses them all, it shows the ones that use the most.
 Choose allergies to avoid, or open a recipe and tap any ingredient to swap it. Nutrition updates with each swap.
 Sort by popularity, name, time, calories or any macro, in either direction.
+
+## Hosting
+
+Vercel serves `public/` as it is, with no build step. With the repository connected to a Vercel project, every push to the production branch goes live. Installed apps check for a new version when opened and refresh themselves. The last version also works offline.
+
+## Photos
+
+Every recipe has a photo of a similar dish, listed with its photographer and source in `photos.json`. They come from the Open Images dataset and are marked CC BY 2.0, so keep the credits. To use your own photo, replace the file in `public/photos/` and update its entry.
 
 ## Editing
 
@@ -27,7 +35,7 @@ The chapter files are the source. To add or change a recipe:
 1. Edit the chapter file.
 2. Add or update the recipe's ingredient weights in `build.py`. Mark it there if it is cheap or meal prep.
 3. Every ingredient needs a matching block in `swaps.txt`, which holds the substitutions and allergens. The build stops if one is missing.
-4. Run `python3 build.py`. This refreshes the nutrition line under each recipe and rebuilds `index.html`.
+4. Run `python3 build.py`. This refreshes the nutrition line under each recipe and rebuilds `public/index.html`.
 
 Low carb, high protein and high fiber are assigned from the calculated numbers:
 
