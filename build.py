@@ -298,6 +298,30 @@ PHOTOS = json.loads((ROOT / "photos.json").read_text())
 for p in PHOTOS.values():
     assert (ROOT / "public/photos" / p["file"]).exists(), p["file"]
 
+IDEA_PHOTOS = json.loads((ROOT / "idea_photos.json").read_text())
+for p in IDEA_PHOTOS.values():
+    assert (ROOT / "public/photos" / p["file"]).exists(), p["file"]
+
+PANTRY = []
+for l in (ROOT / "pantry.txt").read_text().splitlines():
+    if l and not l.startswith("#"):
+        i, label, group, pattern, has, check = (x.strip() for x in re.split(r"(?<=\s)\|", l))
+        PANTRY.append(dict(id=i, label=label, group=group, pattern=pattern, has=[x for x in has.split(", ") if x], check=[x for x in check.split(", ") if x]))
+assert all(a in ALLERGENS for f in PANTRY for a in f["has"] + f["check"])
+
+
+def foods(line):
+    """Foods a recipe line calls for, as groups where any one will do. Every line must name a food or water."""
+    if "optional" in line:
+        return []
+    rest, found = line, []
+    for f in PANTRY:
+        rest, n = re.subn(f["pattern"], " ", rest, flags=re.I)
+        if n: found.append(f["id"])
+    assert found or "water" in line, f"No food in pantry.txt for: {line}"
+    return [found] if "butter or oil" in line.lower() else [[f] for f in found]
+
+
 recipes = []
 for path in sorted(glob.glob(str(ROOT / "chapters/*.md"))):
     source = Path(path).read_text()
@@ -323,7 +347,7 @@ for path in sorted(glob.glob(str(ROOT / "chapters/*.md"))):
         line = (f"*Per serving: about {n['cal']} calories, {n['net']} g net carbs, {n['protein']} g protein, {n['fat']} g fat, {n['fiber']} g fiber. "
                  + (f"Fits: {', '.join(NEEDS[t] for t in tags)}." if tags else "")).rstrip() + "*"
         sections[i] = f"{title}\n\n**{meta}**\n\n{line}\n\n{details.rstrip()}\n\n"
-        recipes.append(dict(title=title, chapter=chapter, meta=meta.split(" | "), level=level(*meta.split(" | ")[1:]), all_tags=tags, tags=[t for t in tags if t in extra.split()],
+        recipes.append(dict(title=title, chapter=chapter, need=[n for i in items for n in foods(i["t"])] + ([["butter", "oil"]] if re.search(r"grease", details, re.I) else []) + ([["salt"]] if "Salt to taste" in details else []), meta=meta.split(" | "), level=level(*meta.split(" | ")[1:]), all_tags=tags, tags=[t for t in tags if t in extra.split()],
                             nutrition=[round(x, 2) for x in (net, protein, fiber, fat)], rank=POPULARITY.index(title), photo=PHOTOS[title], items=items, parts=parts))
     Path(path).write_text((head + sep + "## ".join(sections)).rstrip() + "\n")
 
@@ -344,6 +368,10 @@ for r in recipes:
 print(sum(len(r["items"]) for r in recipes), "ingredient lines,", sum(len(b["swaps"]) for b in SWAPS), "swaps")
 data = json.dumps(recipes, ensure_ascii=False).replace("<", "\\u003c")
 page = (ROOT / "template.html").read_text().replace("/*RECIPES*/[]", data).replace("/*ALLERGENS*/{}", json.dumps(ALLERGENS))
+pantry = [{k: v for k, v in f.items() if k != "pattern"} for f in PANTRY]
+for mark, value in (("/*PANTRY*/[]", json.dumps(pantry, ensure_ascii=False)), ("/*IDEA_PHOTOS*/{}", json.dumps(IDEA_PHOTOS, ensure_ascii=False).replace("<", "\\u003c")), ("/*IDEAS*/", (ROOT / "ideas.js").read_text())):
+    assert mark in page, mark
+    page = page.replace(mark, value)
 # The version changes whenever the page or a photo does. Installed apps compare it to know when to refresh.
 digest = hashlib.sha256(page.encode())
 for p in sorted((ROOT / "public/photos").glob("*.jpg")):

@@ -1,0 +1,95 @@
+# Foods for "Cook with only what I have": id | label | group | pattern in recipe lines | contains | check the label for
+# Order matters: each match is removed from the line before the next food is tried, so specific foods come first.
+peanutbutter | Peanut butter | Sweet and baking | peanut butter | peanut |
+almondbutter | Almond butter | Less common | almond butter | treenut |
+almondmilk | Almond milk | Less common | almond milk | treenut |
+almondflour | Almond flour | Less common | almond flour | treenut |
+nuts | Nuts | Sweet and baking | almonds\b|pecans|walnuts | treenut | peanut
+tortilla | Tortillas | Bread and grains | (?:flour\s|corn\s)?tortillas? | | wheat
+buns | Buns or English muffins | Less common | English muffins|buns? | wheat | egg, milk, sesame, soy
+bread | Bread | Bread and grains | bread|challah or brioche | wheat | egg, milk, sesame, soy
+condensed | Sweetened condensed milk | Less common | condensed milk | milk |
+buttermilk | Buttermilk | Dairy | buttermilk | milk |
+creamcheese | Cream cheese | Dairy | cream cheese | milk |
+cottage | Cottage cheese | Dairy | cottage cheese | milk |
+cream | Cream or half-and-half | Dairy | heavy cream|half-and-half | milk |
+yogurt | Yogurt | Dairy | yogurt | milk |
+ricotta | Ricotta | Less common | ricotta | milk |
+gruyere | Gruyère | Less common | Gruyère | milk |
+gouda | Gouda | Less common | Gouda | milk |
+brie | Brie | Less common | Brie | milk |
+cheddar | Cheddar or other cheese | Dairy | cheddar | milk |
+butter | Butter | Dairy | butter | milk |
+milk | Milk | Dairy | milk | milk |
+turkey | Ground turkey | Eggs and protein | ground turkey | |
+sausage | Breakfast sausage | Eggs and protein | sausage | | milk, soy, wheat
+canadianbacon | Canadian bacon | Less common | Canadian bacon | |
+bacon | Bacon | Eggs and protein | bacon | |
+ham | Ham | Eggs and protein | ham\b | | milk, soy
+chicken | Chicken breast | Eggs and protein | chicken breast | |
+steak | Steak | Eggs and protein | steak | |
+salmon | Smoked salmon | Eggs and protein | smoked salmon | fish |
+blackbeans | Black beans | Eggs and protein | black beans | |
+chickpeas | Chickpeas | Eggs and protein | chickpeas | |
+tofu | Tofu | Eggs and protein | tofu | soy |
+eggs | Eggs | Eggs and protein | eggs?\b | egg |
+hashbrowns | Frozen hash browns | Less common | hash browns | |
+sweetpotato | Sweet potatoes | Vegetables | sweet potatoes | |
+potato | Potatoes | Vegetables | potatoes | |
+greenonion | Green onions | Vegetables | green onions? | |
+onion | Onion | Vegetables | onion|\bnion | |
+pepper2 | Bell pepper | Vegetables | bell pepper | |
+spinach | Spinach | Vegetables | spinach | |
+kale | Kale | Vegetables | kale | |
+arugula | Arugula | Less common | arugula | |
+mushroom | Mushrooms | Vegetables | mushrooms | |
+cannedtomato | Canned tomatoes | Less common | crushed tomatoes | |
+tomato | Tomatoes | Vegetables | tomatoes | |
+broccoli | Broccoli | Vegetables | broccoli | |
+cabbage | Cabbage | Vegetables | cabbage | |
+zucchini | Zucchini | Vegetables | zucchini | |
+carrot | Carrots | Vegetables | carrot | |
+avocado | Avocado | Vegetables | avocados? | |
+banana | Bananas | Fruit | banana | |
+berries | Berries | Fruit | (?:mixed )?berries|blueberries|raspberries|strawberries | |
+apple | Apples | Fruit | apple, | |
+lemon | Lemon or lime | Fruit | lemon|lime | |
+oats | Rolled oats | Bread and grains | rolled oats | | wheat
+rice | Rice | Bread and grains | \brice\b | |
+wwflour | Whole wheat flour | Less common | whole wheat flour | wheat |
+flour | All-purpose flour | Bread and grains | flour | wheat |
+bran | Wheat bran | Less common | wheat bran | wheat |
+granola | Granola | Bread and grains | granola | | milk, peanut, treenut, wheat
+gingersnaps | Gingersnaps | Less common | gingersnaps | wheat | egg, milk, soy
+garlicpowder | Garlic powder | Less common | garlic powder | |
+garlic | Garlic | Vegetables | garlic | |
+ginger | Fresh ginger | Less common | fresh ginger | |
+herbs | Fresh herbs | Flavorings | parsley|cilantro|chives|dill | |
+capers | Capers | Less common | capers | |
+salsa | Salsa | Flavorings | salsa | |
+hotsauce | Hot sauce | Flavorings | hot sauce | |
+soysauce | Soy sauce | Flavorings | soy sauce | soy, wheat |
+flakes | Red pepper flakes | Less common | red pepper flakes | |
+cayenne | Cayenne | Less common | cayenne | |
+chili | Chili powder | Flavorings | chili powder | |
+cumin | Cumin | Flavorings | cumin | |
+paprika | Paprika | Flavorings | (?:smoked )?paprika | |
+pumpkinspice | Pumpkin pie spice | Less common | pumpkin pie spice | |
+cinnamon | Cinnamon | Sweet and baking | cinnamon | |
+hothoney | Hot honey | Less common | hot honey | |
+honey | Honey or maple syrup | Sweet and baking | honey|maple syrup | |
+brownsugar | Brown sugar | Sweet and baking | brown sugar | |
+sugar | Sugar | Sweet and baking | sugar | |
+jam | Jam | Sweet and baking | \bjam\b | |
+cocoa | Cocoa powder | Less common | cocoa powder | |
+coffee | Instant coffee | Less common | instant coffee | |
+vanilla | Vanilla | Sweet and baking | vanilla | |
+bakingpowder | Baking powder | Sweet and baking | baking powder | |
+bakingsoda | Baking soda | Sweet and baking | baking soda | |
+chia | Chia seeds | Less common | chia seeds | |
+flax | Ground flaxseed | Less common | flaxseed | |
+hemp | Hemp hearts | Less common | hemp hearts | |
+pumpkin | Pumpkin puree | Less common | pumpkin puree | |
+salt | Salt | Flavorings | salt | |
+pepper | Black pepper | Flavorings | pepper\b | |
+oil | Cooking oil | Flavorings | \boil\b | |

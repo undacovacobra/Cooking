@@ -20,6 +20,10 @@ Add ingredients you have on hand to find recipes that use them up. If none uses 
 Choose allergies to avoid, or open a recipe and tap any ingredient to swap it. Nutrition updates with each swap.
 Filter by time or by level, from 1 to 10. Sort by popularity, name, time, level, calories or any macro, in either direction.
 
+## Cook with only what I have
+
+Pick ingredients and get at least five things to make with nothing else but water. It works by fixed rules, with no AI and no internet lookups: cookbook recipes that fit come first, then simple dishes from `ideas.js`. `pantry.txt` lists the foods. Run `node test_ideas.js` after changing either one.
+
 ## Hosting
 
 Vercel serves `public/` as it is, with no build step. With the repository connected to a Vercel project, every push to the production branch goes live. Installed apps check for a new version when opened and refresh themselves. The last version also works offline.
