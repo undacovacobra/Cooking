@@ -6,8 +6,8 @@ Breakfast is usually the most carb-heavy meal of the day: toast, cereal, pancake
 
 ## Recipes
 
-- [Steak and Eggs with Herb Butter](#steak-and-eggs-with-herb-butter) (*No Carb*)
-- [Smoked Salmon Brunch Plate](#smoked-salmon-brunch-plate)
+- [Steak and Eggs with Herb Butter](#steak-and-eggs-with-herb-butter)
+- [Crustless Ham and Cheese Quiche](#crustless-ham-and-cheese-quiche)
 - [Cream Cheese Pancakes](#cream-cheese-pancakes)
 - [Mushroom, Spinach and Gruyère Frittata](#mushroom-spinach-and-gruyère-frittata)
 
@@ -17,7 +17,7 @@ Breakfast is usually the most carb-heavy meal of the day: toast, cereal, pancake
 
 **Serves 2 | 20 minutes**
 
-*Per serving: about 1 g net carbs, 48 g protein, 0 g fiber. Fits: Low carb, High protein.*
+*Per serving: about 580 calories, 1 g net carbs, 48 g protein, 43 g fat, 0 g fiber. Fits: Low carb, High protein.*
 
 - 12 oz sirloin steak, about 1 inch thick
 - 2 tbsp butter, softened
@@ -32,29 +32,32 @@ Breakfast is usually the most carb-heavy meal of the day: toast, cereal, pancake
 4. Turn the heat to medium-low and fry the eggs in the same pan until the whites are set.
 5. Slice the steak, top with herb butter, and serve with the eggs.
 
-## Smoked Salmon Brunch Plate
+## Crustless Ham and Cheese Quiche
 
-**Serves 2 | 15 minutes**
+**Serves 6 | 50 minutes**
 
-*Per serving: about 6 g net carbs, 31 g protein, 3 g fiber. Fits: Low carb, High protein.*
+*Per serving: about 350 calories, 3 g net carbs, 22 g protein, 27 g fat, 0 g fiber. Fits: Low carb, Cheap, Meal prep.*
 
-- 4 eggs
-- 6 oz smoked salmon
-- 2 oz cream cheese
-- 1 small cucumber, sliced
-- ½ avocado, sliced
-- 1 tbsp capers
-- Lemon wedges and fresh dill
+- 8 eggs
+- 1 cup half-and-half
+- ½ tsp salt, plus pepper
+- 1½ cups diced ham
+- 1½ cups shredded cheddar
+- ¼ cup sliced green onion
 
-1. Boil the eggs for 10 minutes, cool in ice water, then peel and halve.
-2. Divide everything between two plates.
-3. Finish with capers, dill and a squeeze of lemon. Use the cucumber slices in place of a bagel.
+1. Heat the oven to 350°F and grease a 9-inch deep pie dish.
+2. Scatter the ham, cheddar and green onion in the dish.
+3. Whisk the eggs, half-and-half, salt and pepper until smooth. Pour over the filling.
+4. Bake 35 to 40 minutes, until the edges are set, the center barely jiggles and it reaches 160°F. Rest 10 minutes before slicing.
+
+**Store:** refrigerate 3 to 4 days or freeze slices up to 2 months.
+**Reheat:** microwave 1 to 2 minutes to 165°F.
 
 ## Cream Cheese Pancakes
 
 **Serves 2 | 15 minutes**
 
-*Per serving: about 5 g net carbs, 19 g protein, 2 g fiber. Fits: Low carb.*
+*Per serving: about 420 calories, 5 g net carbs, 19 g protein, 36 g fat, 2 g fiber. Fits: Low carb.*
 
 - 4 oz cream cheese, softened
 - 4 eggs
@@ -72,7 +75,7 @@ Breakfast is usually the most carb-heavy meal of the day: toast, cereal, pancake
 
 **Serves 4 | 30 minutes**
 
-*Per serving: about 3 g net carbs, 22 g protein, 1 g fiber. Fits: Low carb.*
+*Per serving: about 300 calories, 3 g net carbs, 22 g protein, 22 g fat, 1 g fiber. Fits: Low carb.*
 
 - 1 tbsp butter
 - 8 oz mushrooms, sliced

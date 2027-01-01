@@ -11,10 +11,9 @@ Most people want more than one thing from breakfast. Every recipe here was writt
 - [Salmon and Egg Stuffed Avocados](#salmon-and-egg-stuffed-avocados)
 - [Turkey and Black Bean Breakfast Bowls](#turkey-and-black-bean-breakfast-bowls)
 - [Broccoli Cheddar Cottage Egg Bake](#broccoli-cheddar-cottage-egg-bake)
-- [Tuna and White Bean Toast](#tuna-and-white-bean-toast)
-- [Spiced Lentils with Eggs](#spiced-lentils-with-eggs)
+- [Huevos Rancheros](#huevos-rancheros)
 - [Raspberry Crunch Protein Bowl](#raspberry-crunch-protein-bowl)
-- [Bacon, Cabbage and Egg Skillet](#bacon-cabbage-and-egg-skillet)
+- [Denver Omelet](#denver-omelet)
 
 ---
 
@@ -22,7 +21,7 @@ Most people want more than one thing from breakfast. Every recipe here was writt
 
 **Serves 4 | 25 minutes**
 
-*Per serving: about 8 g net carbs, 38 g protein, 9 g fiber. Fits: Low carb, Cheap, High protein, Meal prep, High fiber.*
+*Per serving: about 410 calories, 8 g net carbs, 38 g protein, 23 g fat, 9 g fiber. Fits: Low carb, Cheap, High protein, Meal prep, High fiber.*
 
 - 1½ lb ground turkey
 - 1 tbsp oil
@@ -32,7 +31,8 @@ Most people want more than one thing from breakfast. Every recipe here was writt
 - 1 carrot, grated
 - 3 tbsp soy sauce
 - ½ cup ground flaxseed
-- Sliced green onion and hot sauce
+- Sliced green onion
+- Hot sauce
 
 1. Brown the turkey in the oil in a large, deep skillet over medium-high heat until it reaches 165°F. Stir in the garlic and ginger for 1 minute.
 2. Add the cabbage, carrot and soy sauce. Cook 6 to 8 minutes, tossing often, until the cabbage is tender but not limp.
@@ -46,7 +46,7 @@ Most people want more than one thing from breakfast. Every recipe here was writt
 
 **Makes 4 jars | 10 minutes, plus overnight**
 
-*Per serving: about 5 g net carbs, 14 g protein, 14 g fiber. Fits: Low carb, Meal prep, High fiber.*
+*Per serving: about 330 calories, 5 g net carbs, 14 g protein, 25 g fat, 14 g fiber. Fits: Low carb, Meal prep, High fiber.*
 
 - ½ cup chia seeds
 - ½ cup ground flaxseed
@@ -68,7 +68,7 @@ Most people want more than one thing from breakfast. Every recipe here was writt
 
 **Serves 2 | 15 minutes**
 
-*Per serving: about 3 g net carbs, 36 g protein, 10 g fiber. Fits: Low carb, High protein, High fiber.*
+*Per serving: about 510 calories, 3 g net carbs, 36 g protein, 36 g fat, 10 g fiber. Fits: Low carb, High protein, High fiber.*
 
 - 4 eggs
 - 2 avocados
@@ -86,7 +86,7 @@ Most people want more than one thing from breakfast. Every recipe here was writt
 
 **Serves 4 | 30 minutes**
 
-*Per serving: about 19 g net carbs, 37 g protein, 11 g fiber. Fits: Cheap, High protein, Meal prep, High fiber.*
+*Per serving: about 410 calories, 19 g net carbs, 37 g protein, 18 g fat, 11 g fiber. Fits: Cheap, High protein, Meal prep, High fiber.*
 
 - 1 lb ground turkey
 - 1 tbsp oil
@@ -111,7 +111,7 @@ Most people want more than one thing from breakfast. Every recipe here was writt
 
 **Serves 4 | 55 minutes**
 
-*Per serving: about 7 g net carbs, 40 g protein, 3 g fiber. Fits: Low carb, Cheap, High protein, Meal prep.*
+*Per serving: about 450 calories, 7 g net carbs, 40 g protein, 28 g fat, 3 g fiber. Fits: Low carb, Cheap, High protein, Meal prep.*
 
 - 12 oz frozen broccoli florets, thawed and squeezed dry
 - 12 eggs
@@ -129,51 +129,31 @@ Most people want more than one thing from breakfast. Every recipe here was writt
 **Store:** refrigerate 3 to 4 days or freeze slices up to 2 months.
 **Reheat:** microwave 1½ to 2 minutes to 165°F.
 
-## Tuna and White Bean Toast
+## Huevos Rancheros
 
-**Serves 2 | 10 minutes**
+**Serves 2 | 20 minutes**
 
-*Per serving: about 46 g net carbs, 43 g protein, 12 g fiber. Fits: Cheap, High protein, High fiber.*
+*Per serving: about 570 calories, 41 g net carbs, 32 g protein, 28 g fat, 14 g fiber. Fits: Cheap, High protein, High fiber.*
 
-- 2 cans (5 oz each) tuna in water, drained
-- 1 can (15 oz) white beans, drained and rinsed
-- 2 tbsp olive oil
-- 1 tbsp lemon juice or vinegar
-- ¼ small onion, finely diced
-- 4 slices whole-grain bread
-- Salt and pepper
-
-1. Roughly mash the beans with the oil and lemon juice. Stir in the tuna and onion, and season.
-2. Toast the bread and pile the mixture on top.
-
-## Spiced Lentils with Eggs
-
-**Serves 4 | 40 minutes**
-
-*Per serving: about 42 g net carbs, 31 g protein, 9 g fiber. Fits: Cheap, High protein, Meal prep, High fiber.*
-
+- 1 can (15 oz) black beans, drained and rinsed
+- ½ tsp cumin
+- 1 cup salsa
+- 4 small corn tortillas
 - 1 tbsp oil
-- 1 onion, diced
-- 2 carrots, diced
-- 2 tsp cumin
-- 1 tsp paprika
-- 1½ cups dried brown or green lentils, rinsed
-- 4 cups water
-- 1 tsp salt
-- 8 eggs
+- 4 eggs
+- ½ cup shredded cheddar
+- Chopped cilantro
 
-1. Cook the onion and carrots in the oil over medium heat for 6 minutes. Stir in the spices for 1 minute.
-2. Add the lentils and water. Simmer, partly covered, 25 to 30 minutes, until tender and thick. Stir in the salt.
-3. Meanwhile, boil the eggs: 7 minutes for jammy, or 10 to 12 minutes if storing. Peel and serve 2 over each bowl.
-
-**Store:** refrigerate the lentils and hard-boiled eggs separately, 3 to 4 days. The lentils also freeze up to 3 months.
-**Reheat:** warm the lentils with a splash of water. Add the egg after heating.
+1. Warm the beans with the cumin and a splash of water, mashing some of them. Warm the salsa in a second small pan.
+2. Crisp the tortillas in the oil in a skillet over medium-high heat, about 1 minute per side.
+3. Fry the eggs in the same skillet until the whites are set.
+4. Layer the tortillas, beans and eggs. Spoon over the salsa and finish with cheddar and cilantro.
 
 ## Raspberry Crunch Protein Bowl
 
 **Serves 1 | 5 minutes**
 
-*Per serving: about 18 g net carbs, 35 g protein, 17 g fiber. Fits: High protein, High fiber.*
+*Per serving: about 410 calories, 18 g net carbs, 35 g protein, 18 g fat, 17 g fiber. Fits: High protein, High fiber.*
 
 - 1 cup plain nonfat Greek yogurt
 - 2 tbsp chia seeds
@@ -183,18 +163,21 @@ Most people want more than one thing from breakfast. Every recipe here was writt
 1. Stir the chia into the yogurt and let stand a few minutes. It thickens as it sits.
 2. Top with the hemp hearts and raspberries.
 
-## Bacon, Cabbage and Egg Skillet
+## Denver Omelet
 
-**Serves 2 | 20 minutes**
+**Serves 1 | 15 minutes**
 
-*Per serving: about 5 g net carbs, 20 g protein, 3 g fiber. Fits: Low carb, Cheap.*
+*Per serving: about 500 calories, 5 g net carbs, 35 g protein, 38 g fat, 1 g fiber. Fits: Low carb, Cheap, High protein.*
 
-- 4 slices bacon, chopped
-- ½ lb green cabbage, thinly sliced
-- ½ tsp caraway seeds or paprika
-- 4 eggs
+- 1 tbsp butter
+- ¼ bell pepper, diced
+- ¼ small onion, diced
+- ⅓ cup diced ham
+- 3 eggs, beaten
+- ¼ cup shredded cheddar
 - Salt and pepper
 
-1. Cook the bacon in a skillet over medium heat until crisp. Pour off all but 1 tbsp of the fat.
-2. Add the cabbage and caraway. Cook 7 to 8 minutes, until golden at the edges.
-3. Make 4 wells and crack in the eggs. Cover and cook 3 to 5 minutes, until the whites are set. Season to taste; the bacon is salty.
+1. Melt half the butter in a nonstick skillet over medium heat. Cook the pepper, onion and ham until lightly browned, about 4 minutes. Set aside.
+2. Melt the remaining butter. Pour in the eggs and pull the set edges toward the center, tilting so the runny egg fills the gaps.
+3. When the top is nearly set, about 2 minutes, add the filling and cheddar to one half.
+4. Fold, cook 30 seconds more, and slide onto a plate.

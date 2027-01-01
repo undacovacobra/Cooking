@@ -1,0 +1,389 @@
+# Substitutions. One block per ingredient.
+#
+# @ pattern in the ingredient line | food | contains | check label for
+#   swap | amount | food | weight ratio | contains | check label for | what changes
+#
+# amount: blank = same amount; "*3 tbsp" = 3 tbsp per 1 of the original; "*.33" = a third of the amount
+# food and ratio drive the nutrition math; "-" means too small to count
+# allergens: egg milk wheat soy peanut treenut fish sesame
+# The first matching block wins. Eggs use the role set in build.py.
+
+@ egg:whole | egg | egg |
+Firm tofu, in slabs | *3 oz | tofu | 1.7 | soy | | Press dry and pan-fry 3 to 4 minutes per side in place of cooking the eggs.
+Cooked chicken, shredded | *1.5 oz | cooked chicken | .85 | | | Skip the egg step and warm the chicken through to 165°F.
+Canned chickpeas, drained | *.25 cup | chickpeas | .8 | | | Skip the egg step. Crisp them in a little oil for 5 minutes.
+
+@ egg:base | egg | egg |
+Liquid plant-based egg | *3 tbsp | plant egg | .92 | | soy | Cook or bake until fully set, following the package.
+Firm tofu, crumbled or blended | *.25 cup | tofu | 1.2 | soy | | Crumble for a scramble. Blend smooth for anything baked. Add a pinch of turmeric for color.
+Chickpea flour, whisked with equal water | *3 tbsp | chickpea flour | .44 | | wheat | Makes a firmer, denser result. Cook until no raw-flour taste remains.
+
+@ egg:custard | egg | egg |
+Liquid plant-based egg | *3 tbsp | plant egg | .92 | | soy | Soak and cook as written.
+Mashed ripe banana | *.25 cup | banana | 1.1 | | | Blend with the milk. Browns faster, so lower the heat a little.
+Chickpea flour | *1 tbsp | chickpea flour | .15 | | wheat | Whisk into the milk until smooth and rest 5 minutes.
+
+@ egg yolk | egg yolk | egg |
+Mashed avocado | =½ cup mashed avocado | avocado | 2.2 | | | Blend with the lemon and 2 to 3 tbsp hot water, then stream in the butter or oil. Green, but creamy and rich.
+Silken tofu | =⅓ cup silken tofu | silken tofu | 1.6 | soy | | Blend smooth with a pinch of turmeric, then stream in the butter or oil.
+@ egg:pancake | egg | egg |
+Liquid plant-based egg | *3 tbsp | plant egg | .92 | | soy | More delicate, so keep them small. For waffles, skip whipping the whites.
+Silken tofu | *.25 cup | silken tofu | 1.2 | soy | | Blend until smooth and cook slowly. For waffles, skip whipping the whites.
+Mashed banana plus 1 tbsp ground flaxseed per egg | *.25 cup | banana | 1.1 | | | Softer and sweeter. Rest the batter 10 minutes and keep them small. For waffles, skip whipping the whites.
+
+@ egg:muffin | egg | egg |
+Ground flaxseed mixed with 3 tbsp water | *1 tbsp | flax | .14 | | | Let it stand 5 minutes to gel, then use like the egg.
+Unsweetened applesauce | *.25 cup | applesauce | 1.2 | | | Slightly denser, moister muffins.
+Liquid plant-based egg | *3 tbsp | plant egg | .92 | | soy | Use exactly like the egg.
+
+@ PB&J | - | peanut |
+PB&J: 1 tbsp sunflower seed butter, 1 tbsp jam | = | - | 1 | | | Same method.
+PB&J: 1 tbsp almond butter, 1 tbsp jam | = | - | 1 | treenut | | Same method.
+@ Apple pie | - | |
+Pear pie: ¼ cup diced pear, ½ tsp ginger | = | - | 1 | | | Same method.
+@ Blueberry lemon | - | |
+Strawberry orange: ¼ cup strawberries, ½ tsp orange zest | = | - | 1 | | | Same method.
+@ Mocha | - | | milk soy
+Caffeine-free mocha: 1 tsp cocoa powder, 1 tsp decaf instant coffee | = | - | 1 | | milk soy | Same method.
+Vanilla date: 1 chopped date, ½ tsp vanilla | = | - | 1 | | | No cocoa or coffee.
+
+@ sirloin | sirloin | |
+Boneless chicken thighs | | chicken | .85 | | | Cook to 165°F, about 5 to 6 minutes per side.
+Boneless pork chops | | pork | 1 | | | Cook to 145°F and rest 3 minutes.
+Portobello mushroom caps | | mushroom | 1 | | | Cook 4 to 5 minutes per side. Much less protein.
+@ almond butter | almond butter | treenut |
+Sunflower seed butter | | sunflower | 1 | | | Same method.
+Peanut butter | | peanut butter | 1 | peanut | | Same method.
+@ granola | granola | | wheat treenut peanut soy milk sesame
+Toasted pumpkin seeds and sunflower seeds | *.5 | pepitas | .6 | | | Crunchy, with fewer carbs and more protein.
+Certified gluten-free granola | | granola | 1 | | treenut peanut soy milk sesame | Same method.
+@ condensed milk | condensed milk | milk |
+Maple syrup | *.5 | maple | .5 | | | Less creamy, still sweet.
+Sweetened condensed coconut milk | | condensed milk | 1 | | | Made from coconut. Same method.
+@ gingersnaps | gingersnap | wheat | egg milk soy
+Toasted pumpkin seeds plus a pinch of ginger | *.5 | pepitas | .5 | | | Crunchy and not sweet.
+Gluten-free gingersnaps | | gingersnap | 1 | | egg milk soy | Same method.
+@ brioche buns | challah | wheat egg milk | soy sesame
+Gluten-free buns | | gf bread | 1 | | egg milk soy sesame | Same method.
+Large lettuce leaves | *2 | lettuce | .5 | | | Wrap it. Cuts most of the carbs.
+Large portobello mushroom caps | *2 | mushroom | 2 | | | Roast at 425°F for 15 minutes and drain.
+@ ricotta | ricotta | milk |
+Dairy-free ricotta | | df cream cheese | .6 | | soy treenut | Same method.
+Firm tofu, blended with 1 tbsp lemon juice | | tofu | 1 | soy | | Same method, with more protein.
+Thick unsweetened applesauce | *.75 | applesauce | .8 | | | Softer pancakes without the creamy pockets.
+Cottage cheese, blended | | cottage cheese | .95 | milk | | Same method. Still dairy.
+@ Gouda | soft cheese | milk |
+Dairy-free cheese | | df cheese | 1 | | soy treenut | Melts less smoothly.
+Mashed avocado, spread on the buns | = | avocado | 1 | | | Add a pinch of smoked paprika.
+Sharp cheddar | | cheddar | 1 | milk | | Same method. Still dairy.
+@ Brie | soft cheese | milk |
+Dairy-free cheese | | df cheese | 1 | | soy treenut | Melts less smoothly.
+Mashed avocado | | avocado | 1 | | | Creamy rather than cheesy. Add a pinch of salt.
+Sharp cheddar | | cheddar | 1 | milk | | Same method. Still dairy.
+@ peanut butter | peanut butter | peanut |
+Sunflower seed butter | | sunflower | 1 | | | Same method.
+Almond butter | | almond butter | 1 | treenut | | Same method.
+Tahini | | tahini | 1 | sesame | | More savory. Add a little sweetener if you like.
+@ ^Butter or oil | - | milk | soy
+Olive or avocado oil for the pan | = | - | 1 | | | Same method.
+Dairy-free butter for the pan | = | - | 1 | | milk soy treenut | Same method.
+@ cold butter | - | milk |
+Chilled solid coconut oil | | - | 1 | | | Cut into small pieces and work fast so it stays firm.
+Dairy-free butter sticks, cold | | - | 1 | | milk soy treenut | Use exactly like butter.
+Vegetable shortening | | - | 1 | | soy | Tender biscuits with less flavor. Add a pinch more salt.
+@ \bbutter\b | - | milk |
+Olive oil | | - | 1 | | | For a flavored butter, mix into a loose herb oil and spoon it over.
+Dairy-free butter | | - | 1 | | milk soy treenut | Use exactly like butter.
+Ghee | | - | 1 | milk | | Very low in lactose but still a milk product, so not for a milk allergy.
+@ olive oil | - | |
+Avocado oil | | - | 1 | | | Same method.
+Canola or sunflower oil | | - | 1 | | | Milder flavor.
+@ oil\b | - | | soy
+Olive or avocado oil | | - | 1 | | | Same method.
+Butter | | - | 1 | milk | | Browns faster, so keep the heat at medium or below.
+@ smoked salmon | salmon | fish |
+Smoked turkey, sliced | | smoked turkey | 1 | | wheat milk soy | Same method.
+Roast chicken, sliced | | cooked chicken | 1 | | | Add a pinch of smoked paprika and salt.
+Smoked trout | | trout | 1 | fish | | Same method. Still fish.
+@ cream cheese | cream cheese | milk |
+Dairy-free cream cheese | | df cream cheese | 1 | | soy treenut | Same method. Pancakes may be softer.
+Mashed avocado | | avocado | 1 | | | Same method. Pancakes will be green and softer.
+Neufchâtel (lighter cream cheese) | | cream cheese | 1 | milk | | Same method. Still dairy.
+@ cottage cheese | cottage cheese | milk |
+Plain dairy-free yogurt, thick | | df yogurt | 1 | | soy treenut | Strain off any liquid first.
+Firm tofu, blended with 1 tsp lemon juice | | tofu | 1.1 | soy | | Add a pinch of salt and use the same way.
+Mashed white beans | | white beans | 1 | | | Thin with a splash of water. Adds fiber and carbs.
+Ricotta | | ricotta | 1.1 | milk | | Same method. Still dairy.
+@ Greek yogurt | greek yogurt | milk |
+Plain dairy-free yogurt, thick | | df yogurt | 1 | | soy treenut | Protein varies a lot by brand, so check the label.
+Silken tofu, blended smooth | | silken tofu | 1.1 | soy | | Add a squeeze of lemon for tang.
+Mashed banana | | banana | .9 | | | Not high protein, but free of the common allergens.
+Skyr | | greek yogurt | 1.05 | milk | | Same method. Still dairy.
+@ plain yogurt | yogurt | milk |
+Plain dairy-free yogurt | | df yogurt | 1 | | soy treenut | Same method.
+Unsweetened applesauce | | applesauce | 1 | | | Sweeter, so skip the syrup.
+@ buttermilk | milk | milk |
+Pea milk plus 1 tbsp lemon juice | | pea milk | 1 | | | Let stand 5 minutes to thicken.
+Soy milk plus 1 tbsp lemon juice | | soy milk | 1 | soy | | Let stand 5 minutes to thicken.
+Milk plus 1 tbsp lemon juice | | milk | 1 | milk | | Let stand 5 minutes. Still dairy.
+@ almond milk | almond milk | treenut |
+Unsweetened hemp milk | | hemp milk | 1 | | | Same method.
+Unsweetened soy milk | | soy milk | 1 | soy | | Same method, with more protein.
+Dairy milk | | milk | 1 | milk | | Same method, with more carbs.
+@ milk | milk | milk |
+Unsweetened soy milk | | soy milk | 1 | soy | | The closest match for protein.
+Oat milk | | oat milk | 1 | | wheat | Same method.
+Unsweetened pea milk | | pea milk | 1 | | | Same method.
+Lactose-free milk | | milk | 1 | milk | | For lactose intolerance only, not for a milk allergy.
+@ heavy cream|half-and-half | cream | milk |
+Unsweetened pea milk | | pea milk | 1 | | | Slightly less rich.
+Oat cooking cream | | oat milk | 1 | | wheat | Same method.
+Whole milk | | milk | 1 | milk | | Lighter, less rich. Still dairy.
+@ Gruyère|cheddar | cheese | milk |
+Dairy-free shredded cheese | | df cheese | 1 | | soy treenut | Melts less smoothly.
+Nutritional yeast | *.25 | nutritional yeast | .13 | | | Stir into the dish rather than using it on top.
+Swiss or Monterey Jack | | cheddar | 1 | milk | | Same method. Still dairy.
+@ almond flour | almond flour | treenut |
+Ground sunflower seeds | | sunflower | 1.1 | | | Same method.
+Coconut flour | *.33 | coconut flour | .33 | | | It absorbs a lot, so measure carefully.
+@ sliced almonds | almonds | treenut |
+Pumpkin seeds | | pepitas | 1.2 | | | Same method.
+Sunflower seeds | | sunflower | 1.3 | | | Same method.
+@ rolled oats | oats | | wheat
+Certified gluten-free oats | | oats | 1 | | | Same method.
+Quinoa flakes | | quinoa flakes | 1 | | | Cooks faster and softer.
+@ corn tortillas | corn tortilla | | wheat
+Lettuce leaves | | lettuce | .6 | | | No warming needed. Cuts most of the carbs.
+Certified gluten-free corn tortillas | | corn tortilla | 1 | | | Same method.
+Small flour tortillas | | flour tortilla | 1.2 | wheat | soy milk | Same method.
+@ flour tortillas | flour tortilla | wheat | soy milk
+Gluten-free large tortillas | | gf bread | 1 | | egg milk soy | Warm well so they don't crack.
+Cooked rice, as burrito bowls | *.75 cup | rice | 1.7 | | | Pack in containers. Cool the rice quickly and refrigerate or freeze right away.
+Low-carb tortillas | | low-carb tortilla | 1 | wheat | soy milk | Same method, with far more fiber.
+@ challah | challah | wheat egg milk | soy sesame
+Gluten-free bread | | gf bread | 1 | | egg milk soy | Dry it out first so it holds its shape.
+Egg-free, dairy-free white bread | | bread | 1 | wheat | soy | Same method, a little less rich.
+Cooked sweet potato | | sweet potato | 1 | | | More of a sweet potato bake. Use half the milk.
+@ English muffin | english muffin | wheat | egg milk soy
+Large portobello mushroom caps | *2 | mushroom | 2.5 | | | Roast at 425°F for 15 minutes and drain.
+Gluten-free English muffins | | gf bread | 1 | | egg milk soy | Same method.
+Baked sweet potato planks | *2 | sweet potato | 2 | | | Cut ½ inch thick and bake at 425°F for about 20 minutes.
+@ hash browns | potato | |
+Shredded sweet potato | | sweet potato | 1 | | | Same method, slightly softer and sweeter.
+Riced cauliflower | | cauliflower | 1 | | | Squeeze very dry. Cuts most of the carbs.
+@ stale bread|sourdough | bread | wheat | egg milk soy sesame
+Gluten-free bread | | gf bread | 1 | | egg milk soy | Shorten the soak, since it breaks easily.
+Firm polenta, in ½-inch rounds | | polenta | 2 | | | Pan-fry until crisp. For French toast, dip it instead of soaking.
+@ whole-grain bread | whole-grain bread | wheat | egg milk soy sesame
+Gluten-free bread | | gf bread | 1 | | egg milk soy | Same method, usually with less fiber.
+Baked sweet potato planks | | sweet potato | 1.5 | | | Cut ½ inch thick and bake at 425°F for about 20 minutes, until tender.
+@ wheat bran | bran | wheat |
+Rice bran | | rice bran | 2 | | | Denser. Add 2 tbsp more liquid if the batter is stiff.
+Oat bran | | oat bran | 1.6 | | wheat | Softer texture and less fiber.
+@ whole wheat flour | whole wheat flour | wheat |
+Gluten-free 1-to-1 flour blend | | gf flour | 1.15 | | milk soy | Rest the batter 10 minutes before baking.
+Certified gluten-free oat flour | | oat flour | .85 | | | More tender. Cool fully before unwrapping.
+All-purpose flour | | white flour | 1 | wheat | | Lighter, with less fiber. Still wheat.
+@ all-purpose flour | white flour | wheat |
+Gluten-free 1-to-1 flour blend | | gf flour | 1 | | milk soy | Rest the batter 10 minutes. Biscuits will be more crumbly.
+Certified gluten-free oat flour | | oat flour | .8 | | | Best in pancakes, waffles and gravy. Biscuits will be crumbly.
+Whole wheat flour | | whole wheat flour | 1 | wheat | | Use half and half for a lighter result. Still wheat.
+@ soy sauce | - | soy wheat |
+Coconut aminos | | - | 1 | | | Sweeter and less salty. Made from coconut, and adds a few grams of carbs.
+Tamari | | - | 1 | soy | wheat | Usually wheat-free, but still soy.
+@ turkey breakfast sausage | turkey sausage | | wheat milk soy
+Ground turkey plus ½ tsp sage and ¼ tsp salt | | turkey | 1 | | | Cook to 165°F.
+Pork breakfast sausage | | pork sausage | 1 | | wheat milk soy | Cook to 160°F.
+Crumbled firm tofu, seasoned | | tofu | 1 | soy | | Brown with sage, salt and smoked paprika.
+@ breakfast sausage | pork sausage | | wheat milk soy
+Ground turkey, seasoned | | turkey | 1 | | | Per pound, mix in 1½ tsp sage and 1 tsp salt. Cook to 165°F.
+Ground beef, seasoned | | beef | 1 | | | Season the same way. Cook to 160°F.
+Crumbled firm tofu, seasoned | | tofu | 1 | soy | | Brown until dry so the burritos don't get soggy.
+@ ground turkey | turkey | |
+Ground chicken | | chicken | .85 | | | Cook to 165°F.
+Lean ground beef | | beef | 1 | | | Cook to 160°F.
+Crumbled firm tofu | | tofu | 1 | soy | | Brown until dry, about 10 minutes. Less protein.
+@ chicken breast | chicken | |
+Boneless turkey breast | | chicken | 1 | | | Cook to 165°F.
+Pork tenderloin | | pork | 1 | | | Cook to 145°F and rest 3 minutes.
+Extra-firm tofu | | tofu | 1 | soy | | Press dry and brown well. Less protein.
+@ Canadian bacon | ham | | wheat milk soy
+Cooked chicken breast | | cooked chicken | 1 | | | Add a pinch of smoked paprika and salt.
+Smoked turkey | | smoked turkey | 1 | | wheat milk soy | Same method.
+Sautéed spinach | *.25 cup | spinach | 1 | | | Makes eggs Florentine. Squeeze it dry first.
+@ ham$ | ham | | wheat milk soy
+Cooked chicken, sliced or diced | | cooked chicken | 1 | | | Add a pinch of smoked paprika and salt.
+Smoked turkey | | smoked turkey | 1 | | wheat milk soy | Same method.
+Mushrooms, sliced and browned | | mushroom | 1 | | | Brown well first so they aren't wet.
+@ chicken sausage | chicken sausage | | wheat milk soy
+Ground chicken plus ½ tsp sage and ¼ tsp salt | | chicken | 1 | | | Cook to 165°F.
+Canned black beans, drained | | black beans | 1 | | | Warm through. More fiber, less protein.
+@ bacon | bacon | |
+Turkey bacon | | bacon | 1 | | | Leaner, so add 1 tbsp oil for the cabbage.
+Smoked ham, diced | *1 oz | ham | 3.5 | | | Add 1 tbsp oil to the pan.
+Mushrooms, sliced | *1 oz | mushroom | 3.5 | | | Cook in 1 tbsp oil with smoked paprika until browned.
+@ black beans | black beans | |
+Pinto beans | | black beans | 1 | | | Same method.
+Kidney beans | | black beans | 1 | | | Same method.
+Cooked brown lentils | | cooked lentils | 1 | | | Same method.
+@ chickpeas | chickpeas | |
+White beans | | white beans | 1 | | | Same method.
+Black beans | | black beans | 1 | | | Same method.
+@ arugula | - | |
+Baby spinach | | - | 1 | | | Milder.
+Shredded lettuce | | - | 1 | | | Milder and crunchier.
+@ pumpkin puree | pumpkin | |
+Mashed sweet potato | | sweet potato | 1 | | | Same method, a little sweeter.
+Butternut squash puree | | squash | 1 | | | Same method.
+@ pumpkin pie spice | - | |
+Cinnamon plus a pinch each of ginger and nutmeg | | - | 1 | | | Nearly identical.
+Ground ginger | *.5 | - | 1 | | | Cinnamon-free and sharper.
+@ cayenne | - | |
+Smoked paprika | | - | 1 | | | Smoky with no heat.
+Chipotle powder | | - | 1 | | | Smoky and hot.
+@ hot honey | honey | |
+Plain honey | | honey | 1 | | | No heat.
+Maple syrup plus a dash of hot sauce | | maple | .95 | | | Same method.
+@ black pepper | - | |
+White pepper | | - | 1 | | | Same method.
+Ground coriander | | - | 1 | | | Pepper-free.
+@ strawberries | strawberries | |
+Blueberries | | blueberries | .9 | | | Same method.
+Raspberries | | raspberries | .75 | | | More fiber.
+Sliced peaches | | peach | 1 | | | Same method.
+@ lemon zest | - | |
+Orange zest | | - | 1 | | | Sweeter citrus.
+Lemon extract | *.33 | - | 1 | | | Strong, so measure carefully.
+@ lime | - | |
+Lemon wedges | | - | 1 | | | Same method.
+Splash of vinegar | | - | 1 | | | Same brightness.
+@ avocado | avocado | |
+Hummus | *.5 cup | hummus | .8 | sesame | | Spread or spoon it on. For stuffed avocados, serve the filling over it.
+Mashed green peas with olive oil | *.5 cup | peas | .5 | | | Season well. For stuffed avocados, spoon the filling on top.
+@ potatoes | potato | |
+Sweet potatoes | | sweet potato | 1 | | | They soften faster, so check early.
+Cauliflower florets | | cauliflower | 1 | | | Cook uncovered from the start. Cuts most of the carbs.
+Turnips | | turnip | 1 | | | Same method, with fewer carbs.
+@ mushrooms | mushroom | |
+Zucchini, diced | | zucchini | 1 | | | Cook until its water evaporates.
+Asparagus, chopped | | broccoli | 1 | | | Cook 4 to 5 minutes, until tender.
+@ spinach | spinach | |
+Kale, finely chopped | | kale | .8 | | | Cook 3 to 4 minutes longer.
+Swiss chard leaves, chopped | | spinach | 1 | | | Same method.
+@ broccoli | broccoli | |
+Cauliflower florets | | cauliflower | 1 | | | Thaw, squeeze dry and use the same way.
+Frozen spinach | | spinach | 1 | | | Squeeze out as much water as you can.
+@ cabbage | cabbage | |
+Coleslaw mix | | cabbage | 1 | | | Already cut, and cooks a little faster.
+Bok choy, sliced | | bok choy | 1 | | | Cook only 3 to 4 minutes.
+Brussels sprouts, shaved | | brussels | 1 | | | Cook 2 minutes longer.
+@ crushed tomatoes | crushed tomato | |
+Jarred roasted red peppers, blended | *3 cups | bell pepper | 1 | | | Add 1 tbsp vinegar for acidity.
+Diced tomatoes, blended | | crushed tomato | 1 | | | Simmer 5 minutes longer.
+@ carrot | carrot | |
+Parsnip | | parsnip | 1 | | | Sweeter. Same method.
+Zucchini | | zucchini | 1.5 | | | Add near the end so it stays firm.
+@ bell pepper | bell pepper | |
+Zucchini, diced | * | zucchini | 1.3 | | | Cook until its water evaporates.
+Chopped mushrooms | *1 cup | mushroom | .7 | | | Cook until browned. For baked eggs, cook first so they aren't wet.
+Chopped celery | *1 cup | celery | .8 | | | Same method.
+@ green onion | - | |
+Chopped chives | | - | 1 | | | Same method.
+Chopped parsley | | - | 1 | | | No onion flavor.
+@ red onion|onion | onion | |
+Leek, white part, sliced | * | onion | .8 | | | Milder. Rinse out the grit first.
+Chopped fennel | *1 cup | fennel | .6 | | | A good choice if you avoid onion. Same method.
+Chopped celery | *1 cup | celery | .7 | | | No onion flavor. Same method.
+@ garlic cloves?|garlic clove | - | |
+Garlic powder | *.25 tsp | - | 1 | | | Add with the other seasonings.
+Chopped chives | *1 tbsp | - | 1 | | | Milder. Stir in at the end.
+Fresh ginger, grated | *.5 tsp | - | 1 | | | A different flavor, but garlic-free.
+@ garlic powder | - | |
+Onion powder | | - | 1 | | | Same method.
+Dried thyme | | - | 1 | | | No garlic or onion.
+@ ginger | - | |
+Ground ginger | *.25 | - | 1 | | | Add with the soy sauce.
+Lemon zest | *.5 | - | 1 | | | Bright rather than warm.
+@ cup blueberries | blueberries | |
+Raspberries | | raspberries | .85 | | | Fold in gently.
+Pear or apple, diced | | apple | .85 | | | Same method.
+Chopped strawberries | | strawberries | 1 | | | Pat dry first.
+@ berries$|raspberries | berries | |
+Strawberries, sliced | | strawberries | 1.2 | | | Same method, with less fiber.
+Blackberries | | blackberries | 1.15 | | | The closest match for fiber.
+Blueberries | | blueberries | 1.2 | | | Sweeter, with less fiber.
+@ banana | banana | |
+Unsweetened applesauce | *.5 cup | applesauce | 1 | | | Stir it all in at the end.
+Pear, diced | * | pear | 1.4 | | | Stir half in and use half on top.
+@ salsa | salsa | |
+Diced tomatoes with lime | | crushed tomato | .7 | | | Drain first and season with salt.
+Roasted red peppers, chopped | | bell pepper | 1 | | | Tomato-free. Add a splash of vinegar.
+@ chia | chia | |
+Ground flaxseed | | flax | .6 | | | Thickens less, so use a little less liquid.
+Hemp hearts | | hemp | .85 | | | Won't thicken. For puddings, reduce the liquid by half.
+@ flaxseed | flax | |
+Chia seeds | | chia | 1.7 | | | Thickens more, so add a splash of liquid.
+Hemp hearts | | hemp | 1.4 | | | More protein and much less fiber.
+@ hemp | hemp | |
+Pumpkin seeds | | pepitas | .9 | | | Chop for porridge.
+Sunflower seeds | | sunflower | .9 | | | Same method.
+@ brown sugar | sugar | |
+White sugar | | sugar | 1 | | | Slightly less moist.
+Coconut sugar | | sugar | .9 | | | Same method.
+Granulated erythritol blend | | - | 1 | | | Cuts the sugar. Muffins brown less.
+@ sugar | sugar | |
+Maple syrup | | maple | 1.6 | | | Same method.
+Skip it | = | - | 1 | | | The toast will just be less sweet.
+@ maple | maple | |
+Honey | | honey | 1.05 | | | Not for babies under 1 year.
+Mashed ripe banana | *3 | banana | 2.2 | | | No added sugar.
+Zero-calorie sweetener, to taste | = | - | 1 | | | Start with a small pinch.
+@ honey | honey | |
+Maple syrup | | maple | .95 | | | Same method.
+Skip it | = | - | 1 | | | The berries add sweetness.
+@ smoked paprika | - | |
+Sweet paprika plus a pinch of cumin | | - | 1 | | | Same method.
+Chili powder | | - | 1 | | | Spicier.
+@ paprika | - | |
+Smoked paprika | | - | 1 | | | Smokier.
+Ground coriander | | - | 1 | | | Pepper-free and citrusy.
+@ chili powder | - | |
+Cumin and oregano, equal parts | | - | 1 | | | No heat and no chili.
+Taco seasoning | | - | 1 | | wheat milk soy | Skip the added salt.
+@ cumin | - | |
+Ground coriander | | - | 1 | | | Lighter and more citrusy.
+Chili powder | | - | 1 | | | Adds heat.
+@ cinnamon | - | |
+Pumpkin pie spice | | - | 1 | | | Still contains cinnamon.
+Ground cardamom | *.5 | - | 1 | | | Cinnamon-free. It's strong, so start low.
+@ vanilla | - | |
+Maple extract | *.5 | - | 1 | | | Same method.
+Lemon or orange zest | | - | 1 | | | Citrus flavor instead.
+@ baking powder | - | |
+Baking soda plus ½ tsp cream of tartar per tsp of baking powder | *.25 | - | 1 | | | Mix just before cooking and work quickly.
+Corn-free baking powder | | - | 1 | | | For a corn allergy.
+@ baking soda | - | |
+Baking powder | *3 | - | 1 | | | In addition to the baking powder already listed.
+@ red pepper flakes | - | |
+Black pepper | | - | 1 | | | Less heat.
+Smoked paprika | | - | 1 | | | No heat.
+@ hot sauce | - | |
+Lime juice | | - | 1 | | | No heat.
+Sriracha | | - | 1 | | | Sweeter.
+@ capers | - | |
+Chopped green olives | | - | 1 | | | Same method.
+Chopped dill pickle | | - | 1 | | | Same method.
+@ cups water | - | |
+Milk | | - | 1 | milk | | Creamier, with about 8 g more protein and 12 g more carbs per cup.
+Oat milk | | - | 1 | | wheat | Creamier, with more carbs.
+@ water | - | |
+Low-sodium vegetable broth | | - | 1 | | wheat soy | More flavor.
+@ lemon | - | |
+White wine vinegar | *.5 | - | 1 | | | Sharper, so taste as you go.
+Lime juice | | - | 1 | | | Same method.
+@ dill or chives|parsley|cilantro|chives | - | |
+Chopped basil | | - | 1 | | | Sweeter.
+Sliced green onion tops | | - | 1 | | | Sharper.
+@ salt|pepper | - | |
+Salt-free seasoning blend | | - | 1 | | | For lower sodium.
+Lemon juice, to taste | = | - | 1 | | | Brightens without salt or pepper.

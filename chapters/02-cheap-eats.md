@@ -23,16 +23,16 @@ Eggs, oats, potatoes, beans and bread can feed a table for very little. These re
 
 **Serves 2 | 10 minutes**
 
-*Per serving: about 38 g net carbs, 10 g protein, 6 g fiber. Fits: Cheap.*
+*Per serving: about 300 calories, 38 g net carbs, 10 g protein, 11 g fat, 6 g fiber. Fits: Cheap.*
 
-- 2 cups water or milk
+- 2 cups water
 - 1 cup rolled oats
 - Pinch of salt
 - 1 ripe banana
 - 2 tbsp peanut butter
 - Cinnamon, optional
 
-1. Bring the water or milk to a gentle boil. Add the oats and salt.
+1. Bring the water to a gentle boil. Add the oats and salt.
 2. Mash in half the banana and simmer 5 minutes, stirring often.
 3. Stir in the peanut butter. Top with the remaining banana, sliced, and the cinnamon.
 
@@ -40,7 +40,7 @@ Eggs, oats, potatoes, beans and bread can feed a table for very little. These re
 
 **Serves 4 | 35 minutes**
 
-*Per serving: about 30 g net carbs, 16 g protein, 4 g fiber. Fits: Cheap.*
+*Per serving: about 370 calories, 30 g net carbs, 16 g protein, 20 g fat, 4 g fiber. Fits: Cheap.*
 
 - 1½ lb potatoes, cut into ½-inch cubes
 - 3 tbsp oil
@@ -57,7 +57,7 @@ Eggs, oats, potatoes, beans and bread can feed a table for very little. These re
 
 **Serves 4 (8 tacos) | 15 minutes**
 
-*Per serving: about 29 g net carbs, 19 g protein, 8 g fiber. Fits: Cheap, High fiber.*
+*Per serving: about 350 calories, 29 g net carbs, 19 g protein, 16 g fat, 8 g fiber. Fits: Cheap, High fiber.*
 
 - 1 can (15 oz) black beans, drained and rinsed
 - 1 tsp cumin
@@ -65,7 +65,8 @@ Eggs, oats, potatoes, beans and bread can feed a table for very little. These re
 - 6 eggs, beaten
 - 1 tbsp oil
 - 8 small corn tortillas
-- Salsa and a little shredded cheese
+- ½ cup salsa
+- ⅓ cup shredded cheddar
 
 1. Simmer the beans, cumin and water for 5 minutes, mashing about half of them. Salt to taste.
 2. Scramble the eggs in the oil over medium-low heat.
@@ -75,7 +76,7 @@ Eggs, oats, potatoes, beans and bread can feed a table for very little. These re
 
 **Serves 4 | 20 minutes**
 
-*Per serving: about 34 g net carbs, 14 g protein, 2 g fiber. Fits: Cheap.*
+*Per serving: about 300 calories, 34 g net carbs, 14 g protein, 11 g fat, 2 g fiber. Fits: Cheap.*
 
 - 4 eggs
 - 1 cup milk

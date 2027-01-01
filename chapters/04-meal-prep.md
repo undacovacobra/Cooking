@@ -16,7 +16,8 @@ Cook once, and breakfast is handled for days. Everything here is made in a batch
 - [Veggie and Cheddar Egg Muffins](#veggie-and-cheddar-egg-muffins)
 - [Freezer Breakfast Burritos](#freezer-breakfast-burritos)
 - [Overnight Oats, Four Ways](#overnight-oats-four-ways)
-- [Sheet-Pan Sausage and Sweet Potato](#sheet-pan-sausage-and-sweet-potato)
+- [Sausage and Hash Brown Breakfast Casserole](#sausage-and-hash-brown-breakfast-casserole)
+- [Bacon and Gruyère Egg Bites](#bacon-and-gruyère-egg-bites)
 
 ---
 
@@ -24,7 +25,7 @@ Cook once, and breakfast is handled for days. Everything here is made in a batch
 
 **Makes 12 (6 servings) | 35 minutes**
 
-*Per serving: about 3 g net carbs, 16 g protein, 1 g fiber. Fits: Low carb, Cheap, Meal prep.*
+*Per serving: about 210 calories, 3 g net carbs, 16 g protein, 15 g fat, 1 g fiber. Fits: Low carb, Cheap, Meal prep.*
 
 - 10 eggs
 - ½ cup milk
@@ -46,7 +47,7 @@ Cook once, and breakfast is handled for days. Everything here is made in a batch
 
 **Makes 8 | 45 minutes**
 
-*Per serving: about 39 g net carbs, 29 g protein, 5 g fiber. Fits: Cheap, Meal prep.*
+*Per serving: about 550 calories, 39 g net carbs, 29 g protein, 30 g fat, 5 g fiber. Fits: Cheap, Meal prep.*
 
 - 1 lb breakfast sausage
 - 10 eggs, beaten
@@ -67,7 +68,7 @@ Cook once, and breakfast is handled for days. Everything here is made in a batch
 
 **Makes 4 jars | 10 minutes, plus overnight**
 
-*Per serving: about 42 g net carbs, 15 g protein, 9 g fiber. Fits: Cheap, Meal prep, High fiber.*
+*Per serving: about 340 calories, 42 g net carbs, 15 g protein, 11 g fat, 9 g fiber. Fits: Cheap, Meal prep, High fiber.*
 
 Base, divided among 4 jars:
 
@@ -91,23 +92,47 @@ Pick a flavor for each jar:
 **Store:** refrigerate up to 4 days.
 **Serve:** cold, with a splash of milk if thick.
 
-## Sheet-Pan Sausage and Sweet Potato
+## Sausage and Hash Brown Breakfast Casserole
 
-**Serves 4 | 40 minutes**
+**Serves 8 | 1 hour 15 minutes**
 
-*Per serving: about 37 g net carbs, 17 g protein, 7 g fiber. Fits: Meal prep.*
+*Per serving: about 410 calories, 15 g net carbs, 25 g protein, 27 g fat, 2 g fiber. Fits: Cheap, Meal prep.*
 
-- 1½ lb sweet potatoes, cut into ¾-inch cubes
-- 2 bell peppers, chopped
-- 1 red onion, cut into wedges
-- 2 tbsp oil
-- 1 tsp smoked paprika
-- ¾ tsp salt
-- 12 oz fully cooked chicken sausage, sliced
+- 1 lb breakfast sausage
+- 1 onion, diced
+- 20 oz frozen shredded hash browns, thawed
+- 2 cups shredded cheddar
+- 10 eggs
+- 1 cup milk
+- ½ tsp salt, plus pepper
 
-1. Heat the oven to 425°F.
-2. Toss the vegetables with the oil, paprika and salt on a large sheet pan. Roast 20 minutes.
-3. Add the sausage, stir, and roast 10 to 12 minutes, until the potatoes are tender and the sausage is browned.
+1. Heat the oven to 350°F and grease a 9x13-inch baking dish.
+2. Brown the sausage with the onion until cooked through, 160°F for pork or 165°F for turkey. Drain.
+3. Pat the hash browns dry and spread them in the dish. Top with the sausage and 1½ cups of the cheddar.
+4. Whisk the eggs, milk, salt and pepper. Pour evenly over the top and finish with the remaining cheddar.
+5. Bake 45 to 55 minutes, until set in the center and 160°F. Rest 10 minutes.
 
-**Store:** refrigerate in 4 containers for 3 to 4 days.
-**Reheat:** microwave 2 minutes, or crisp in a skillet. Add a fresh fried egg if you like.
+**Make ahead:** cool the sausage, assemble, cover and refrigerate overnight. Add about 10 minutes to the baking time.
+**Store:** refrigerate 3 to 4 days or freeze portions up to 2 months.
+**Reheat:** microwave about 2 minutes to 165°F.
+
+## Bacon and Gruyère Egg Bites
+
+**Makes 12 (6 servings) | 45 minutes**
+
+*Per serving: about 250 calories, 2 g net carbs, 21 g protein, 17 g fat, 0 g fiber. Fits: Low carb, Meal prep.*
+
+- 6 slices bacon
+- 8 eggs
+- 1 cup cottage cheese
+- 1 cup shredded Gruyère
+- ¼ tsp salt, plus pepper
+
+1. Heat the oven to 325°F. Grease a 12-cup muffin tin very well, or use silicone. Set a pan of hot water on the lower rack for steam.
+2. Cook the bacon until crisp, then crumble.
+3. Blend the eggs, cottage cheese, Gruyère, salt and pepper for about 30 seconds, until smooth.
+4. Divide the bacon among the cups and pour in the egg mixture.
+5. Bake 22 to 28 minutes, until just set and 160°F. Cool 5 minutes before removing.
+
+**Store:** refrigerate 3 to 4 days or freeze up to 2 months.
+**Reheat:** microwave 30 to 45 seconds from the fridge, or about 90 seconds from frozen.
