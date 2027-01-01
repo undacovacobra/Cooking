@@ -2,7 +2,7 @@
 <html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Breakfast & brunch cookbook</title>
-<meta name="claude:search" content="An interactive breakfast and brunch cookbook with a photo for every recipe. Pick needs such as low carb, high protein or high fiber, filter by time or a 1 to 10 effort level, enter ingredients to use up, mark allergies, and it lists the recipes that fit. Or tap only what is in your kitchen and get at least five simple dishes that use nothing else. Sort by popularity, name, time, difficulty, calories or any macro. Tap an ingredient to swap it. White and warm beige food-blog look with photo cards, chunky capital headings and bright yellow buttons; a recipe finder and substitution guide.">
+<meta name="claude:search" content="An interactive breakfast and brunch cookbook with a photo for every recipe. Pick needs such as low carb, high protein or high fiber, filter by time or a 1 to 10 effort level, enter ingredients to use up, mark allergies, and it lists the recipes that fit. Or tap only what is in your kitchen and get at least five simple dishes that use nothing else. Heart any recipe or dish to keep it in a favorites list. Sort by popularity, name, time, difficulty, calories or any macro. Tap an ingredient to swap it. White and warm beige food-blog look with photo cards, chunky capital headings and bright yellow buttons; a recipe finder and substitution guide.">
 <meta name="description" content="44 breakfast and brunch recipes you can filter, sort and adapt.">
 <meta name="theme-color" content="#ffffff">
 <link rel="manifest" href="manifest.webmanifest">
@@ -48,19 +48,20 @@ dialog{width:min(1040px,100vw);max-width:none;height:100dvh;max-height:none;over
 .opts{display:grid;gap:8px;padding:4px 0 16px}.opts button{text-align:left;border:1px solid #bcb7ad;background:#fff;padding:10px 14px}.opts button[aria-pressed=true]{background:var(--lemon);border-color:var(--ink)}.opts button:disabled{opacity:.6;cursor:not-allowed}.opts b{font-weight:600;display:block}.opts span{display:block;font-size:15px}
 .only{margin:22px 0 12px}#kit .cap{font-size:26px}.kwrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:34px;padding:26px 24px 60px;align-items:start}
 #foodlist h3,#foodlist summary,.how h4{font:600 15px/1.4 var(--tag);letter-spacing:.05em;text-transform:uppercase;margin:20px 0 8px}#foodlist summary{cursor:pointer;min-height:44px;padding-top:10px}.foods{display:flex;flex-wrap:wrap;gap:8px}.foods button{min-height:44px;padding:0 14px;border:1px solid #a8a49c;background:#fff}.foods button[aria-pressed=true]{background:var(--lemon);border-color:var(--ink);font-weight:600}.foods button:disabled{opacity:.45;text-decoration:line-through;cursor:not-allowed}
+#fav{background:var(--pale)}.fwrap{padding:26px 24px 60px}#flist{grid-template-columns:repeat(2,minmax(0,1fr));align-items:start;margin-top:18px}#flist:not([hidden]){display:grid;gap:12px}.card,#list li{position:relative}.card .it{padding-right:36px}#list .heart,.heart{position:absolute;right:6px;top:6px;width:44px;height:44px;display:grid;place-items:center;padding:0;border:0;border-radius:50%;background:none;color:var(--ink);font:26px/1 system-ui,sans-serif}#list .heart{right:22px;top:22px;background:#fff}.heart[aria-pressed=true]{color:var(--red)!important}.heart:hover{background:var(--lemon)!important}
 #made{background:var(--pale);padding:24px}#klist{display:grid;gap:12px;margin-bottom:16px}.idea{background:#fff;border:0;padding:0;text-align:left;width:100%;display:block}button.idea,.idea summary{display:grid;grid-template-columns:112px minmax(0,1fr);gap:16px;padding:12px;cursor:pointer;list-style:none;align-items:center}.idea summary::-webkit-details-marker{display:none}.idea img{aspect-ratio:1}.it>*{display:block;font-size:15px;line-height:1.4;color:var(--soft)}.it b{font-size:21px;line-height:1.15;font-weight:500;color:var(--ink);margin-bottom:4px}.it .time{font:300 17px/1.4 var(--tag);text-transform:uppercase}.idea:hover b{text-decoration:underline;text-decoration-color:var(--lemon);text-decoration-thickness:4px;text-underline-offset:4px}
 .how{padding:0 18px 14px}.how h4{margin-top:8px}.how ul,.how ol{margin:0 0 14px;padding-left:22px}.how li{padding:3px 0}.how .soft{font-size:14px}#kjump{display:none}
 footer{padding-block:38px;font-size:16px}footer p{max-width:80ch;margin:0 0 12px}footer summary{cursor:pointer;font-weight:600;min-height:44px}#credits{columns:3 240px;padding:0;list-style:none}
 @media(max-width:900px){#needs{gap:20px 10px}#needs button{width:112px}#needs img{width:106px;height:106px}#list{grid-template-columns:repeat(3,minmax(0,1fr))}.tools{grid-template-columns:minmax(0,1fr)}#lead>div{bottom:60px;left:16px;padding:18px 20px}#lead b{font-size:25px}#lead p{font-size:16px;margin:8px 0 14px}}
-@media(max-width:820px){.kwrap{grid-template-columns:minmax(0,1fr);padding:20px 16px 0}#made{margin-inline:-16px;padding:24px 16px 40px;scroll-margin-top:66px}#kjump{display:block;position:sticky;bottom:0;width:100%;min-height:54px;z-index:1}#kjump.gone{display:none}#kjump:disabled{background:#d9d5cc;color:#4a4744}.idea summary,button.idea{grid-template-columns:96px minmax(0,1fr)!important;gap:14px}.it b{font-size:19px}}
+@media(max-width:820px){#flist{grid-template-columns:minmax(0,1fr)}.fwrap{padding:20px 16px 40px}.kwrap{grid-template-columns:minmax(0,1fr);padding:20px 16px 0}#made{margin-inline:-16px;padding:24px 16px 40px;scroll-margin-top:66px}#kjump{display:block;position:sticky;bottom:0;width:100%;min-height:54px;z-index:1}#kjump.gone{display:none}#kjump:disabled{background:#d9d5cc;color:#4a4744}.idea summary,button.idea{grid-template-columns:96px minmax(0,1fr)!important;gap:14px}.it b{font-size:19px}}
 @media(max-width:620px){body{font-size:17px}nav{gap:0 18px;border-bottom:1px solid var(--line)}nav::before,nav::after{display:none}nav a,nav button{font-size:12px}header h1{padding-block:20px 14px;letter-spacing:.08em}.tag{gap:10px;font-size:17px}.tag::before,.tag::after{height:1px;background:var(--ink)}
 #lead{display:flex;flex-direction:column-reverse;gap:20px;text-align:center;padding-top:16px}#lead img{width:calc(100% + 32px);margin-inline:-16px;max-width:none;aspect-ratio:5/4}#lead>div{position:static;width:100%;padding:0}#lead p{font-size:17px}#lead b{font-size:29px}.band{padding-block:34px}
 #needs{flex-wrap:nowrap;justify-content:flex-start;overflow-x:auto;gap:12px;padding:8px 16px;margin-inline:-16px}#needs button{flex:0 0 100px}#needs img{width:94px;height:94px}#needs b{font-size:15px}
-#list{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}#list button{padding:11px 11px 16px}#list b{font-size:20px}#list .time{font-size:16px}#list span{font-size:14px}.bar label{flex:1 1 150px}.bar select{flex:1;padding:0 2px 0 6px;font-size:16px}.bar .plain{padding:0 12px}
+#list{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}#list button{padding:11px 11px 16px}#list .heart{right:14px;top:14px;padding:0}#list b{font-size:20px}#list .time{font-size:16px}#list span{font-size:14px}.bar label{flex:1 1 150px}.bar select{flex:1;padding:0 2px 0 6px;font-size:16px}.bar .plain{padding:0 12px}
 .head,.cols{grid-template-columns:minmax(0,1fr);gap:20px}.head{padding:0 0 20px}.head img{max-height:420px}.head>div,#body{padding-inline:16px}.cols section:first-child{margin-inline:-16px;padding:22px 16px}.acts{padding:10px 16px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style></head><body>
-<header><nav><a href="#recipes">Recipes</a><a href="#pantry">What I have</a><a href="#avoid">Allergies</a><button id="install" hidden>Get the app</button></nav>
+<header><nav><a href="#recipes">Recipes</a><button id="favs">♥ Favorites</button><a href="#pantry">What I have</a><a href="#avoid">Allergies</a><button id="install" hidden>Get the app</button></nav>
 <h1>Breakfast & Brunch</h1><p class="tag">recipes that fit what you need</p>
 <p id="how" hidden>On iPhone or iPad, open this page in Safari, tap Share, then Add to Home Screen. On a computer or Android, open the browser menu and choose Install app.</p>
 <div id="lead"></div></header>
@@ -68,13 +69,14 @@ footer{padding-block:38px;font-size:16px}footer p{max-width:80ch;margin:0 0 12px
 <div id="needs" role="group" aria-label="Needs"></div>
 <div class="tools"><form id="pantry"><label for="have">Use up what I have</label><div><input id="have" list="foods" autocomplete="off" placeholder="Spinach, eggs"><button class="plain">Add</button></div><datalist id="foods"></datalist><span id="chips"></span><p class="only"><b>Only want to use what you have?</b> Tap your ingredients and get at least five things to make with nothing else.</p><button type="button" class="go" id="openkit">Pick my ingredients</button></form>
 <details id="avoid" open><summary id="asum">Allergies</summary><div id="allergy" role="group" aria-label="Allergies to avoid"></div><p>Recipes switch to a safe swap for anything you mark. Always read the package label too: brands and factories differ.</p></details></div></section>
-<section class="band beige" id="recipes" style="padding-top:0"><div class="bar"><h2 id="count" aria-live="polite"></h2><input id="find" type="search" placeholder="Search recipe or ingredient" aria-label="Search recipe or ingredient"><label>Sort by <select id="sort"></select></label><button class="plain" id="dir"></button><label>Time <select id="time"></select></label><label>Level <select id="level"></select></label><label>Section <select id="chap"></select></label><button class="plain" id="faves">Saved only</button><button class="plain" id="clear">Show all</button></div>
+<section class="band beige" id="recipes" style="padding-top:0"><div class="bar"><h2 id="count" aria-live="polite"></h2><input id="find" type="search" placeholder="Search recipe or ingredient" aria-label="Search recipe or ingredient"><label>Sort by <select id="sort"></select></label><button class="plain" id="dir"></button><label>Time <select id="time"></select></label><label>Level <select id="level"></select></label><label>Section <select id="chap"></select></label><button class="plain" id="faves">Favorites only</button><button class="plain" id="clear">Show all</button></div>
 <p id="scale">Level 1 is up and eating in minutes. Level 10 takes an hour or more.</p><p id="note" hidden></p><ul id="list"></ul><p id="none" hidden></p></section></main>
 <footer><p>Low carb means 10 g net carbs or less per serving (total carbs minus fiber). High protein is 30 g or more, and high fiber is 8 g or more. Numbers are estimates from typical ingredient values, and the recipes are drafts that haven't been kitchen-tested. Popularity is our own ranking, based on national food polls and which dishes recur on reader-favorite lists. Each swap updates the nutrition estimate. The First Watch section is original recipes inspired by the restaurant, with no affiliation or endorsement. Don't rely on them for managing a medical condition.</p><details><summary>Photo credits</summary><p>Photos show similar dishes, not these exact recipes. All are licensed <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a> and were cropped and brightened.</p><ul id="credits"></ul></details></footer>
 <dialog id="kit" aria-labelledby="kt"><div class="acts"><button class="plain" id="kclose">Back to recipes</button><button class="plain" id="kclear">Start over</button></div>
 <div class="kwrap"><section><h2 class="cap" id="kt">What do you have?</h2><p class="soft">Tap everything you want to use. Salt, pepper and oil start switched on, so turn off any you don't have. Water is the only other thing used.</p><div id="foodlist"></div></section>
 <section id="made"><h2 class="cap" id="kcount" aria-live="polite"></h2><p class="soft" id="ksay"></p><div id="klist"></div><button class="plain" id="kmore">Show more</button></section></div>
 <button class="go" id="kjump"></button></dialog>
+<dialog id="fav" aria-labelledby="ft"><div class="acts"><button class="plain" id="fclose">Back to recipes</button></div><div class="fwrap"><h2 class="cap" id="ft">My favorites</h2><p class="soft" id="fempty">Nothing here yet. Tap the heart on any recipe or dish and it will show up here.</p><div id="flist"></div></div></dialog>
 <dialog id="dlg" aria-labelledby="dt"><div class="acts"><button class="plain" id="close">Back to recipes</button><button class="plain" id="save"></button></div><div class="head"><img id="hero" alt="" width="720" height="900"><div><h2 id="dt"></h2><span id="dm"></span><div class="nums" id="dn"></div><p id="credit"></p></div></div><div id="body"></div></dialog>
 <script>{
 const R=/*RECIPES*/[];
@@ -92,16 +94,19 @@ const upTo=n=>r=>!waits(r)&&mins(r)<=n;
 const TIME={'':['Any time',()=>true],15:['15 min or less',upTo(15)],30:['30 min or less',upTo(30)],45:['45 min or less',upTo(45)],long:['Over 45 min',r=>!waits(r)&&mins(r)>45],wait:['Make ahead',waits]};
 const SORT={pop:['Popularity',r=>-r.rank,1,['Most popular first','Least popular first']],name:['Name',r=>r.title,0,['Z to A','A to Z']],protein:['Protein',r=>r.now.protein,1,HI],fiber:['Fiber',r=>r.now.fiber,1,HI],net:['Net carbs',r=>r.now.net,0,HI],fat:['Fat',r=>r.now.fat,0,HI],cal:['Calories',r=>r.now.cal,0,HI],time:['Time (not counting chilling)',mins,0,['Longest first','Quickest first']],level:['Level',r=>r.level,0,['Level 10 first','Level 1 first']]};
 const $=i=>document.getElementById(i);
-let S={needs:[],have:[],faves:[],avoid:[],picks:{},kit:['salt','pepper','oil'],sort:'pop',desc:1,chap:'',time:'',level:'',only:false,q:''},open=null,row=-1;
+const photo=d=>String(d.photo).startsWith('r:')?R.find(r=>r.title===d.photo.slice(2))?.photo:Object.hasOwn(IP,d.photo)&&IP[d.photo];
+let S={needs:[],have:[],faves:[],dishes:[],avoid:[],picks:{},kit:['salt','pepper','oil'],sort:'pop',desc:1,chap:'',time:'',level:'',only:false,q:''},open=null,row=-1;
 try{const o=JSON.parse(localStorage.getItem('cookbook')||'{}');
  if(Array.isArray(o.needs))S.needs=o.needs.filter(n=>n in N);
  if(Array.isArray(o.have))S.have=o.have.filter(h=>typeof h==='string');
- if(Array.isArray(o.faves))S.faves=o.faves;
+ if(Array.isArray(o.faves))S.faves=o.faves.filter(f=>R.some(r=>r.title===f));
+ const txt=a=>Array.isArray(a)&&a.every(x=>typeof x==='string');
+ if(Array.isArray(o.dishes))S.dishes=o.dishes.filter(d=>d&&typeof d.title==='string'&&+d.minutes>0&&txt(d.steps)&&Array.isArray(d.items)&&d.items.every(i=>i&&typeof i.t==='string'&&FOODS.some(f=>f.id===i.id))&&photo(d));
  if(Array.isArray(o.avoid))S.avoid=o.avoid.filter(a=>a in A);
  if(Array.isArray(o.kit))S.kit=o.kit.filter(k=>FOODS.some(f=>f.id===k));
  if(o.picks&&typeof o.picks==='object')S.picks=o.picks;
  if(Object.hasOwn(SORT,o.sort)){S.sort=o.sort;S.desc=o.desc?1:0}}catch{}
-const keep=()=>{try{const{needs,have,faves,avoid,picks,kit,sort,desc}=S;localStorage.setItem('cookbook',JSON.stringify({needs,have,faves,avoid,picks,kit,sort,desc}))}catch{}};
+const keep=()=>{try{const{needs,have,faves,dishes,avoid,picks,kit,sort,desc}=S;localStorage.setItem('cookbook',JSON.stringify({needs,have,faves,dishes,avoid,picks,kit,sort,desc}))}catch{}};
 const esc=t=>t.replace(/[&<>"']/g,c=>`&#${c.charCodeAt(0)};`);
 // Ingredient matching: compare singular whole words, one ingredient line at a time.
 const words=t=>(t.toLowerCase().match(/[a-zà-ÿ]+/g)||[]).map(w=>w.length<4||w.endsWith('ss')?w:w.replace(/ies$/,'y').replace(/oes$/,'o').replace(/s$/,''));
@@ -162,9 +167,10 @@ function draw(){
  $('note').hidden=!say.length;$('note').textContent=say.join(' ');
  $('faves').setAttribute('aria-pressed',S.only);
  $('list').innerHTML=m.map(r=>{const k=r.cur.filter(c=>c.s).length,c=[...new Set(r.cur.flatMap(c=>c.check))];
-  return `<li><button data-i="${R.indexOf(r)}"><img src="photos/${esc(r.photo.file)}" alt="" loading="lazy" width="720" height="900"><b>${esc(r.title)}</b><span class="time">${esc(r.meta[1].replace(', plus',' +'))}</span><span>Level ${r.level} of 10${S.faves.includes(r.title)?' · Saved':''}</span><span>${stat(r)}</span>${n?`<span class="uses">Uses ${esc(used(r).join(', '))}</span>`:''}${k?`<span>${k} ingredient${k>1?'s':''} swapped</span>`:''}${c.length?`<span class="warn">Check labels for ${list(c)}</span>`:''}</button></li>`}).join('');
+  return `<li><button data-i="${R.indexOf(r)}"><img src="photos/${esc(r.photo.file)}" alt="" loading="lazy" width="720" height="900"><b>${esc(r.title)}</b><span class="time">${esc(r.meta[1].replace(', plus',' +'))}</span><span>Level ${r.level} of 10</span><span>${stat(r)}</span>${n?`<span class="uses">Uses ${esc(used(r).join(', '))}</span>`:''}${k?`<span>${k} ingredient${k>1?'s':''} swapped</span>`:''}${c.length?`<span class="warn">Check labels for ${list(c)}</span>`:''}</button>${heart(r.title)}</li>`}).join('');
+ marks();
  $('none').hidden=!!m.length||!!say.length;
- $('none').textContent=S.only&&!S.faves.length?'Nothing saved yet. Open a recipe and choose Save.':'No recipe matches all of that. Remove a need, loosen the time or level, change the search, or choose Show all.';
+ $('none').textContent=S.only&&!S.faves.length?'No favorites yet. Tap the heart on any recipe to add it.':'No recipe matches all of that. Remove a need, loosen the time or level, change the search, or choose Show all.';
  if(open)recipe();
 }
 const delta=(d,b)=>[['net carbs',0],['protein',1],['fiber',2],['fat',3]].map(([l,i])=>[l,Math.round(d[i]-b[i])]).filter(x=>x[1]).map(([l,v])=>`${v>0?'+':'−'}${Math.abs(v)} g ${l}`).join(', ');
@@ -175,13 +181,17 @@ function item(i){
 function recipe(){
  const r=open,on=S.faves.includes(r.title);
  $('dt').textContent=r.title;$('dm').textContent=r.meta.slice(0,2).join(', ')+'. Level '+r.level+' of 10. Section: '+r.chapter;$('dn').innerHTML=nums(r);
- $('save').textContent=on?'Saved':'Save';$('save').setAttribute('aria-pressed',on);
+ $('save').textContent=on?'♥ In favorites':'♡ Add to favorites';$('save').setAttribute('aria-pressed',on);
  $('hero').src='photos/'+r.photo.file;$('hero').alt='A dish similar to '+r.title;
  $('credit').innerHTML=`Photo of a similar dish: <a href="${esc(r.photo.source)}" target="_blank" rel="noopener">${esc(r.photo.by)}</a>, <a href="${esc(r.photo.license)}" target="_blank" rel="noopener">CC BY 2.0</a>, cropped and brightened.`;
  const cut=r.parts.findIndex(p=>typeof p==='string'&&p.startsWith('<ol>')),show=a=>a.map(p=>typeof p==='string'?p:Array.from({length:p[1]-p[0]},(_,k)=>item(p[0]+k)).join('')).join('');
  const lead=r.parts.slice(0,cut),note=typeof lead[0]==='string'&&lead[0].startsWith('<p><i>')?lead.shift():'';
  $('body').innerHTML=`${note}<div class="cols"><section><h3>Ingredients</h3><p class="soft">Tap any ingredient to see what you can use instead.${Object.keys(S.picks[r.title]||{}).length?' <button class="plain" id="undo">Undo my swaps</button>':''}</p>${show(lead)}</section><section><h3>Instructions</h3>${r.cur.some(c=>c.s)?'<p class="soft">These steps describe the original, so follow the note under each swap.</p>':''}${show(r.parts.slice(cut))}</section></div>`;
 }
+// Favorites: a heart on every card. Simple dishes are kept whole, since they only exist for the foods that were picked.
+const DISH={};
+const heart=(k,dish)=>`<button type="button" class="heart" data-f="${esc(k)}"${dish?' data-dish="1"':''} aria-label="Favorite ${esc(k)}"></button>`;
+const marks=()=>{const n=S.faves.length+S.dishes.length;for(const b of document.querySelectorAll('.heart')){const on=b.dataset.dish?S.dishes.some(d=>d.title===b.dataset.f):S.faves.includes(b.dataset.f);b.setAttribute('aria-pressed',on);b.textContent=on?'♥':'♡'}$('favs').textContent='♥ Favorites'+(n?` (${n})`:'')};
 const flip=(a,k)=>a.includes(k)?a.filter(x=>x!==k):[...a,k];
 $('needs').onclick=e=>{const b=e.target.closest('button');if(!b)return;const t=flip(S.needs,b.dataset.k);S.needs=Object.keys(N).filter(n=>t.includes(n));keep();draw()};
 $('allergy').onclick=e=>{const b=e.target.closest('button');if(!b)return;S.avoid=flip(S.avoid,b.dataset.k);keep();draw()};
@@ -195,7 +205,7 @@ $('find').oninput=e=>{S.q=e.target.value.trim();draw()};
 $('faves').onclick=()=>{S.only=!S.only;draw()};
 // Allergies stay on: clearing them by accident would be unsafe.
 $('clear').onclick=()=>{S.needs=[];S.have=[];S.only=false;S.chap=S.time=S.level='';S.q=$('find').value='';keep();draw()};
-$('lead').onclick=$('list').onclick=e=>{const b=e.target.closest('button');if(!b)return;open=R[b.dataset.i];row=-1;recipe();$('dlg').showModal();$('dlg').scrollTop=0};
+$('lead').onclick=$('list').onclick=e=>{const b=e.target.closest('button[data-i]');if(!b)return;open=R[b.dataset.i];row=-1;recipe();$('dlg').showModal();$('dlg').scrollTop=0};
 $('body').onclick=e=>{
  if(e.target.id==='undo'){delete S.picks[open.title];row=-1;keep();draw();return}
  const b=e.target.closest('.opts button');if(!b)return;
@@ -205,28 +215,39 @@ $('body').onclick=e=>{
 // Cook with only what I have
 let shown=8;
 const GROUPED=Object.groupBy?Object.groupBy(FOODS,f=>f.group):FOODS.reduce((o,f)=>((o[f.group]??=[]).push(f),o),{});
+const bookCard=r=>{const bad=[...new Set(r.cur.flatMap(c=>c.bad))];return `<div class="card"><button class="idea" data-r="${R.indexOf(r)}"><img src="photos/${esc(r.photo.file)}" alt="" loading="lazy" width="720" height="900"><span class="it"><b>${esc(r.title)}</b><span class="time">${esc(r.meta[1].replace(', plus',' +'))}</span><span>From the cookbook. Level ${r.level} of 10.</span>${bad.length?`<span class="warn">Contains ${list(bad)}</span>`:''}</span></button>${heart(r.title)}</div>`};
+const dishCard=d=>{DISH[d.title]=d;const p=photo(d),f=d.items.map(i=>FOODS.find(f=>f.id===i.id)),all=k=>[...new Set(f.flatMap(x=>hits(x[k])))],bad=all('has'),c=all('check');
+ return `<div class="card"><details class="idea"><summary><img src="photos/${esc(p.file)}" alt="" loading="lazy" width="640" height="640"><span class="it"><b>${esc(d.title)}</b><span class="time">${+d.minutes} minutes</span><span>${esc(f.map(x=>x.label).join(', '))}</span>${bad.length?`<span class="warn">Contains ${list(bad)}</span>`:''}${c.length?`<span class="warn">Check labels for ${list(c)}</span>`:''}</span></summary><div class="how"><h4>Ingredients</h4><ul>${d.items.map(i=>`<li>${esc(i.t)}</li>`).join('')}</ul><h4>Instructions</h4><ol>${d.steps.map(s=>`<li>${esc(s)}</li>`).join('')}</ol><p class="soft">Serves 1 to 2. Photo of a similar dish: <a href="${esc(p.source)}" target="_blank" rel="noopener">${esc(p.by)}</a>, <a href="${esc(p.license)}" target="_blank" rel="noopener">CC BY 2.0</a>, cropped and brightened.</p></div></details>${heart(d.title,1)}</div>`};
+const openCard=e=>{const b=e.target.closest('button[data-r]');if(!b)return;open=R[b.dataset.r];row=-1;recipe();$('dlg').showModal();$('dlg').scrollTop=0};
 const kitDraw=()=>{
  const off=f=>hits(f.has).length,have=new Set(S.kit.filter(k=>!off(FOODS.find(f=>f.id===k))));
  for(const b of $('foodlist').querySelectorAll('button')){const f=FOODS.find(f=>f.id===b.dataset.k);b.setAttribute('aria-pressed',have.has(f.id));b.disabled=!!off(f);b.title=off(f)?'Turned off by your allergies':''}
  const book=R.filter(r=>!r.cur.some(c=>c.s||c.bad.length)&&r.need.length&&r.need.every(g=>g.some(k=>have.has(k)))),made=ideas(have),n=book.length+made.length;
  const lacks=!n;$('kcount').textContent=n?`${n} things to make`:'Nothing yet';
  $('ksay').textContent=n?`Each one uses only what you picked${book.length?`. ${book.length===1?'One is':book.length+' are'} from the cookbook`:''}. The ones that use the most come first.`:'Pick at least one main food, such as eggs, bread, oats, yogurt, a vegetable, a fruit or a meat.';
- const warn=ids=>{const c=[...new Set(ids.flatMap(k=>hits(FOODS.find(f=>f.id===k).check)))];return c.length?`<span class="warn">Check labels for ${list(c)}</span>`:''};
- const cards=book.map(r=>`<button class="idea" data-r="${R.indexOf(r)}"><img src="photos/${esc(r.photo.file)}" alt="" loading="lazy" width="720" height="900"><span class="it"><b>${esc(r.title)}</b><span class="time">${esc(r.meta[1].replace(', plus',' +'))}</span><span>From the cookbook. Level ${r.level} of 10.</span></span></button>`)
- .concat(made.map(d=>{const p=d.photo.startsWith('r:')?R.find(r=>r.title===d.photo.slice(2)).photo:IP[d.photo];return `<details class="idea"><summary><img src="photos/${esc(p.file)}" alt="" loading="lazy" width="640" height="640"><span class="it"><b>${esc(d.title)}</b><span class="time">${d.minutes} minutes</span><span>${esc(d.items.map(i=>FOODS.find(f=>f.id===i.id).label).join(', '))}</span>${warn(d.items.map(i=>i.id))}</span></summary><div class="how"><h4>Ingredients</h4><ul>${d.items.map(i=>`<li>${esc(i.t)}</li>`).join('')}</ul><h4>Instructions</h4><ol>${d.steps.map(s=>`<li>${esc(s)}</li>`).join('')}</ol><p class="soft">Serves 1 to 2. Photo of a similar dish: <a href="${esc(p.source)}" target="_blank" rel="noopener">${esc(p.by)}</a>, <a href="${esc(p.license)}" target="_blank" rel="noopener">CC BY 2.0</a>, cropped and brightened.</p></div></details>`}));
- $('klist').innerHTML=cards.slice(0,shown).join('');$('kmore').hidden=cards.length<=shown;
+ const cards=[...book.map(bookCard),...made.map(dishCard)];
+ $('klist').innerHTML=cards.slice(0,shown).join('');$('kmore').hidden=cards.length<=shown;marks();
  $('kjump').textContent=n?`See ${n} ideas`:'Pick a main food';$('kjump').disabled=lacks;
 };
 $('foodlist').innerHTML=['Eggs and protein','Dairy','Bread and grains','Vegetables','Fruit','Sweet and baking','Flavorings','Less common'].map(g=>{const t=`<div class="foods" role="group" aria-label="${g}">${GROUPED[g].sort((a,b)=>a.label.localeCompare(b.label)).map(f=>`<button type="button" data-k="${f.id}">${esc(f.label)}</button>`).join('')}</div>`;return g==='Less common'?`<details><summary>${g}</summary>${t}</details>`:`<h3>${g}</h3>${t}`}).join('');
 $('openkit').onclick=()=>{shown=8;kitDraw();$('kit').showModal();$('kit').scrollTop=0};
 $('foodlist').onclick=e=>{const b=e.target.closest('button');if(!b)return;S.kit=flip(S.kit,b.dataset.k);shown=8;keep();kitDraw()};
-$('klist').onclick=e=>{const b=e.target.closest('button[data-r]');if(!b)return;open=R[b.dataset.r];row=-1;recipe();$('dlg').showModal();$('dlg').scrollTop=0};
+$('klist').onclick=openCard;
 $('kmore').onclick=()=>{shown+=12;kitDraw()};
 $('kclear').onclick=()=>{S.kit=['salt','pepper','oil'];shown=8;keep();kitDraw()};
 $('kclose').onclick=()=>$('kit').close();
 $('kjump').onclick=()=>$('made').scrollIntoView({behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'});
 if('IntersectionObserver'in window)new IntersectionObserver(e=>$('kjump').classList.toggle('gone',e[0].isIntersecting),{root:$('kit'),rootMargin:'0px 0px -80px'}).observe($('made'));
 $('save').onclick=()=>{S.faves=flip(S.faves,open.title);keep();draw()};
+let favs=[];
+const favDraw=()=>{$('flist').innerHTML=favs.map(f=>typeof f==='string'?bookCard(R.find(r=>r.title===f)):dishCard(f)).join('');$('fempty').hidden=!!favs.length;$('flist').hidden=!favs.length;marks()};
+// Cards stay put while this is open, so a heart tapped by mistake can be tapped again.
+$('favs').onclick=()=>{favs=[...S.faves,...S.dishes].reverse();favDraw();$('fav').showModal();$('fav').scrollTop=0};
+$('fclose').onclick=()=>$('fav').close();
+$('flist').onclick=openCard;
+document.addEventListener('click',e=>{const b=e.target.closest?.('.heart');if(!b)return;const k=b.dataset.f;
+ if(b.dataset.dish){S.dishes=S.dishes.some(d=>d.title===k)?S.dishes.filter(d=>d.title!==k):[...S.dishes,DISH[k]]}else S.faves=flip(S.faves,k);
+ keep();if(S.only)draw();else marks()});
 $('close').onclick=()=>$('dlg').close();
 $('dlg').onclose=()=>{open=null};
 $('dlg').onclick=e=>{if(e.target===$('dlg'))$('dlg').close()};
@@ -240,7 +261,7 @@ if(self===top&&location.protocol.startsWith('http')&&isSecureContext&&'serviceWo
  box.onclick=async()=>{if(ask){ask.prompt();const c=await ask.userChoice;ask=null;if(c.outcome==='accepted')box.hidden=true}else{$('how').hidden=!$('how').hidden}};
  addEventListener('appinstalled',()=>{box.hidden=true;$('how').hidden=true});
  // When the app comes back into view, load the newest version unless a recipe is open or something is being typed.
- const fresh=async()=>{try{const v=await(await fetch('version.json',{cache:'no-store'})).json();if(v.version!==VERSION&&!open&&!$('kit').open&&!$('have').value&&!S.q)location.reload()}catch{}};
+ const fresh=async()=>{try{const v=await(await fetch('version.json',{cache:'no-store'})).json();if(v.version!==VERSION&&!open&&!$('kit').open&&!$('fav').open&&!$('have').value&&!S.q)location.reload()}catch{}};
  addEventListener('visibilitychange',()=>{if(!document.hidden)fresh()});$('dlg').addEventListener('close',fresh);setInterval(fresh,15*60*1000);
 }
 }</script></body></html>
