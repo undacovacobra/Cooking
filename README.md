@@ -18,7 +18,7 @@
 The website and installable app live in `public/`. Pick one or more needs and it shows only the recipes that meet all of them.
 Add ingredients you have on hand to find recipes that use them up. If none uses them all, it shows the ones that use the most.
 Choose allergies to avoid, or open a recipe and tap any ingredient to swap it. Nutrition updates with each swap.
-Sort by popularity, name, time, calories or any macro, in either direction.
+Filter by time or by level, from 1 to 10. Sort by popularity, name, time, level, calories or any macro, in either direction.
 
 ## Hosting
 
@@ -44,6 +44,8 @@ Low carb, high protein and high fiber are assigned from the calculated numbers:
 | Low carb | 10 g net carbs or less (total carbs minus fiber) |
 | High protein | 30 g protein or more |
 | High fiber | 8 g fiber or more |
+
+Each recipe has a level from 1 (up and eating in minutes) to 10 (an hour or more). `build.py` works it out from the time, the Easy, Medium or Challenging technique rating written after the time in each recipe, and whether it has to chill or sit overnight.
 
 Popularity is an editorial ranking (`POPULARITY` in `build.py`), based on national food polls and which dishes recur on reader-favorite lists. It is not a measured count.
 

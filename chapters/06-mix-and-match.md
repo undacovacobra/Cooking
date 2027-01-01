@@ -19,7 +19,7 @@ Most people want more than one thing from breakfast. Every recipe here was writt
 
 ## Egg Roll Breakfast Bowls
 
-**Serves 4 | 25 minutes**
+**Serves 4 | 25 minutes | Easy**
 
 *Per serving: about 410 calories, 8 g net carbs, 38 g protein, 23 g fat, 9 g fiber. Fits: Low carb, Cheap, High protein, Meal prep, High fiber.*
 
@@ -44,7 +44,7 @@ Most people want more than one thing from breakfast. Every recipe here was writt
 
 ## No-Oat Seed Porridge Jars
 
-**Makes 4 jars | 10 minutes, plus overnight**
+**Makes 4 jars | 10 minutes, plus overnight | Easy**
 
 *Per serving: about 330 calories, 5 g net carbs, 14 g protein, 25 g fat, 14 g fiber. Fits: Low carb, Meal prep, High fiber.*
 
@@ -66,7 +66,7 @@ Most people want more than one thing from breakfast. Every recipe here was writt
 
 ## Salmon and Egg Stuffed Avocados
 
-**Serves 2 | 15 minutes**
+**Serves 2 | 15 minutes | Easy**
 
 *Per serving: about 510 calories, 3 g net carbs, 36 g protein, 36 g fat, 10 g fiber. Fits: Low carb, High protein, High fiber.*
 
@@ -84,7 +84,7 @@ Most people want more than one thing from breakfast. Every recipe here was writt
 
 ## Turkey and Black Bean Breakfast Bowls
 
-**Serves 4 | 30 minutes**
+**Serves 4 | 30 minutes | Easy**
 
 *Per serving: about 410 calories, 19 g net carbs, 37 g protein, 18 g fat, 11 g fiber. Fits: Cheap, High protein, Meal prep, High fiber.*
 
@@ -109,7 +109,7 @@ Most people want more than one thing from breakfast. Every recipe here was writt
 
 ## Broccoli Cheddar Cottage Egg Bake
 
-**Serves 4 | 55 minutes**
+**Serves 4 | 55 minutes | Easy**
 
 *Per serving: about 450 calories, 7 g net carbs, 40 g protein, 28 g fat, 3 g fiber. Fits: Low carb, Cheap, High protein, Meal prep.*
 
@@ -131,7 +131,7 @@ Most people want more than one thing from breakfast. Every recipe here was writt
 
 ## Huevos Rancheros
 
-**Serves 2 | 20 minutes**
+**Serves 2 | 20 minutes | Medium**
 
 *Per serving: about 570 calories, 41 g net carbs, 32 g protein, 28 g fat, 14 g fiber. Fits: Cheap, High protein, High fiber.*
 
@@ -151,7 +151,7 @@ Most people want more than one thing from breakfast. Every recipe here was writt
 
 ## Raspberry Crunch Protein Bowl
 
-**Serves 1 | 5 minutes**
+**Serves 1 | 5 minutes | Easy**
 
 *Per serving: about 410 calories, 18 g net carbs, 35 g protein, 18 g fat, 17 g fiber. Fits: High protein, High fiber.*
 
@@ -165,7 +165,7 @@ Most people want more than one thing from breakfast. Every recipe here was writt
 
 ## Denver Omelet
 
-**Serves 1 | 15 minutes**
+**Serves 1 | 15 minutes | Medium**
 
 *Per serving: about 500 calories, 5 g net carbs, 35 g protein, 38 g fat, 1 g fiber. Fits: Low carb, Cheap, High protein.*
 

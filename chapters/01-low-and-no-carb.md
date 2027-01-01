@@ -15,7 +15,7 @@ Breakfast is usually the most carb-heavy meal of the day: toast, cereal, pancake
 
 ## Steak and Eggs with Herb Butter
 
-**Serves 2 | 20 minutes**
+**Serves 2 | 20 minutes | Medium**
 
 *Per serving: about 580 calories, 1 g net carbs, 48 g protein, 43 g fat, 0 g fiber. Fits: Low carb, High protein.*
 
@@ -34,7 +34,7 @@ Breakfast is usually the most carb-heavy meal of the day: toast, cereal, pancake
 
 ## Crustless Ham and Cheese Quiche
 
-**Serves 6 | 50 minutes**
+**Serves 6 | 50 minutes | Easy**
 
 *Per serving: about 350 calories, 3 g net carbs, 22 g protein, 27 g fat, 0 g fiber. Fits: Low carb, Cheap, Meal prep.*
 
@@ -55,7 +55,7 @@ Breakfast is usually the most carb-heavy meal of the day: toast, cereal, pancake
 
 ## Cream Cheese Pancakes
 
-**Serves 2 | 15 minutes**
+**Serves 2 | 15 minutes | Medium**
 
 *Per serving: about 420 calories, 5 g net carbs, 19 g protein, 36 g fat, 2 g fiber. Fits: Low carb.*
 
@@ -73,7 +73,7 @@ Breakfast is usually the most carb-heavy meal of the day: toast, cereal, pancake
 
 ## Mushroom, Spinach and Gruyère Frittata
 
-**Serves 4 | 30 minutes**
+**Serves 4 | 30 minutes | Medium**
 
 *Per serving: about 300 calories, 3 g net carbs, 22 g protein, 22 g fat, 1 g fiber. Fits: Low carb.*
 

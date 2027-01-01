@@ -25,7 +25,7 @@ Two eggs have only about 12 g of protein. To go higher, these recipes pair eggs 
 
 ## Cottage Cheese Scramble with Turkey Sausage
 
-**Serves 2 | 15 minutes**
+**Serves 2 | 15 minutes | Easy**
 
 *Per serving: about 390 calories, 4 g net carbs, 39 g protein, 24 g fat, 0 g fiber. Fits: Low carb, High protein.*
 
@@ -41,7 +41,7 @@ Two eggs have only about 12 g of protein. To go higher, these recipes pair eggs 
 
 ## Loaded Greek Yogurt Bowl
 
-**Serves 1 | 5 minutes**
+**Serves 1 | 5 minutes | Easy**
 
 *Per serving: about 380 calories, 22 g net carbs, 33 g protein, 17 g fat, 5 g fiber. Fits: High protein.*
 
@@ -56,7 +56,7 @@ Two eggs have only about 12 g of protein. To go higher, these recipes pair eggs 
 
 ## Blender Cottage Cheese Pancakes
 
-**Serves 2 | 20 minutes**
+**Serves 2 | 20 minutes | Medium**
 
 *Per serving: about 450 calories, 27 g net carbs, 30 g protein, 24 g fat, 4 g fiber. Fits: High protein.*
 
@@ -74,7 +74,7 @@ Two eggs have only about 12 g of protein. To go higher, these recipes pair eggs 
 
 ## Chicken Breakfast Hash
 
-**Serves 4 | 35 minutes**
+**Serves 4 | 35 minutes | Medium**
 
 *Per serving: about 390 calories, 21 g net carbs, 41 g protein, 15 g fat, 3 g fiber. Fits: High protein.*
 

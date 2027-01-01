@@ -23,7 +23,7 @@ Cook once, and breakfast is handled for days. Everything here is made in a batch
 
 ## Veggie and Cheddar Egg Muffins
 
-**Makes 12 (6 servings) | 35 minutes**
+**Makes 12 (6 servings) | 35 minutes | Easy**
 
 *Per serving: about 210 calories, 3 g net carbs, 16 g protein, 15 g fat, 1 g fiber. Fits: Low carb, Cheap, Meal prep.*
 
@@ -45,7 +45,7 @@ Cook once, and breakfast is handled for days. Everything here is made in a batch
 
 ## Freezer Breakfast Burritos
 
-**Makes 8 | 45 minutes**
+**Makes 8 | 45 minutes | Medium**
 
 *Per serving: about 550 calories, 39 g net carbs, 29 g protein, 30 g fat, 5 g fiber. Fits: Cheap, Meal prep.*
 
@@ -66,7 +66,7 @@ Cook once, and breakfast is handled for days. Everything here is made in a batch
 
 ## Overnight Oats, Four Ways
 
-**Makes 4 jars | 10 minutes, plus overnight**
+**Makes 4 jars | 10 minutes, plus overnight | Easy**
 
 *Per serving: about 340 calories, 42 g net carbs, 15 g protein, 11 g fat, 9 g fiber. Fits: Cheap, Meal prep, High fiber.*
 
@@ -94,7 +94,7 @@ Pick a flavor for each jar:
 
 ## Sausage and Hash Brown Breakfast Casserole
 
-**Serves 8 | 1 hour 15 minutes**
+**Serves 8 | 1 hour 15 minutes | Medium**
 
 *Per serving: about 410 calories, 15 g net carbs, 25 g protein, 27 g fat, 2 g fiber. Fits: Cheap, Meal prep.*
 
@@ -118,7 +118,7 @@ Pick a flavor for each jar:
 
 ## Bacon and Gruyère Egg Bites
 
-**Makes 12 (6 servings) | 45 minutes**
+**Makes 12 (6 servings) | 45 minutes | Medium**
 
 *Per serving: about 250 calories, 2 g net carbs, 21 g protein, 17 g fat, 0 g fiber. Fits: Low carb, Meal prep.*
 

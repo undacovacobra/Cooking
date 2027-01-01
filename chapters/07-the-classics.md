@@ -17,7 +17,7 @@ These are the dishes people order, request and come back to: pancakes, waffles, 
 
 ## Fluffy Buttermilk Pancakes
 
-**Serves 4 | 25 minutes**
+**Serves 4 | 25 minutes | Easy**
 
 *Per serving: about 410 calories, 56 g net carbs, 13 g protein, 14 g fat, 2 g fiber. Fits: Cheap.*
 
@@ -38,7 +38,7 @@ These are the dishes people order, request and come back to: pancakes, waffles, 
 
 ## Crisp Belgian Waffles
 
-**Serves 4 | 30 minutes**
+**Serves 4 | 30 minutes | Medium**
 
 *Per serving: about 530 calories, 56 g net carbs, 13 g protein, 28 g fat, 2 g fiber. Fits: Cheap.*
 
@@ -58,7 +58,7 @@ These are the dishes people order, request and come back to: pancakes, waffles, 
 
 ## Eggs Benedict with Blender Hollandaise
 
-**Serves 2 | 25 minutes**
+**Serves 2 | 25 minutes | Challenging**
 
 *Per serving: about 840 calories, 27 g net carbs, 32 g protein, 67 g fat, 2 g fiber. Fits: High protein.*
 
@@ -79,7 +79,7 @@ These are the dishes people order, request and come back to: pancakes, waffles, 
 
 ## Biscuits and Sausage Gravy
 
-**Serves 6 | 45 minutes**
+**Serves 6 | 45 minutes | Challenging**
 
 *Per serving: about 600 calories, 50 g net carbs, 22 g protein, 34 g fat, 2 g fiber. Fits: Cheap.*
 
@@ -106,7 +106,7 @@ For the gravy:
 
 ## Overnight French Toast Casserole
 
-**Serves 8 | 1 hour, plus overnight**
+**Serves 8 | 1 hour, plus overnight | Easy**
 
 *Per serving: about 400 calories, 44 g net carbs, 14 g protein, 18 g fat, 1 g fiber. Fits: Meal prep.*
 
@@ -130,7 +130,7 @@ For the gravy:
 
 ## Soft Scrambled Eggs, Bacon and Toast
 
-**Serves 2 | 20 minutes**
+**Serves 2 | 20 minutes | Easy**
 
 *Per serving: about 590 calories, 39 g net carbs, 35 g protein, 33 g fat, 2 g fiber. Fits: Cheap, High protein.*
 

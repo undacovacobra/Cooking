@@ -2,7 +2,7 @@
 <html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Breakfast & brunch cookbook</title>
-<meta name="claude:search" content="An interactive breakfast and brunch cookbook with a photo for every recipe. Pick needs such as low carb, high protein or high fiber, enter ingredients to use up, mark allergies, and it lists the recipes that fit. Sort by popularity, name, time, calories or any macro. Tap an ingredient to swap it. White and warm beige food-blog look with photo cards, chunky capital headings and bright yellow buttons; a recipe finder and substitution guide.">
+<meta name="claude:search" content="An interactive breakfast and brunch cookbook with a photo for every recipe. Pick needs such as low carb, high protein or high fiber, filter by time or a 1 to 10 effort level, enter ingredients to use up, mark allergies, and it lists the recipes that fit. Sort by popularity, name, time, difficulty, calories or any macro. Tap an ingredient to swap it. White and warm beige food-blog look with photo cards, chunky capital headings and bright yellow buttons; a recipe finder and substitution guide.">
 <meta name="description" content="44 breakfast and brunch recipes you can filter, sort and adapt.">
 <meta name="theme-color" content="#ffffff">
 <link rel="manifest" href="manifest.webmanifest">
@@ -32,12 +32,12 @@ input,select{height:46px;border:1px solid #a8a49c;border-radius:0;background:#ff
 .plain{min-height:46px;padding:0 16px;border:1px solid #a8a49c;border-radius:0;background:#fff;font-weight:500}.plain:hover{border-color:var(--ink)}.plain[aria-pressed=true]{background:var(--ink);border-color:var(--ink);color:#fff}form .plain{background:var(--lemon);border-color:var(--lemon)}
 #chips{display:flex;flex-wrap:wrap;gap:8px}#chips:not(:empty){margin-top:10px}#chips button{min-height:44px;border:0;padding:0 16px;background:var(--lemon);font-weight:500}
 #allergy{display:flex;flex-wrap:wrap;gap:8px}#avoid p{font-size:15px;color:var(--soft);margin:12px 0 0}
-.bar{display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:center;margin-bottom:26px}.bar h2{flex:1 0 100%;text-align:center;margin-bottom:10px}.bar label{display:flex;align-items:center;gap:8px}#find{flex:1 1 220px}
+.bar{display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:center;margin-bottom:26px}.bar h2{flex:1 0 100%;text-align:center;margin-bottom:10px}.bar label{display:flex;align-items:center;gap:8px}#find{flex:1 1 280px}#time,#level,#chap{width:150px}
 #list{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px;list-style:none;margin:0;padding:0}#list li{display:flex}
 #list button{background:#fff;border:0;padding:16px 16px 20px;text-align:left;width:100%;display:flex;flex-direction:column}#list button>*:not(img){margin-inline:3px}#list img{aspect-ratio:1;margin-bottom:18px;background:var(--line)}
 #list b{font-weight:500;font-size:25px;line-height:1.16;margin-bottom:10px}#list button:hover b,#lead b:hover{text-decoration:underline;text-decoration-color:var(--lemon);text-decoration-thickness:5px;text-underline-offset:5px}
 #list span{display:block;font-size:15px;line-height:1.4;color:var(--soft)}#list .time{font:300 18px/1.3 var(--tag);text-transform:uppercase;letter-spacing:.02em;margin-top:auto;padding-left:27px;position:relative}#list .time::before{content:"";position:absolute;left:0;top:3px;width:19px;height:19px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20' fill='none' stroke='%2365625e'%3E%3Ccircle cx='10' cy='10' r='9'/%3E%3Cpath d='M10 4v6l3 4'/%3E%3C/svg%3E")}
-#list .uses,#list .warn,.warn{color:var(--red)!important;font-weight:500}#note,#none{text-align:center}
+#list .uses,#list .warn,.warn{color:var(--red)!important;font-weight:500}#note,#none,#scale{text-align:center}#scale{color:var(--soft);font-size:16px;margin:-12px 0 22px}
 dialog{width:min(1040px,100vw);max-width:none;height:100dvh;max-height:none;overflow:auto;border:0;padding:0;margin:0 auto;background:#fff;color:var(--ink)}dialog::backdrop{background:#231f20b3}
 .acts{position:sticky;top:0;z-index:1;background:#fff;display:flex;justify-content:space-between;padding:12px 24px;border-bottom:1px solid var(--line)}
 .head{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:36px;padding:28px 24px;align-items:center}.head img{aspect-ratio:4/5;max-height:540px}.head h2{font-weight:500;font-size:clamp(34px,4.4vw,48px);line-height:1.08;margin-bottom:14px}#credit{font-size:14px;color:var(--soft);margin:22px 0 0}
@@ -63,8 +63,8 @@ footer{padding-block:38px;font-size:16px}footer p{max-width:80ch;margin:0 0 12px
 <div id="needs" role="group" aria-label="Needs"></div>
 <div class="tools"><form id="pantry"><label for="have">Use up what I have</label><div><input id="have" list="foods" autocomplete="off" placeholder="Spinach, eggs"><button class="plain">Add</button></div><datalist id="foods"></datalist><span id="chips"></span></form>
 <details id="avoid" open><summary id="asum">Allergies</summary><div id="allergy" role="group" aria-label="Allergies to avoid"></div><p>Recipes switch to a safe swap for anything you mark. Always read the package label too: brands and factories differ.</p></details></div></section>
-<section class="band beige" id="recipes" style="padding-top:0"><div class="bar"><h2 id="count" aria-live="polite"></h2><input id="find" type="search" placeholder="Search recipe or ingredient" aria-label="Search recipe or ingredient"><label>Sort by <select id="sort"></select></label><button class="plain" id="dir"></button><label>Section <select id="chap"></select></label><button class="plain" id="faves">Saved only</button><button class="plain" id="clear">Show all</button></div>
-<p id="note" hidden></p><ul id="list"></ul><p id="none" hidden></p></section></main>
+<section class="band beige" id="recipes" style="padding-top:0"><div class="bar"><h2 id="count" aria-live="polite"></h2><input id="find" type="search" placeholder="Search recipe or ingredient" aria-label="Search recipe or ingredient"><label>Sort by <select id="sort"></select></label><button class="plain" id="dir"></button><label>Time <select id="time"></select></label><label>Level <select id="level"></select></label><label>Section <select id="chap"></select></label><button class="plain" id="faves">Saved only</button><button class="plain" id="clear">Show all</button></div>
+<p id="scale">Level 1 is up and eating in minutes. Level 10 takes an hour or more.</p><p id="note" hidden></p><ul id="list"></ul><p id="none" hidden></p></section></main>
 <footer><p>Low carb means 10 g net carbs or less per serving (total carbs minus fiber). High protein is 30 g or more, and high fiber is 8 g or more. Numbers are estimates from typical ingredient values, and the recipes are drafts that haven't been kitchen-tested. Popularity is our own ranking, based on national food polls and which dishes recur on reader-favorite lists. Each swap updates the nutrition estimate. The First Watch section is original recipes inspired by the restaurant, with no affiliation or endorsement. Don't rely on them for managing a medical condition.</p><details><summary>Photo credits</summary><p>Photos show similar dishes, not these exact recipes. All are licensed <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a> and were cropped and brightened.</p><ul id="credits"></ul></details></footer>
 <dialog id="dlg" aria-labelledby="dt"><div class="acts"><button class="plain" id="close">Back to recipes</button><button class="plain" id="save"></button></div><div class="head"><img id="hero" alt="" width="720" height="900"><div><h2 id="dt"></h2><span id="dm"></span><div class="nums" id="dn"></div><p id="credit"></p></div></div><div id="body"></div></dialog>
 <script>{
@@ -75,9 +75,12 @@ const N={low:'Low carb',cheap:'Cheap',protein:'High protein',prep:'Meal prep',fi
 // key: [label, value, highest first by default, button text for descending and ascending]
 const HI=['Highest first','Lowest first'];
 const mins=r=>{const m=r.meta[1].split(', plus')[0];return 60*(m.match(/(\d+) hour/)?.[1]||0)+ +(m.match(/(\d+) minute/)?.[1]||0)};
-const SORT={pop:['Popularity',r=>-r.rank,1,['Most popular first','Least popular first']],name:['Name',r=>r.title,0,['Z to A','A to Z']],protein:['Protein',r=>r.now.protein,1,HI],fiber:['Fiber',r=>r.now.fiber,1,HI],net:['Net carbs',r=>r.now.net,0,HI],fat:['Fat',r=>r.now.fat,0,HI],cal:['Calories',r=>r.now.cal,0,HI],time:['Time (not counting chilling)',mins,0,['Longest first','Quickest first']]};
+const GROUPS={'1-3':'1 to 3, quick and easy','4-6':'4 to 6, some cooking','7-10':'7 to 10, take your time'},waits=r=>r.meta[1].includes(', plus');
+const upTo=n=>r=>!waits(r)&&mins(r)<=n;
+const TIME={'':['Any time',()=>true],15:['15 min or less',upTo(15)],30:['30 min or less',upTo(30)],45:['45 min or less',upTo(45)],long:['Over 45 min',r=>!waits(r)&&mins(r)>45],wait:['Make ahead',waits]};
+const SORT={pop:['Popularity',r=>-r.rank,1,['Most popular first','Least popular first']],name:['Name',r=>r.title,0,['Z to A','A to Z']],protein:['Protein',r=>r.now.protein,1,HI],fiber:['Fiber',r=>r.now.fiber,1,HI],net:['Net carbs',r=>r.now.net,0,HI],fat:['Fat',r=>r.now.fat,0,HI],cal:['Calories',r=>r.now.cal,0,HI],time:['Time (not counting chilling)',mins,0,['Longest first','Quickest first']],level:['Level',r=>r.level,0,['Level 10 first','Level 1 first']]};
 const $=i=>document.getElementById(i);
-let S={needs:[],have:[],faves:[],avoid:[],picks:{},sort:'pop',desc:1,chap:'',only:false,q:''},open=null,row=-1;
+let S={needs:[],have:[],faves:[],avoid:[],picks:{},sort:'pop',desc:1,chap:'',time:'',level:'',only:false,q:''},open=null,row=-1;
 try{const o=JSON.parse(localStorage.getItem('cookbook')||'{}');
  if(Array.isArray(o.needs))S.needs=o.needs.filter(n=>n in N);
  if(Array.isArray(o.have))S.have=o.have.filter(h=>typeof h==='string');
@@ -111,7 +114,8 @@ function settle(r){
  r.text=(r.title+' '+r.chapter+' '+r.lines.join(' ')).toLowerCase();
 }
 const used=r=>S.have.filter(h=>r.lines.some(l=>lineHas(l,h)));
-const match=needs=>R.filter(r=>needs.every(n=>r.fits.includes(n))&&!r.cur.some(c=>c.bad.length)&&(!S.chap||r.chapter===S.chap)&&(!S.only||S.faves.includes(r.title))&&S.q.toLowerCase().split(/\s+/).every(w=>r.text.includes(w)));
+const inLevel=r=>{if(!S.level)return true;const[a,b=a]=S.level.split('-').map(Number);return r.level>=a&&r.level<=b};
+const match=needs=>R.filter(r=>needs.every(n=>r.fits.includes(n))&&!r.cur.some(c=>c.bad.length)&&(!S.chap||r.chapter===S.chap)&&TIME[S.time][1](r)&&inLevel(r)&&(!S.only||S.faves.includes(r.title))&&S.q.toLowerCase().split(/\s+/).every(w=>r.text.includes(w)));
 const find=needs=>{const m=match(needs);if(!S.have.length)return{m,best:0};const best=Math.max(0,...m.map(r=>used(r).length));return{m:best?m.filter(r=>used(r).length===best):[],best}};
 const order=m=>{const f=SORT[S.sort][1],k=S.desc?-1:1;return m.sort((a,b)=>{const x=f(a),y=f(b);return k*(typeof x==='string'?x.localeCompare(y):x-y)||a.rank-b.rank})};
 const nums=r=>[['cal','calories'],['protein','g protein'],['net','g net carbs'],['fiber','g fiber'],['fat','g fat']].map(([k,l])=>`<span><strong>${k==='cal'?Math.round(r.now[k]/10)*10:Math.round(r.now[k])}</strong>${l}</span>`).join('');
@@ -124,6 +128,8 @@ $('needs').innerHTML=Object.entries(N).map(([k,l])=>`<button id="n-${k}" data-k=
 $('lead').innerHTML=(t=>{const i=R.findIndex(r=>r.title===t);return `<div><b>${t}</b><p>Tender buttermilk pancakes that need nothing more than butter and maple syrup. They take ${R[i].meta[1]}.</p><button class="go" data-i="${i}">Get the recipe</button></div><img src="photos/hero-pancakes.jpg" alt="A stack of pancakes with syrup" width="1024" height="512">`})('Fluffy Buttermilk Pancakes');
 $('allergy').innerHTML=Object.entries(A).map(([k,l])=>`<button type="button" class="plain" id="a-${k}" data-k="${k}">${l}</button>`).join('');
 $('sort').innerHTML=Object.entries(SORT).map(([k,v])=>`<option value="${k}">${v[0]}</option>`).join('');
+$('time').innerHTML=['','15','30','45','long','wait'].map(k=>`<option value="${k}">${TIME[k][0]}</option>`).join('');
+$('level').innerHTML='<option value="">Any, 1 to 10</option>'+Object.entries(GROUPS).map(([k,l])=>`<option value="${k}">${l}</option>`).join('')+'<optgroup label="One level">'+Array.from({length:10},(_,i)=>`<option value="${i+1}">Level ${i+1}</option>`).join('')+'</optgroup>';
 $('chap').innerHTML='<option value="">Whole book</option>'+[...new Set(R.map(r=>r.chapter))].map(c=>`<option>${esc(c)}</option>`).join('');
 function draw(){
  R.forEach(settle);
@@ -132,7 +138,7 @@ function draw(){
   const c=on?m.length:find([...S.needs,k]).m.length;b.lastChild.textContent=`${c} recipe${c===1?'':'s'}`}
  for(const b of $('allergy').children)b.setAttribute('aria-pressed',S.avoid.includes(b.dataset.k));
  $('asum').textContent=S.avoid.length?'Avoiding: '+list(S.avoid):'Allergies';
- $('sort').value=S.sort;$('chap').value=S.chap;$('dir').textContent=SORT[S.sort][3][S.desc?0:1];
+ $('sort').value=S.sort;$('chap').value=S.chap;$('time').value=S.time;$('level').value=S.level;$('dir').textContent=SORT[S.sort][3][S.desc?0:1];
  const names=S.needs.map((n,i)=>i?N[n].toLowerCase():N[n]).join(' + ');
  $('count').textContent=`${names?names+': ':S.chap?S.chap+': ':''}${m.length} recipe${m.length===1?'':'s'}`;
  $('chips').innerHTML=S.have.map((h,i)=>`<button type="button" data-i="${i}" aria-label="Remove ${esc(h)}">${esc(h)} ×</button>`).join('');
@@ -143,9 +149,9 @@ function draw(){
  $('note').hidden=!say.length;$('note').textContent=say.join(' ');
  $('faves').setAttribute('aria-pressed',S.only);
  $('list').innerHTML=m.map(r=>{const k=r.cur.filter(c=>c.s).length,c=[...new Set(r.cur.flatMap(c=>c.check))];
-  return `<li><button data-i="${R.indexOf(r)}"><img src="photos/${esc(r.photo.file)}" alt="" loading="lazy" width="720" height="900"><b>${esc(r.title)}</b><span class="time">${esc(r.meta[1].split(', plus')[0])}${S.faves.includes(r.title)?' · Saved':''}</span><span>${stat(r)}</span>${n?`<span class="uses">Uses ${esc(used(r).join(', '))}</span>`:''}${k?`<span>${k} ingredient${k>1?'s':''} swapped</span>`:''}${c.length?`<span class="warn">Check labels for ${list(c)}</span>`:''}</button></li>`}).join('');
+  return `<li><button data-i="${R.indexOf(r)}"><img src="photos/${esc(r.photo.file)}" alt="" loading="lazy" width="720" height="900"><b>${esc(r.title)}</b><span class="time">${esc(r.meta[1].replace(', plus',' +'))}</span><span>Level ${r.level} of 10${S.faves.includes(r.title)?' · Saved':''}</span><span>${stat(r)}</span>${n?`<span class="uses">Uses ${esc(used(r).join(', '))}</span>`:''}${k?`<span>${k} ingredient${k>1?'s':''} swapped</span>`:''}${c.length?`<span class="warn">Check labels for ${list(c)}</span>`:''}</button></li>`}).join('');
  $('none').hidden=!!m.length||!!say.length;
- $('none').textContent=S.only&&!S.faves.length?'Nothing saved yet. Open a recipe and choose Save.':'No recipe matches all of that. Remove a need, change the search, or choose Show all.';
+ $('none').textContent=S.only&&!S.faves.length?'Nothing saved yet. Open a recipe and choose Save.':'No recipe matches all of that. Remove a need, loosen the time or level, change the search, or choose Show all.';
  if(open)recipe();
 }
 const delta=(d,b)=>[['net carbs',0],['protein',1],['fiber',2],['fat',3]].map(([l,i])=>[l,Math.round(d[i]-b[i])]).filter(x=>x[1]).map(([l,v])=>`${v>0?'+':'−'}${Math.abs(v)} g ${l}`).join(', ');
@@ -155,7 +161,7 @@ function item(i){
   return `<button data-n="${esc(o.n)}" aria-pressed="${o.n===(c.s?c.s.n:'')}"${bad.length||(!o.n&&!clear(it)&&c.s)?' disabled':''}><b>${esc(o.t)}</b><span>${esc(o.note)}${dl?' '+dl+' per serving.':''}</span>${o.has.length?`<span>Contains ${list(o.has)}.</span>`:''}${o.check.length?`<span>Check the label for ${list(o.check)}.</span>`:''}</button>`}).join('')}</div></details>`}
 function recipe(){
  const r=open,on=S.faves.includes(r.title);
- $('dt').textContent=r.title;$('dm').textContent=r.meta.join(', ')+'. Section: '+r.chapter;$('dn').innerHTML=nums(r);
+ $('dt').textContent=r.title;$('dm').textContent=r.meta.slice(0,2).join(', ')+'. Level '+r.level+' of 10. Section: '+r.chapter;$('dn').innerHTML=nums(r);
  $('save').textContent=on?'Saved':'Save';$('save').setAttribute('aria-pressed',on);
  $('hero').src='photos/'+r.photo.file;$('hero').alt='A dish similar to '+r.title;
  $('credit').innerHTML=`Photo of a similar dish: <a href="${esc(r.photo.source)}" target="_blank" rel="noopener">${esc(r.photo.by)}</a>, <a href="${esc(r.photo.license)}" target="_blank" rel="noopener">CC BY 2.0</a>, cropped and brightened.`;
@@ -168,13 +174,14 @@ $('needs').onclick=e=>{const b=e.target.closest('button');if(!b)return;const t=f
 $('allergy').onclick=e=>{const b=e.target.closest('button');if(!b)return;S.avoid=flip(S.avoid,b.dataset.k);keep();draw()};
 $('sort').onchange=e=>{S.sort=e.target.value;S.desc=SORT[S.sort][2];keep();draw()};
 $('dir').onclick=()=>{S.desc=S.desc?0:1;keep();draw()};
+for(const k of ['time','level'])$(k).onchange=e=>{S[k]=e.target.value;draw()};
 $('chap').onchange=e=>{S.chap=e.target.value;draw()};
 $('pantry').onsubmit=e=>{e.preventDefault();for(const f of $('have').value.split(/,|\band\b|&/i).map(t=>t.trim()).filter(t=>words(t).length))if(!S.have.some(h=>words(h).join()===words(f).join()))S.have.push(f.slice(0,40));$('have').value='';keep();draw()};
 $('chips').onclick=e=>{const b=e.target.closest('button');if(!b)return;S.have.splice(b.dataset.i,1);keep();draw();$('have').focus()};
 $('find').oninput=e=>{S.q=e.target.value.trim();draw()};
 $('faves').onclick=()=>{S.only=!S.only;draw()};
 // Allergies stay on: clearing them by accident would be unsafe.
-$('clear').onclick=()=>{S.needs=[];S.have=[];S.only=false;S.chap='';S.q=$('find').value='';keep();draw()};
+$('clear').onclick=()=>{S.needs=[];S.have=[];S.only=false;S.chap=S.time=S.level='';S.q=$('find').value='';keep();draw()};
 $('lead').onclick=$('list').onclick=e=>{const b=e.target.closest('button');if(!b)return;open=R[b.dataset.i];row=-1;recipe();$('dlg').showModal();$('dlg').scrollTop=0};
 $('body').onclick=e=>{
  if(e.target.id==='undo'){delete S.picks[open.title];row=-1;keep();draw();return}

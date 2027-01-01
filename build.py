@@ -285,6 +285,15 @@ def total(g):
     return sum(g) if isinstance(g, list) else g
 
 
+def level(time, skill):
+    """Effort from 1 (up and eating in minutes) to 10 (an hour or more): mostly time, plus technique and advance planning."""
+    now, wait, _ = time.partition(", plus")
+    minutes = sum(int(n) * (60 if unit == "hour" else 1) for n, unit in re.findall(r"(\d+) (hour|minute)", now))
+    assert minutes, time
+    steps = (10, 15, 20, 30, 35, 45, 55, 70)
+    return min(10, 1 + sum(minutes > s for s in steps) + ["Easy", "Medium", "Challenging"].index(skill) + bool(wait))
+
+
 PHOTOS = json.loads((ROOT / "photos.json").read_text())
 for p in PHOTOS.values():
     assert (ROOT / "public/photos" / p["file"]).exists(), p["file"]
@@ -303,6 +312,7 @@ for path in sorted(glob.glob(str(ROOT / "chapters/*.md"))):
         tags = set(extra.split())
         tags |= {t for t, ok in (("low", net <= 10), ("protein", protein >= 30), ("fiber", fiber >= 8)) if ok}
         meta, details = re.match(r"\s*\*\*(.+?)\*\*\n+(.*)", re.sub(r"(?m)^\*Per serving:.*\n\n?", "", body), re.S).groups()
+        assert meta.split(" | ")[2:] in (["Easy"], ["Medium"], ["Challenging"]), f"{title} needs Easy, Medium or Challenging after its time"
         items, parts = split_body(details, title, grams, servings)
         fat = sum(i.pop("fat") for i in items)
         calories = 4 * net + 4 * protein + 2 * fiber + 9 * fat
@@ -313,7 +323,7 @@ for path in sorted(glob.glob(str(ROOT / "chapters/*.md"))):
         line = (f"*Per serving: about {n['cal']} calories, {n['net']} g net carbs, {n['protein']} g protein, {n['fat']} g fat, {n['fiber']} g fiber. "
                  + (f"Fits: {', '.join(NEEDS[t] for t in tags)}." if tags else "")).rstrip() + "*"
         sections[i] = f"{title}\n\n**{meta}**\n\n{line}\n\n{details.rstrip()}\n\n"
-        recipes.append(dict(title=title, chapter=chapter, meta=meta.split(" | "), all_tags=tags, tags=[t for t in tags if t in extra.split()],
+        recipes.append(dict(title=title, chapter=chapter, meta=meta.split(" | "), level=level(*meta.split(" | ")[1:]), all_tags=tags, tags=[t for t in tags if t in extra.split()],
                             nutrition=[round(x, 2) for x in (net, protein, fiber, fat)], rank=POPULARITY.index(title), photo=PHOTOS[title], items=items, parts=parts))
     Path(path).write_text((head + sep + "## ".join(sections)).rstrip() + "\n")
 
@@ -326,6 +336,7 @@ for size in range(1, len(NEEDS) + 1):
         print(f"{hits:3}  {' + '.join(combo)}")
         assert hits, f"No recipe for {combo}"
 
+assert {r["level"] for r in recipes} == set(range(1, 11)), "A level has no recipe"
 unused = [b["pattern"] for b in SWAPS if not b["used"]]
 assert not unused, f"Unused swaps: {unused}"
 for r in recipes:

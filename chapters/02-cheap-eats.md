@@ -21,7 +21,7 @@ Eggs, oats, potatoes, beans and bread can feed a table for very little. These re
 
 ## Peanut Butter Banana Oatmeal
 
-**Serves 2 | 10 minutes**
+**Serves 2 | 10 minutes | Easy**
 
 *Per serving: about 300 calories, 38 g net carbs, 10 g protein, 11 g fat, 6 g fiber. Fits: Cheap.*
 
@@ -38,7 +38,7 @@ Eggs, oats, potatoes, beans and bread can feed a table for very little. These re
 
 ## Potato, Onion and Egg Skillet
 
-**Serves 4 | 35 minutes**
+**Serves 4 | 35 minutes | Easy**
 
 *Per serving: about 370 calories, 30 g net carbs, 16 g protein, 20 g fat, 4 g fiber. Fits: Cheap.*
 
@@ -55,7 +55,7 @@ Eggs, oats, potatoes, beans and bread can feed a table for very little. These re
 
 ## Black Bean Breakfast Tacos
 
-**Serves 4 (8 tacos) | 15 minutes**
+**Serves 4 (8 tacos) | 15 minutes | Easy**
 
 *Per serving: about 350 calories, 29 g net carbs, 19 g protein, 16 g fat, 8 g fiber. Fits: Cheap, High fiber.*
 
@@ -74,7 +74,7 @@ Eggs, oats, potatoes, beans and bread can feed a table for very little. These re
 
 ## Stale-Bread French Toast
 
-**Serves 4 | 20 minutes**
+**Serves 4 | 20 minutes | Easy**
 
 *Per serving: about 300 calories, 34 g net carbs, 14 g protein, 11 g fat, 2 g fiber. Fits: Cheap.*
 

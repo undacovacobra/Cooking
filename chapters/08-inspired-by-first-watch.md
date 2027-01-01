@@ -20,7 +20,7 @@ Home versions inspired by the brunch restaurant First Watch: a few of its best-r
 
 ## Sweet and Spicy Glazed Bacon
 
-**Serves 4 | 40 minutes**
+**Serves 4 | 40 minutes | Easy**
 
 *Per serving: about 200 calories, 18 g net carbs, 9 g protein, 10 g fat, 0 g fiber.*
 
@@ -39,7 +39,7 @@ Home versions inspired by the brunch restaurant First Watch: a few of its best-r
 
 ## Lemon Ricotta Pancakes
 
-**Serves 4 | 30 minutes**
+**Serves 4 | 30 minutes | Medium**
 
 *Per serving: about 370 calories, 48 g net carbs, 17 g protein, 12 g fat, 2 g fiber.*
 
@@ -64,7 +64,7 @@ Home versions inspired by the brunch restaurant First Watch: a few of its best-r
 
 ## Chicken Sausage and Avocado Breakfast Tacos
 
-**Serves 2 | 20 minutes**
+**Serves 2 | 20 minutes | Easy**
 
 *Per serving: about 630 calories, 27 g net carbs, 37 g protein, 39 g fat, 7 g fiber. Fits: High protein.*
 
@@ -86,7 +86,7 @@ Home versions inspired by the brunch restaurant First Watch: a few of its best-r
 
 ## Chia Superfood Bowl
 
-**Serves 2 | 10 minutes, plus 4 hours chilling**
+**Serves 2 | 10 minutes, plus 4 hours chilling | Easy**
 
 *Per serving: about 490 calories, 43 g net carbs, 16 g protein, 25 g fat, 16 g fiber. Fits: High fiber.*
 
@@ -106,7 +106,7 @@ Home versions inspired by the brunch restaurant First Watch: a few of its best-r
 
 ## Farmhouse Bacon and Avocado Hash
 
-**Serves 4 | 40 minutes**
+**Serves 4 | 40 minutes | Medium**
 
 *Per serving: about 510 calories, 31 g net carbs, 28 g protein, 29 g fat, 7 g fiber.*
 
@@ -127,7 +127,7 @@ Home versions inspired by the brunch restaurant First Watch: a few of its best-r
 
 ## Strawberry Tres Leches French Toast
 
-**Serves 4 | 30 minutes**
+**Serves 4 | 30 minutes | Medium**
 
 *Per serving: about 650 calories, 84 g net carbs, 22 g protein, 25 g fat, 4 g fiber.*
 
@@ -152,7 +152,7 @@ Home versions inspired by the brunch restaurant First Watch: a few of its best-r
 
 ## Hot Honey Breakfast Sandwich
 
-**Serves 2 | 25 minutes**
+**Serves 2 | 25 minutes | Medium**
 
 *Per serving: about 580 calories, 39 g net carbs, 31 g protein, 33 g fat, 1 g fiber. Fits: High protein.*
 
@@ -173,7 +173,7 @@ Home versions inspired by the brunch restaurant First Watch: a few of its best-r
 
 ## Spiced Pumpkin Pancakes
 
-**Serves 4 | 30 minutes**
+**Serves 4 | 30 minutes | Easy**
 
 *Per serving: about 340 calories, 50 g net carbs, 11 g protein, 10 g fat, 3 g fiber. Fits: Cheap.*
 
@@ -197,7 +197,7 @@ Home versions inspired by the brunch restaurant First Watch: a few of its best-r
 
 ## Mushroom, Bacon and Brie Hash
 
-**Serves 4 | 45 minutes**
+**Serves 4 | 45 minutes | Medium**
 
 *Per serving: about 470 calories, 36 g net carbs, 29 g protein, 22 g fat, 5 g fiber.*
 

@@ -27,7 +27,7 @@ Fiber helps keep you full and supports digestion, and most people don't get enou
 
 ## Raspberry Chia Pudding
 
-**Serves 2 | 5 minutes, plus 4 hours chilling**
+**Serves 2 | 5 minutes, plus 4 hours chilling | Easy**
 
 *Per serving: about 290 calories, 19 g net carbs, 13 g protein, 15 g fat, 16 g fiber. Fits: High fiber.*
 
@@ -43,7 +43,7 @@ Fiber helps keep you full and supports digestion, and most people don't get enou
 
 ## Avocado Toast with Eggs
 
-**Serves 2 | 15 minutes**
+**Serves 2 | 15 minutes | Easy**
 
 *Per serving: about 450 calories, 32 g net carbs, 24 g protein, 23 g fat, 10 g fiber. Fits: High fiber.*
 
@@ -61,7 +61,7 @@ Fiber helps keep you full and supports digestion, and most people don't get enou
 
 ## Chickpea Shakshuka
 
-**Serves 4 | 35 minutes**
+**Serves 4 | 35 minutes | Medium**
 
 *Per serving: about 330 calories, 24 g net carbs, 18 g protein, 16 g fat, 9 g fiber. Fits: Cheap, High fiber.*
 
@@ -84,7 +84,7 @@ Fiber helps keep you full and supports digestion, and most people don't get enou
 
 ## Blueberry Bran Muffins
 
-**Makes 12 (6 servings) | 35 minutes**
+**Makes 12 (6 servings) | 35 minutes | Easy**
 
 *Per serving: about 330 calories, 38 g net carbs, 7 g protein, 15 g fat, 9 g fiber. Fits: Meal prep, High fiber.*
 
